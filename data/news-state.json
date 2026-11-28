@@ -1511,7 +1511,29 @@
 "b43fe65246e1268f": "2026-11-06T17:40:00Z",
 "513c43ae8c018518": "2026-11-10T08:00:00Z",
 "d518a33dbb57d6dd": "2026-11-23T04:39:00Z",
-"85928bf733fb7fd0": "2026-11-09T14:21:00Z"
+"85928bf733fb7fd0": "2026-11-09T14:21:00Z",
+"eafe4fe3ece474f9": "2026-11-28T18:41:00Z",
+"d04c9e22d1776760": "2026-11-28T16:55:35Z",
+"5c572fd46652d24d": "2026-11-28T16:05:00Z",
+"66b1cb2c8b51a758": "2026-11-28T17:43:16Z",
+"c94d0606d6ea0295": "2026-11-28T17:32:26Z",
+"fc7d065df861d05b": "2026-11-28T15:04:13Z",
+"5d3a0787d138e1d8": "2026-11-28T14:33:38Z",
+"cc02a082fa639612": "2026-11-28T18:32:57Z",
+"e96f92196fdd3975": "2026-11-28T18:23:16Z",
+"4e0e304a41ef146a": "2026-11-28T18:00:53Z",
+"158af249c8ba719a": "2026-11-28T17:36:48Z",
+"f40a37605048ac6c": "2026-11-28T17:35:14Z",
+"f75c0bd2d930cc11": "2026-11-28T16:14:32Z",
+"a83ea7023caba968": "2026-11-28T16:06:27Z",
+"12990a74b626eb5c": "2026-11-28T11:00:00Z",
+"c9c345c6555a9c31": "2026-11-07T08:00:00Z",
+"0a53a496d1fd483c": "2026-11-06T08:00:00Z",
+"dd9ca841c8b4f4ec": "2026-11-07T15:13:00Z",
+"c9c82bd07923ea8b": "2026-11-23T16:00:00Z",
+"199452c24b3da8c9": "2026-11-08T22:51:53Z",
+"b5bc1d7b5422478f": "2026-11-10T16:00:00Z",
+"4b683e4392ccb09a": "2026-11-28T02:14:00Z"
 },
 "reports": [
 {
@@ -1550,6 +1572,21 @@
 }
 ],
 "news": [
+{
+"id": "d04c9e22d1776760",
+"title": "Georgia Council for the Arts awards grant funding to 80 organizations",
+"url": "https://roughdraftatlanta.com/2026/11/28/georgia-arts-grants-announced/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-11-28T16:55:35Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Georgia Council for the Arts announced the recipients of fiscal year 2027 Vibrant Communities and Cultural Facilities competitive grant awards to support organizations across the state, including in rural communities. As part of this year\u2019s awards, 80 entities in 65 counties will receive more than $",
+"social": false,
+"foundAt": "2026-11-28T19:00:48Z"
+},
 {
 "id": "4f94f0cb275f2bc3",
 "title": "\ud83c\udf32 Parade + tree lighting",
