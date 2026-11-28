@@ -1488,7 +1488,30 @@
 "96d8b36dd2d1537f": "2026-11-08T16:06:00Z",
 "fcc699ec47b51358": "2026-11-25T16:00:00Z",
 "20eb71f8014b063e": "2026-11-24T11:28:00Z",
-"8a368b9321c4b81d": "2026-11-04T08:00:00Z"
+"8a368b9321c4b81d": "2026-11-04T08:00:00Z",
+"4f94f0cb275f2bc3": "2026-11-28T13:25:25Z",
+"be82ec120e65c03c": "2026-11-28T13:26:43Z",
+"4725ad79deec511d": "2026-11-28T13:02:16Z",
+"54c600a9cc594d16": "2026-11-28T12:41:24Z",
+"315aaadc504af8fb": "2026-11-28T11:32:55Z",
+"e92b0417352251fa": "2026-11-28T10:00:23Z",
+"5668720b77df73ee": "2026-11-28T14:13:17Z",
+"cfffcb32a16c3acc": "2026-11-28T13:51:54Z",
+"0e0f4fe1c05e5cb1": "2026-11-28T13:50:59Z",
+"9711d6079fe61e43": "2026-11-28T13:31:52Z",
+"26336ff7989779a2": "2026-11-28T13:14:06Z",
+"a6ce699a22742145": "2026-11-28T10:25:27Z",
+"2dd9a15c1f25f9f6": "2026-11-28T05:49:34Z",
+"80e8f58f66bbba87": "2026-11-28T04:57:37Z",
+"8c69a53de87980c6": "2026-11-13T08:06:10Z",
+"1a55d2c9d5729a0d": "2026-11-10T08:00:00Z",
+"c6c0e2c2891ffbdf": "2026-11-27T22:00:00Z",
+"33b1d829c3a1eb9a": "2026-11-13T15:17:00Z",
+"afce0b171d43d761": "2026-11-12T08:00:00Z",
+"b43fe65246e1268f": "2026-11-06T17:40:00Z",
+"513c43ae8c018518": "2026-11-10T08:00:00Z",
+"d518a33dbb57d6dd": "2026-11-23T04:39:00Z",
+"85928bf733fb7fd0": "2026-11-09T14:21:00Z"
 },
 "reports": [
 {
@@ -1527,6 +1550,23 @@
 }
 ],
 "news": [
+{
+"id": "4f94f0cb275f2bc3",
+"title": "\ud83c\udf32 Parade + tree lighting",
+"url": "https://roughdraftatlanta.com/2026/11/28/parade-tree-lighting/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-11-28T13:25:25Z",
+"kinds": [
+"staff"
+],
+"people": [
+"Josh McLaurin"
+],
+"assignments": 0,
+"snippet": "Let\u2019s try this again Saturday, Nov. 28 \u2014 After the first postponement in its history because of severe weather, the Macy\u2019s Thanksgiving Day Parade is expected to step off today at 8:30 a.m. (NBC/Peacock). Closer to home, the Battery Atlanta hosts its 10th annual Tree Lighting starting at 5 p.m. Sunn",
+"social": false,
+"foundAt": "2026-11-28T14:26:47Z"
+},
 {
 "id": "b50428a198f57e05",
 "title": "Computer equipment tax break yields little return for Georgia, analysis for state finds",
@@ -3631,6 +3671,23 @@
 "snippet": "Georgia State Rep. Carolyn Hugley has been selected as the Democratic nominee for House speaker, putting her in position to become the first Black woman to lead the Georgia House of Representatives.",
 "social": false,
 "foundAt": "2026-11-20T16:52:58Z"
+},
+{
+"id": "8c69a53de87980c6",
+"title": "Georgia Democrats nominate Carolyn Hugley. She could become the state's first Black woman House speaker",
+"url": "https://www.msn.com/en-us/news/other/georgia-democrats-nominate-carolyn-hugley-she-could-become-the-states-first-black-woman-house-speaker/ar-AA2hn3As",
+"outlet": "Bing News",
+"date": "2026-11-13T08:06:10Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley"
+],
+"assignments": 0,
+"snippet": "Georgia House Democrats have picked state Rep. Carolyn Hugley of Columbus to lead the chamber. The full House will vote for speaker Jan. 11, when lawmakers convene for the 2027 session.",
+"social": false,
+"foundAt": "2026-11-28T14:26:47Z"
 },
 {
 "id": "c8d214eaf3a324fe",
