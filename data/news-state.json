@@ -1586,7 +1586,42 @@
 "b48f2d7625f804f7": "2026-11-26T16:00:00Z",
 "a2c03b0e711172e9": "2026-11-25T03:30:00Z",
 "b611a4b0465cf0ed": "2026-11-24T12:30:00Z",
-"9c5e3f58458570e0": "2026-11-27T10:48:00Z"
+"9c5e3f58458570e0": "2026-11-27T10:48:00Z",
+"e1e5e6acb92462de": "2026-11-29T14:00:00Z",
+"746908b7d9c70fd2": "2026-11-29T13:06:38Z",
+"e20f595d3742d5d7": "2026-11-29T12:30:00Z",
+"de342c25b420e7ae": "2026-11-29T12:00:00Z",
+"94d3c7d875ed35d2": "2026-11-29T14:00:56Z",
+"848e46b57bcb7b86": "2026-11-29T13:59:30Z",
+"ae1bed4e6fe032c8": "2026-11-29T13:54:56Z",
+"9206ea34736b6260": "2026-11-29T13:53:36Z",
+"94074c4a2c103594": "2026-11-29T13:31:25Z",
+"a6eaa3b15008c52d": "2026-11-29T12:00:07Z",
+"bf19b8939146e96d": "2026-11-29T11:29:44Z",
+"79069c2937be05cf": "2026-11-29T10:00:21Z",
+"5234521b47b97f74": "2026-11-29T10:00:09Z",
+"f1ca67491c08cc3c": "2026-11-29T14:20:26Z",
+"c4d6440b0187ebc6": "2026-11-29T14:11:31Z",
+"af7d6e7cedb364a3": "2026-11-29T13:53:55Z",
+"64bb2c90d679d794": "2026-11-29T13:47:08Z",
+"bfd794ec72b32dc7": "2026-11-29T13:22:12Z",
+"267cd000d268aaae": "2026-11-29T12:17:17Z",
+"61e1ff980fa6e3e1": "2026-11-29T11:19:35Z",
+"9a1e1d99c4a5dbd5": "2026-11-29T10:19:53Z",
+"74d0c303f4fd1301": "2026-11-06T17:09:00Z",
+"ee6b148f91b24ec0": "2026-11-19T08:00:00Z",
+"06755f7898bc205b": "2026-11-21T18:28:12Z",
+"c25d0c44ae9648ea": "2026-11-12T12:55:52Z",
+"1a82dde40fd9e13a": "2026-11-06T08:00:00Z",
+"b84bc353d1265b8d": "2026-11-28T19:06:00Z",
+"11de8dcdc04cfcad": "2026-11-29T00:03:00Z",
+"81452b36b6f25a63": "2026-11-23T01:45:00Z",
+"70373b9d701933c3": "2026-11-13T15:36:00Z",
+"8dceeca0edbca225": "2026-11-14T00:26:00Z",
+"31b787a15024a693": "2026-11-09T15:49:00Z",
+"7372e2f83bac0af4": "2026-11-09T09:10:00Z",
+"0d0154252fa3635e": "2026-11-29T05:59:00Z",
+"8e5520a66b1c941c": "2026-11-26T14:12:00Z"
 },
 "reports": [
 {
@@ -2924,6 +2959,21 @@
 "foundAt": "2026-11-20T16:52:58Z"
 },
 {
+"id": "ee6b148f91b24ec0",
+"title": "Who will lead Georgia Democrats\u2019 most powerful state House committees?",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEV0MlpCb0U2MXJaMjIwdVU0SV9wQktmRlotel8yQkdEclVaX2NKeUlqYlhHNDFzUkVxLXJzNGJjZGp2b3EyeVVwc0JKbGcwMWthM0VrdVZFS0dSazQyRTdtNUJjQzZrSUxBWXlfQzFUcFBHZzF2WEQzaDFzNTZnZFliQkdnTFk4dkxiZzYzM1o5Y1pnX3h4NjlR?oc=5",
+"outlet": "The Atlanta Journal-Constitution",
+"date": "2026-11-19T08:00:00Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Who will lead Georgia Democrats\u2019 most powerful state House committees? The Atlanta Journal-Constitution",
+"social": false,
+"foundAt": "2026-11-29T14:28:51Z"
+},
+{
 "id": "cfe503ee2541597f",
 "title": "Gov.-elect Bottoms names Statesboro Mayor McCollar to her transition team",
 "url": "https://www.statesboroherald.com/local/gov-elect-bottoms-names-statesboro-mayor-mccollar-to-her-transition-team/",
@@ -4063,6 +4113,23 @@
 "foundAt": "2026-11-24T07:02:22Z"
 },
 {
+"id": "c25d0c44ae9648ea",
+"title": "Georgia House Democrats select Carolyn Hugley as state's first Black woman speaker",
+"url": "https://www.msn.com/en-us/news/other/georgia-house-democrats-select-carolyn-hugley-as-state-s-first-black-woman-speaker/ar-AA2hktww",
+"outlet": "Bing News",
+"date": "2026-11-12T12:55:52Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley"
+],
+"assignments": 0,
+"snippet": "\"The people of Columbus brought us here,\" Hugley said.",
+"social": false,
+"foundAt": "2026-11-29T14:28:51Z"
+},
+{
 "id": "f107947a1e3051a7",
 "title": "Georgia House Democrats select Carolyn Hugley as state\u2019s first Black woman Speaker",
 "url": "https://www.yahoo.com/news/politics/articles/georgia-house-democrats-select-carolyn-205552191.html",
@@ -4780,6 +4847,21 @@
 "snippet": "Governor-elect Keisha Lance Bottoms speaks at the state Capitol about her transition into office on Nov. 6, 2026. Ross Williams/Georgia Recorder Governor-elect Keisha Lance Bottoms didn\u2019t have long to celebrate Tuesday\u2019s historic win. The former Atlanta mayor became the first Georgia Democrat to be ",
 "social": false,
 "foundAt": "2026-11-20T16:52:58Z"
+},
+{
+"id": "74d0c303f4fd1301",
+"title": "Georgia Governor-Elect Keisha Lance Bottoms outlines priorities ahead of 2027 legislative session",
+"url": "https://www.yahoo.com/news/articles/georgia-governor-elect-keisha-lance-010954053.html",
+"outlet": "Bing News",
+"date": "2026-11-06T17:09:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. \u2014 Georgia Governor-Elect Keisha Lance Bottoms is outlining her priorities for the state as she prepares to take office in January, including tax cuts, expanded healthcare access, higher teacher pay and a review of state agency leadership. Bottoms made her first public address under the ",
+"social": false,
+"foundAt": "2026-11-29T14:28:51Z"
 },
 {
 "id": "fd23850bda5350a0",
