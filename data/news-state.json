@@ -1678,7 +1678,64 @@
 "bcb23aae695a9b7c": "2026-11-08T06:01:01Z",
 "044e973fecf34a2a": "2026-11-28T16:00:00Z",
 "650808e1b48e4505": "2026-11-23T18:19:00Z",
-"95181d5489ab57f1": "2026-11-10T14:44:00Z"
+"95181d5489ab57f1": "2026-11-10T14:44:00Z",
+"f27d1dadde46414e": "2026-11-30T09:00:24Z",
+"ea475de84dfef160": "2026-11-30T08:00:49Z",
+"4fe749ac70888019": "2026-11-30T14:38:38Z",
+"2efd696a3382dd75": "2026-11-30T13:55:23Z",
+"5490df3ac03b9600": "2026-11-30T11:54:23Z",
+"ffee1be61ee371b1": "2026-11-30T16:10:32Z",
+"7c2a4f81b179fcad": "2026-11-30T15:52:50Z",
+"8f405ef4dee4e3f4": "2026-11-30T15:42:40Z",
+"96d4e977143b6efa": "2026-11-30T14:38:24Z",
+"774924376731e246": "2026-11-30T13:38:52Z",
+"ef9256b83434d0c0": "2026-11-30T13:27:00Z",
+"7b0e35d88007cef3": "2026-11-30T13:02:22Z",
+"8bc1f2a85530ca46": "2026-11-30T12:32:36Z",
+"787db6039a15b21b": "2026-11-30T12:25:57Z",
+"a1630b3c7eb3341f": "2026-11-30T12:23:59Z",
+"e1d28b60e39530ff": "2026-11-30T12:23:58Z",
+"649f93cbf619c907": "2026-11-30T10:01:35Z",
+"93a64fa8bc5356a2": "2026-11-30T10:01:29Z",
+"33cb63be351b90be": "2026-11-30T08:40:34Z",
+"cdaf89029cbd9fd5": "2026-11-30T06:11:20Z",
+"40345f40a48ed83e": "2026-11-30T17:12:34Z",
+"5fa9204eb7e3aa9a": "2026-11-30T16:27:39Z",
+"b7d9e11f77062845": "2026-11-30T16:26:23Z",
+"33cc0a8a6a9c6e72": "2026-11-30T15:52:58Z",
+"cf9acce52fc56221": "2026-11-30T15:40:52Z",
+"adc5670262567fbb": "2026-11-30T15:09:28Z",
+"e12c5abf6b5ccd24": "2026-11-30T13:33:50Z",
+"330840baa92a91a0": "2026-11-30T13:01:13Z",
+"dd5154890b9d3ba1": "2026-11-30T12:04:46Z",
+"3eec7b903b2002a8": "2026-11-30T11:48:03Z",
+"ccfb0ea34b70f0d6": "2026-11-30T11:09:54Z",
+"120ded2223025a5d": "2026-11-30T11:07:20Z",
+"67b09d7a5eca54f0": "2026-11-30T10:45:11Z",
+"a9f962c576722867": "2026-11-30T10:42:28Z",
+"7de18f698b4daf10": "2026-11-30T07:13:37Z",
+"879b5e733c056ced": "2026-11-30T05:07:16Z",
+"4e9e46253d668dd8": "2026-11-25T07:17:00Z",
+"c12a2d98f8748e36": "2026-11-19T14:31:00Z",
+"cd9fcd309ad723e4": "2026-11-07T15:13:00Z",
+"33c5b88248594332": "2026-11-30T01:02:00Z",
+"178e9b42d9b057e2": "2026-11-16T02:00:00Z",
+"4a156d0365cc68d2": "2026-11-10T08:00:00Z",
+"db490bd278b19c09": "2026-11-30T07:00:00Z",
+"51dab1106fd55b10": "2026-11-27T10:48:00Z",
+"e8f57ad7e69e2435": "2026-11-23T22:02:00Z",
+"5015427d829abf52": "2026-11-26T03:00:00Z",
+"2512e0273b2fdfbd": "2026-11-30T16:41:23Z",
+"b4da5ede4a896ff0": "2026-11-08T21:49:17Z",
+"4f9c5599d6687b99": "2026-11-20T07:30:00Z",
+"17a901c9cc0e1bde": "2026-11-27T12:30:00Z",
+"31a49ae53ff1e1aa": "2026-11-30T05:43:00Z",
+"86d9f1c75620d8ad": "2026-11-16T13:21:00Z",
+"6650a9e9a0b4fbad": "2026-11-16T02:45:00Z",
+"793abfdff5cb2ff9": "2026-11-09T14:21:00Z",
+"d9f4449a0e285817": "2026-11-24T03:24:00Z",
+"5b30c8885fde5a7b": "2026-11-10T11:18:00Z",
+"37632353fdeb2488": "2026-11-23T18:50:00Z"
 },
 "reports": [
 {
@@ -1717,6 +1774,36 @@
 }
 ],
 "news": [
+{
+"id": "4fe749ac70888019",
+"title": "Above the Waterline: Data center hostility motivates voters",
+"url": "https://roughdraftatlanta.com/2026/11/30/bipartisan-backlash-ai-datacenters/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-11-30T14:38:38Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "My emotions have been riding a rollercoaster for the past month, as the political landscape changed with the tectonic shifts of the midterm elections. I\u2019ve experienced elation, empowerment, and energy mixed with doses of disbelief, doubt, and caution. Most of all, I\u2019ve felt an abundance of hope. Gen",
+"social": false,
+"foundAt": "2026-11-30T17:17:04Z"
+},
+{
+"id": "2efd696a3382dd75",
+"title": "U.S. votes to remove LGBTQ+ references from U.N. resolution on unlawful killings",
+"url": "https://roughdraftatlanta.com/2026/11/30/un-voting-removes-lgbtq-references/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-11-30T13:55:23Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "The United States voted to remove references to people killed because of their sexual orientation or gender identity from a United Nations resolution on unlawful killings, marking a reversal of its longstanding position, according to The Advocate . The amendment, introduced by Egypt on behalf of mos",
+"social": false,
+"foundAt": "2026-11-30T17:17:04Z"
+},
 {
 "id": "7978cbb57500f9f2",
 "title": "Computer equipment tax break yields little return for Georgia, analysis for state finds",
@@ -3753,6 +3840,23 @@
 "snippet": "Being the first Black female governor is going to be easier than being the first Black female Speaker of the House.\u201d ...",
 "social": false,
 "foundAt": "2026-11-21T22:15:23Z"
+},
+{
+"id": "178e9b42d9b057e2",
+"title": "Carolyn Hugley poised to take historic step into Georgia history books",
+"url": "https://www.msn.com/en-us/news/other/carolyn-hugley-poised-to-take-historic-step-into-georgia-history-books/ar-AA2hyqXk",
+"outlet": "Bing News",
+"date": "2026-11-16T02:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley"
+],
+"assignments": 0,
+"snippet": "\"Being the first Black female governor is going to be easier than being the first Black female Speaker of the House.\" ...",
+"social": false,
+"foundAt": "2026-11-30T17:17:04Z"
 },
 {
 "id": "b50a85b27ed26540",
