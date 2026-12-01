@@ -1735,7 +1735,66 @@
 "793abfdff5cb2ff9": "2026-11-09T14:21:00Z",
 "d9f4449a0e285817": "2026-11-24T03:24:00Z",
 "5b30c8885fde5a7b": "2026-11-10T11:18:00Z",
-"37632353fdeb2488": "2026-11-23T18:50:00Z"
+"37632353fdeb2488": "2026-11-23T18:50:00Z",
+"9c1e095607381fce": "2026-11-30T23:53:33Z",
+"e5aa64df6cb270f5": "2026-11-30T23:38:40Z",
+"9941bb152e7bfa68": "2026-11-30T22:54:04Z",
+"8771367498e3cffd": "2026-11-30T23:53:02Z",
+"6df7488846ec72a0": "2026-11-30T22:31:23Z",
+"92b47668aa7264b9": "2026-11-30T19:30:00Z",
+"6487f9f07a663fd4": "2026-11-30T18:44:23Z",
+"6859b6e495282333": "2026-11-30T23:47:40Z",
+"ed79858e6c431311": "2026-11-30T23:47:36Z",
+"5f3ee07522117912": "2026-11-30T21:11:02Z",
+"f3b855097352b046": "2026-11-30T21:00:54Z",
+"825e536d38384b35": "2026-11-30T20:39:57Z",
+"5b8062b04c46d97f": "2026-11-30T19:52:53Z",
+"f814f707a20d02a0": "2026-11-30T19:22:00Z",
+"05ecad119e758d85": "2026-11-30T19:17:34Z",
+"850472d47eb56447": "2026-11-30T18:23:08Z",
+"03aabf7c795f69e9": "2026-11-30T17:54:00Z",
+"a9b905a8aba36722": "2026-11-30T17:40:57Z",
+"8cffaf55b88f6f48": "2026-11-30T17:24:02Z",
+"d4c34e99ae5e9a19": "2026-11-30T17:00:52Z",
+"51588f60d134c9e1": "2026-11-30T23:34:02Z",
+"53eb35147048d9e6": "2026-11-30T23:23:36Z",
+"77b6a41a6fdc8f31": "2026-11-30T18:51:08Z",
+"76c05924b69f365f": "2026-11-30T18:46:35Z",
+"08283c098b64b27e": "2026-11-30T17:31:53Z",
+"9c6502f4c36b0d72": "2026-11-30T17:22:41Z",
+"345213ef34f90eb6": "2026-12-01T00:07:53Z",
+"24594c5c676d5589": "2026-12-01T00:05:38Z",
+"74993ec86dd9c67c": "2026-11-30T23:28:18Z",
+"4c84746d9482d7bf": "2026-11-30T23:09:55Z",
+"c88315ff3467378f": "2026-11-30T23:05:10Z",
+"3a562d1f5420dfc8": "2026-11-30T22:48:26Z",
+"a5c1babebd35bb6c": "2026-11-30T22:35:47Z",
+"8bb1e3bbb66443fe": "2026-11-30T22:34:10Z",
+"475038ea2eabdb7a": "2026-11-30T22:29:21Z",
+"d097320847652d13": "2026-11-30T21:59:39Z",
+"cdf3bb184b1dfa07": "2026-11-30T21:56:41Z",
+"0362893ab80ae957": "2026-11-30T21:55:59Z",
+"f4a465fa0364acf0": "2026-11-30T21:51:56Z",
+"80e0e49954f27d21": "2026-11-30T20:37:05Z",
+"84b4639196953a7b": "2026-11-30T20:35:26Z",
+"f912abd5afaa028f": "2026-11-30T20:30:10Z",
+"21256bf737d6e77c": "2026-11-09T07:11:00Z",
+"95403e94c7989da5": "2026-11-08T23:35:00Z",
+"99c3e9107b1263da": "2026-11-04T08:00:00Z",
+"af7baad33f7ea66b": "2026-11-29T20:16:00Z",
+"33d9330e20ef657b": "2026-11-09T02:03:00Z",
+"bc247103e2eef952": "2026-11-07T18:54:00Z",
+"88922be858c5b45b": "2026-11-29T19:10:00Z",
+"f204b41071cd54c1": "2026-11-30T19:49:46Z",
+"816008e8e3f92905": "2026-11-09T10:28:00Z",
+"4c2d78da5cad1d96": "2026-11-09T06:49:00Z",
+"d3a50d013bc290d9": "2026-11-30T10:25:00Z",
+"90e5f4dd6d6930b2": "2026-11-30T01:30:00Z",
+"69beb6035bf787fa": "2026-11-18T16:01:00Z",
+"2f7a39d676dbd6a5": "2026-11-24T21:12:24Z",
+"57bd8728522f8358": "2026-11-30T15:28:00Z",
+"f95f524b7e104520": "2026-11-30T14:20:00Z",
+"714abed398a9bb45": "2026-11-30T02:08:00Z"
 },
 "reports": [
 {
@@ -1774,6 +1833,75 @@
 }
 ],
 "news": [
+{
+"id": "e5aa64df6cb270f5",
+"title": "Voting rights, anti-gerrymandering bills on Dem speaker-to-be\u2019s to-do list",
+"url": "https://georgiarecorder.com/2026/11/30/repub/voting-rights-anti-gerrymandering-bills-on-dem-speaker-to-bes-to-do-list/",
+"outlet": "Georgia Recorder",
+"date": "2026-11-30T23:38:40Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Lindsay McCormick, a community organizer from Auburn, Alabama, holds a sign with a picture and a quote from the late civil rights activist and U.S. Rep. John Lewis during a rally against redistricting on May 4, 2026, at the Alabama Statehouse in Montgomery, Alabama. (Brian Lyman/Alabama Reflector) T",
+"social": false,
+"foundAt": "2026-12-01T00:12:15Z"
+},
+{
+"id": "9941bb152e7bfa68",
+"title": "Kemp extends gas tax suspension through Dec. 30",
+"url": "https://capitol-beat.org/2026/11/kemp-extends-gas-tax-suspension-through-dec-30/?utm_source=rss&utm_medium=rss&utm_campaign=kemp-extends-gas-tax-suspension-through-dec-30",
+"outlet": "Capitol Beat",
+"date": "2026-11-30T22:54:04Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Jon Burns"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Gov. Brian Kemp has again suspended the state\u2019s excise tax on motor fuel, ensuring drivers will not pay the 33.3-cent-a-gallon gasoline tax during much of the coming holiday travel period. The executive order Kemp signed Monday extends the gas tax suspension he ordered on Sept. 28 amid pri",
+"social": false,
+"foundAt": "2026-12-01T00:12:15Z"
+},
+{
+"id": "475038ea2eabdb7a",
+"title": "Gov. Kemp extends Georgia\u2019s gas tax suspension through Dec. 30",
+"url": "https://www.atlantanewsfirst.com/2026/11/30/gov-kemp-extends-georgias-gas-tax-suspension/",
+"outlet": "Atlanta News First",
+"date": "2026-11-30T22:29:21Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Jon Burns"
+],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Georgia Gov. Brian Kemp has extended the suspension of the state\u2019s gas tax for a second time. The suspension had been set to expire at 11:59 p.m. Monday. Just before 5 p.m., the governor announced he was extending the suspension for another 30 days. It will now ex",
+"social": false,
+"foundAt": "2026-12-01T00:12:15Z"
+},
+{
+"id": "6487f9f07a663fd4",
+"title": "\u2018Not disappearing, evolving:\u2019 Stacey Abrams says Fair Fight is changing directions, not dissolving",
+"url": "https://roughdraftatlanta.com/2026/11/30/stacey-abrams-fair-fight-evolution/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-11-30T18:44:23Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"Carolyn Hugley",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "Former Georgia Democratic gubernatorial candidate Stacey Abrams says her voting rights advocacy organization is changing in the wake of the political shift in the 2026 midterms. In a message shared by Abrams on Thanksgiving weekend, the former candidate for governor and Georgia House Minority Leader",
+"social": false,
+"foundAt": "2026-12-01T00:12:15Z"
+},
 {
 "id": "4fe749ac70888019",
 "title": "Above the Waterline: Data center hostility motivates voters",
@@ -3217,6 +3345,21 @@
 "snippet": "The Georgia Senate Democrats elected State Sen. Derek Mallow of Savannah as their new Democratic Caucus Chair on Nov. 16, giving the Savannah State University alumnus ...",
 "social": false,
 "foundAt": "2026-11-21T04:10:42Z"
+},
+{
+"id": "69beb6035bf787fa",
+"title": "Republicans pick minority leadership for House for first time in a generation",
+"url": "https://www.griffindailynews.com/news/republicans-pick-minority-leadership-for-house-for-first-time-in-a-generation/article_278e5e4b-96d3-5f42-8903-34168898d948.html",
+"outlet": "Bing News",
+"date": "2026-11-18T16:01:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Georgia Republicans elected new leadership in the state House Monday after their losses on Election Day cost them the speakership.",
+"social": false,
+"foundAt": "2026-12-01T00:12:15Z"
 },
 {
 "id": "f87fa574e079dc6b",
