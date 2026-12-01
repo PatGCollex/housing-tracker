@@ -1809,7 +1809,33 @@
 "052195b5f127e412": "2026-12-01T00:25:34Z",
 "a81ccff474ff5e60": "2026-11-30T21:01:00Z",
 "8332564f797af110": "2026-11-30T09:09:00Z",
-"63135bb0f983f420": "2026-11-29T16:00:00Z"
+"63135bb0f983f420": "2026-11-29T16:00:00Z",
+"376f5bbd286f13ea": "2026-12-01T09:00:59Z",
+"d452828bde52984f": "2026-12-01T12:00:00Z",
+"89790e12e1091076": "2026-12-01T11:59:00Z",
+"4958e58fd8c17739": "2026-12-01T11:33:16Z",
+"1b96852693e7c9d7": "2026-12-01T11:30:08Z",
+"c9c3c22a9acca68e": "2026-12-01T11:15:40Z",
+"4f7a021bd22265f1": "2026-12-01T10:38:36Z",
+"f2c577ca0cca2e18": "2026-12-01T10:02:19Z",
+"eb2844b1833c30a7": "2026-12-01T10:02:10Z",
+"42c13c1983b79f8e": "2026-12-01T10:02:06Z",
+"d5a2321c3e3f7cc1": "2026-12-01T09:54:11Z",
+"73a7524aed181165": "2026-12-01T08:08:29Z",
+"bad40935e77d82c3": "2026-12-01T11:47:14Z",
+"4071c07ee4af4ddd": "2026-12-01T11:38:13Z",
+"876c53e6026bd4be": "2026-12-01T11:15:03Z",
+"24d2a8a3157c40b5": "2026-12-01T11:00:13Z",
+"1e8e96438d5c1767": "2026-12-01T10:41:56Z",
+"211260628bf823d6": "2026-12-01T08:40:20Z",
+"f63d9af534283615": "2026-11-04T08:00:00Z",
+"993435c69ae98965": "2026-11-13T08:00:00Z",
+"77bb4784a5d26a23": "2026-11-30T22:01:00Z",
+"9d5ede21ccd1c16e": "2026-11-30T16:02:00Z",
+"e7927fbfd2583ccf": "2026-11-25T05:15:00Z",
+"e3cfdae3eec863b3": "2026-11-30T11:31:00Z",
+"195494c2caf6b9d7": "2026-11-16T13:21:00Z",
+"d9a4774aa2d827b6": "2026-11-30T19:15:00Z"
 },
 "reports": [
 {
@@ -1848,6 +1874,63 @@
 }
 ],
 "news": [
+{
+"id": "89790e12e1091076",
+"title": "\ud83d\ude4f Giving Tuesday",
+"url": "https://roughdraftatlanta.com/2026/12/01/giving-tuesday/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-01T11:59:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Hello, December Tuesday, Dec. 1 \u2014 It\u2019s Giving Tuesday, an annual day of generosity and community action. Learn more about local charities you can support at the GAgives website . Rough Draft is doing its small part to give back through our new referral program where readers can share this newsletter",
+"social": false,
+"foundAt": "2026-12-01T12:00:33Z"
+},
+{
+"id": "4958e58fd8c17739",
+"title": "House Democrats\u2019 majority in Georgia could depend on the outcome of Tuesday\u2019s legislative runoff",
+"url": "https://roughdraftatlanta.com/2026/12/01/georgia-house-district-151-runoff-democrats-majority/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-01T11:33:16Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"David Wilkerson",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "On Tuesday, some southwest Georgians will cast the final votes in a historic election year, and what they decide could help determine whether Democrats hang on to their narrow control of the state House. Voters in House District 151, which includes parts of Chattahoochee, Dougherty, Marion, Schley, ",
+"social": false,
+"foundAt": "2026-12-01T12:00:33Z"
+},
+{
+"id": "376f5bbd286f13ea",
+"title": "House Democrats\u2019 majority in Georgia could depend on the outcome of Tuesday\u2019s legislative runoff",
+"url": "https://georgiarecorder.com/2026/12/01/house-democrats-majority-in-georgia-could-depend-on-the-outcome-of-tuesdays-legislative-runoff/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-01T09:00:59Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"David Wilkerson",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "Rep. Mike Cheokas and Ethan Wolfe are set to compete in a Dec. 1 runoff. Photos courtesy of Georgia House of Representatives and Ethan Wolfe campaign. On Tuesday, some southwest Georgians will cast the final votes in a historic election year, and what they decide could help determine whether Democra",
+"social": false,
+"foundAt": "2026-12-01T12:00:33Z"
+},
 {
 "id": "df040d3c9921c47f",
 "title": "Georgia House majority faces tests in 2 lawsuits, runoff",
