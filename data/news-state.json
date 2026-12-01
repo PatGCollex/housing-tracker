@@ -1794,7 +1794,22 @@
 "2f7a39d676dbd6a5": "2026-11-24T21:12:24Z",
 "57bd8728522f8358": "2026-11-30T15:28:00Z",
 "f95f524b7e104520": "2026-11-30T14:20:00Z",
-"714abed398a9bb45": "2026-11-30T02:08:00Z"
+"714abed398a9bb45": "2026-11-30T02:08:00Z",
+"57164e61798073d2": "2026-12-01T00:29:29Z",
+"233a3d04e6ad4585": "2026-12-01T06:26:56Z",
+"1d0c7052d5b4a429": "2026-12-01T06:21:51Z",
+"999d6c500346edc9": "2026-12-01T01:47:24Z",
+"4a08367b10ffd41f": "2026-12-01T04:22:43Z",
+"8385358b2664165d": "2026-12-01T04:20:36Z",
+"b6309e304a31dd66": "2026-12-01T03:51:31Z",
+"6cc506c4c9910a96": "2026-12-01T02:40:45Z",
+"0273f6873046a164": "2026-12-01T02:01:21Z",
+"df040d3c9921c47f": "2026-12-01T01:12:52Z",
+"3e1c268521d6bc4d": "2026-12-01T00:44:29Z",
+"052195b5f127e412": "2026-12-01T00:25:34Z",
+"a81ccff474ff5e60": "2026-11-30T21:01:00Z",
+"8332564f797af110": "2026-11-30T09:09:00Z",
+"63135bb0f983f420": "2026-11-29T16:00:00Z"
 },
 "reports": [
 {
@@ -1833,6 +1848,27 @@
 }
 ],
 "news": [
+{
+"id": "df040d3c9921c47f",
+"title": "Georgia House majority faces tests in 2 lawsuits, runoff",
+"url": "https://www.atlantanewsfirst.com/2026/12/01/georgia-house-majority-faces-tests-two-lawsuits-runoff/",
+"outlet": "Atlanta News First",
+"date": "2026-12-01T01:12:52Z",
+"kinds": [
+"staff"
+],
+"people": [
+"Bill Hitchens",
+"Chris Luchey",
+"David Dillie",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Two legal challenges to Georgia House election results and a Tuesday runoff could affect the balance of power in the chamber when lawmakers return to the Capitol in January. A party needs 91 seats to hold a majority in the House. Control of the chamber could help ",
+"social": false,
+"foundAt": "2026-12-01T07:50:50Z"
+},
 {
 "id": "e5aa64df6cb270f5",
 "title": "Voting rights, anti-gerrymandering bills on Dem speaker-to-be\u2019s to-do list",
