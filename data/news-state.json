@@ -1957,7 +1957,48 @@
 "b57ac9c43ec25d5c": "2026-12-01T19:36:27Z",
 "2da6c55d5c3b90ab": "2026-12-01T10:49:00Z",
 "ec14250415b148a6": "2026-12-01T09:26:00Z",
-"14e6b02f6ffe2b42": "2026-12-01T05:27:05Z"
+"14e6b02f6ffe2b42": "2026-12-01T05:27:05Z",
+"c89f06c3474e9589": "2026-12-02T13:00:00Z",
+"7cbbe31cbb964a9c": "2026-12-02T11:56:01Z",
+"69e4d36209d32856": "2026-12-02T11:55:00Z",
+"40adb221d250bd27": "2026-12-02T11:30:00Z",
+"43087244acfb003e": "2026-12-02T11:00:00Z",
+"465859290cf15235": "2026-12-02T12:59:13Z",
+"268989de899aa2f7": "2026-12-02T12:53:33Z",
+"4f932dc9a1e9bc14": "2026-12-02T12:47:16Z",
+"ec07bea401ddd0ab": "2026-12-02T12:47:09Z",
+"cc958f7ff864ff1e": "2026-12-02T12:06:30Z",
+"e114dc7d0d2c0840": "2026-12-02T12:00:17Z",
+"f13278adda4dde0f": "2026-12-02T10:23:38Z",
+"8b71d08349b830a2": "2026-12-02T10:01:14Z",
+"bfebd016973fc227": "2026-12-02T10:00:40Z",
+"d8aa3d9f0ef6aae5": "2026-12-02T09:51:48Z",
+"7dd46d9da94d3366": "2026-12-02T09:51:47Z",
+"a8d8aee0d60c33db": "2026-12-02T14:02:25Z",
+"e76662f4ba78296d": "2026-12-02T13:56:45Z",
+"0a33e98d7635b665": "2026-12-02T13:45:25Z",
+"af1b5b1ad869fd7d": "2026-12-02T13:28:12Z",
+"9e6af0610341a235": "2026-12-02T13:12:22Z",
+"99e5d474646c6a23": "2026-12-02T11:48:46Z",
+"86c6cdc9b5db7d6d": "2026-12-02T11:06:29Z",
+"d78fa4ee5f72905a": "2026-12-02T10:56:26Z",
+"8ad23e9c34cbede1": "2026-12-02T10:01:48Z",
+"222bebb0c10ea7a6": "2026-11-28T03:28:00Z",
+"54aec00ff1622aed": "2026-12-01T10:19:00Z",
+"e095837bd43170e5": "2026-12-01T17:45:00Z",
+"cad637802273d135": "2026-11-30T09:00:00Z",
+"8fe0f96e94675bef": "2026-11-30T08:29:00Z",
+"cee0bdb0f7107ef6": "2026-12-01T22:45:00Z",
+"b6148ef16ef0874a": "2026-11-19T01:00:00Z",
+"0c34e8b6968468c7": "2026-12-02T04:01:00Z",
+"ef2b82c033c3da36": "2026-11-28T02:00:00Z",
+"4005f59ebcbfe5f9": "2026-11-18T08:09:00Z",
+"71352781d3cbd5c8": "2026-11-18T07:56:00Z",
+"759dfa651d7c1307": "2026-11-30T03:20:22Z",
+"54ae13d65f405281": "2026-12-02T03:29:00Z",
+"22d3dcf6c9b12276": "2026-12-01T08:47:00Z",
+"91db69a790b93cd7": "2026-12-01T08:36:00Z",
+"933310bb718d69fa": "2026-11-30T16:00:00Z"
 },
 "reports": [
 {
@@ -1996,6 +2037,38 @@
 }
 ],
 "news": [
+{
+"id": "69e4d36209d32856",
+"title": "\ud83c\udfc6 Best New Restaurants",
+"url": "https://roughdraftatlanta.com/2026/12/02/best-new-restaurants/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-02T11:55:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Mike Cheokas"
+],
+"assignments": 0,
+"snippet": "\u2018Oracle of Omaha\u2019 Wednesday, Dec. 2 \u2014 Warren Buffett, the famed investor known for his advice to buy stock only in businesses you understand and his affinity for junk food , died yesterday at 96. He served on Coca-Cola\u2019s board for 17 years and was its largest shareholder for more than three decades,",
+"social": false,
+"foundAt": "2026-12-02T14:33:39Z"
+},
+{
+"id": "43087244acfb003e",
+"title": "1,200 girls will run the Dec. 5 Girls on the Run 5K in Summerhill",
+"url": "https://roughdraftatlanta.com/2026/12/02/girls-on-the-run-georgia-5k-summerhill/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-02T11:00:00Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "A former 400-meter hurdler at the University of Oregon, Anetra Briggins remembers the first time she ran more than a lap around a track: when she joined a Girls on the Run program at her elementary school in Indianapolis. On Dec. 5, Briggins \u2014 now a member of Girls on the Run Georgia\u2019s Young Profess",
+"social": false,
+"foundAt": "2026-12-02T14:33:39Z"
+},
 {
 "id": "0c8b41b91d5f570b",
 "title": "Republicans win 88th seat in Georgia House runoff",
@@ -3658,6 +3731,27 @@
 "snippet": "Democrats' narrow majority in the Georgie House gives them the opportunity to name chairs to committees on taxes, the budget, the judiciary and other consequential posts.",
 "social": false,
 "foundAt": "2026-11-20T16:52:58Z"
+},
+{
+"id": "b6148ef16ef0874a",
+"title": "With small margins, democratic socialists could have outsized influence in Georgia state House",
+"url": "https://www.yahoo.com/news/politics/articles/small-margins-democratic-socialists-could-090046631.html",
+"outlet": "Bing News",
+"date": "2026-11-19T01:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley",
+"Gabriel Sanchez",
+"Mathewos Samson",
+"Samuel Park",
+"Stacey Evans"
+],
+"assignments": 0,
+"snippet": "Georgia House Representative-elect Mathewos Samson, who identifies as a democratic socialist, is pictured at the state Capitol on Nov. 12, 2026. Alander Rocha/Georgia Recorder For the first time in two decades, Georgia Democrats will control the state House of Representatives when the General Assemb",
+"social": false,
+"foundAt": "2026-12-02T14:33:39Z"
 },
 {
 "id": "dd00bab79cd775f1",
