@@ -1998,7 +1998,57 @@
 "54ae13d65f405281": "2026-12-02T03:29:00Z",
 "22d3dcf6c9b12276": "2026-12-01T08:47:00Z",
 "91db69a790b93cd7": "2026-12-01T08:36:00Z",
-"933310bb718d69fa": "2026-11-30T16:00:00Z"
+"933310bb718d69fa": "2026-11-30T16:00:00Z",
+"570d88e43c3ca5bd": "2026-12-02T16:09:03Z",
+"b13ad314745480be": "2026-12-02T15:12:40Z",
+"58d3a5a705e8a761": "2026-12-02T18:10:40Z",
+"54e20827b3e9f876": "2026-12-02T17:00:00Z",
+"e07f0c63810a2941": "2026-12-02T16:00:00Z",
+"3151c007452b3b0a": "2026-12-02T15:20:43Z",
+"6559584928e30f40": "2026-12-02T14:57:45Z",
+"6a15f6298c6c74f9": "2026-12-02T17:54:04Z",
+"70d2a753c6172edd": "2026-12-02T17:44:17Z",
+"25c57a7ba596695a": "2026-12-02T17:29:47Z",
+"3c4daaf33afb112b": "2026-12-02T17:16:10Z",
+"5e41c4887776af5a": "2026-12-02T16:09:20Z",
+"7112575dec2a8855": "2026-12-02T15:57:01Z",
+"c3ff313b57e1ad7c": "2026-12-02T14:58:09Z",
+"2ac6a46e8a6a0d46": "2026-12-02T14:20:19Z",
+"ae7ed70011c4f7e2": "2026-12-02T14:19:49Z",
+"393d9c105f938e98": "2026-12-02T15:27:38Z",
+"023048507c854ecc": "2026-12-02T17:40:29Z",
+"805d2041693dc4a6": "2026-12-02T17:36:37Z",
+"677cd821adeaaa31": "2026-12-02T16:59:19Z",
+"94228fc961be794c": "2026-12-02T16:53:33Z",
+"425481730bab4501": "2026-12-02T16:52:24Z",
+"9584e81731081131": "2026-12-02T16:41:43Z",
+"ea5316a797325338": "2026-12-02T16:32:23Z",
+"2dc839c362e4b048": "2026-12-02T16:29:25Z",
+"8cfe1b6b66feebae": "2026-12-02T16:28:35Z",
+"100f83ebf48fe5f8": "2026-12-02T16:18:55Z",
+"1286cf9162e7d60b": "2026-12-02T16:07:06Z",
+"cd9fc8695758691b": "2026-12-02T16:00:24Z",
+"c9ca332509118f84": "2026-12-02T15:45:15Z",
+"0f9ac66f273f8eb9": "2026-12-02T14:55:53Z",
+"6faded694497966c": "2026-12-02T15:52:36Z",
+"d1920225159ea85b": "2026-12-02T08:52:00Z",
+"ad7f769b9f80be49": "2026-12-02T07:51:00Z",
+"c84bf208b6cb8795": "2026-12-02T09:24:00Z",
+"1c617c944f1fc213": "2026-12-02T08:21:00Z",
+"7e2ec56cf53c4098": "2026-11-30T16:00:00Z",
+"1c11d655ea137a5f": "2026-11-30T10:46:00Z",
+"40849a05f1d1a77c": "2026-12-02T10:14:00Z",
+"927a06e8670532c4": "2026-12-02T08:30:00Z",
+"c0e0c8e9cdb6b36a": "2026-12-01T22:37:29Z",
+"86e4d869f9901ea4": "2026-12-02T09:30:00Z",
+"4f55226a17fb9ba8": "2026-12-01T14:35:00Z",
+"023a2e33c7f71479": "2026-11-07T11:22:00Z",
+"929f069ca9eeafa4": "2026-11-26T14:39:00Z",
+"a68faccf48060517": "2026-11-09T08:25:00Z",
+"d1089c738dadc4cd": "2026-12-02T08:14:00Z",
+"2cccbffb3161d56b": "2026-11-26T01:30:00Z",
+"7f29f4277667d31b": "2026-12-02T09:14:00Z",
+"e42f49ce0d6572bd": "2026-12-02T06:38:00Z"
 },
 "reports": [
 {
@@ -2038,6 +2088,23 @@
 ],
 "news": [
 {
+"id": "94228fc961be794c",
+"title": "Georgia congressman: Agriculture commissioner-elect should decline oath of office",
+"url": "https://www.atlantanewsfirst.com/2026/12/02/georgia-congressman-agriculture-commissioner-elect-should-decline-oath-office/",
+"outlet": "Atlanta News First",
+"date": "2026-12-02T16:53:33Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Beth Fuller"
+],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 U.S. Rep. Clay Fuller is calling on Georgia Agriculture Commissioner-elect Katherine Juhan-Arnold to decline to take office as she faces an ethics complaint and questions about her qualifications. In a Wednesday interview on Fox News posted on his X account, Fulle",
+"social": false,
+"foundAt": "2026-12-02T18:24:33Z"
+},
+{
 "id": "69e4d36209d32856",
 "title": "\ud83c\udfc6 Best New Restaurants",
 "url": "https://roughdraftatlanta.com/2026/12/02/best-new-restaurants/",
@@ -2068,6 +2135,26 @@
 "snippet": "A former 400-meter hurdler at the University of Oregon, Anetra Briggins remembers the first time she ran more than a lap around a track: when she joined a Girls on the Run program at her elementary school in Indianapolis. On Dec. 5, Briggins \u2014 now a member of Girls on the Run Georgia\u2019s Young Profess",
 "social": false,
 "foundAt": "2026-12-02T14:33:39Z"
+},
+{
+"id": "7f29f4277667d31b",
+"title": "Republicans win 88th seat in Georgia House runoff",
+"url": "https://www.times-georgian.com/news/local/republicans-win-88th-seat-in-georgia-house-runoff/article_7cf187b2-c23a-551a-8e29-b601ae45ae34.html",
+"outlet": "Bing News",
+"date": "2026-12-02T09:14:00Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "The only runoff after the 2026 general election had a Republican state representative holding on to his southwest Georgia seat, giving his party 88 members in the House of Representatives. The victory by Rep. Mike Cheokas, R-Americus, on Tuesday will not undo the Democrats\u2019 majority in the 180-membe",
+"social": false,
+"foundAt": "2026-12-02T18:24:33Z"
 },
 {
 "id": "0c8b41b91d5f570b",
@@ -2518,6 +2605,24 @@
 "snippet": "by Patrick Hickey | Nov 27, 2026 | News | 0 comments We\u2019re already past the post-mortems and soul searchings and into looking ahead at 2028 \u2013 but there is still one last election to be had in Georgia in 2026, and it could be quite consequential for the balance of power in the state House of Represen",
 "social": false,
 "foundAt": "2026-11-27T15:27:19Z"
+},
+{
+"id": "929f069ca9eeafa4",
+"title": "Georgia House candidate suspends campaign after 2 volunteers die in car crash: \"Politics is not a priority\"",
+"url": "https://www.cbsnews.com/atlanta/news/georgia-house-candidate-suspends-campaign-after-2-staffers-die-in-car-crash-politics-is-not-a-priority/",
+"outlet": "Bing News",
+"date": "2026-11-26T14:39:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley",
+"Mike Cheokas"
+],
+"assignments": 0,
+"snippet": "Updated on: November 26, 2026 / 5:38 PM EST / CBS Atlanta A Georgia Republican House candidate has suspended his campaign temporarily after two volunteers were killed in a car crash on Wednesday night. The Georgia House Republicans say Berti Nagy and Blake Henley died in the crash while knocking on ",
+"social": false,
+"foundAt": "2026-12-02T18:24:33Z"
 },
 {
 "id": "53e1d441a8b35295",
