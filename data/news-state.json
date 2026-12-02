@@ -1911,7 +1911,53 @@
 "0c943651ae4e0d3f": "2026-12-01T14:56:20Z",
 "07aaa3cf0f77247f": "2026-12-01T07:52:00Z",
 "71360876e3485007": "2026-12-01T07:40:00Z",
-"80c64baa2e77b8cf": "2026-12-01T06:06:00Z"
+"80c64baa2e77b8cf": "2026-12-01T06:06:00Z",
+"537cbb434655da9e": "2026-12-02T09:00:38Z",
+"4df6d11b7e16d027": "2026-12-02T02:00:33Z",
+"56125e1d2cb50c05": "2026-12-02T01:41:32Z",
+"a394f0e8f2e46298": "2026-12-02T01:05:23Z",
+"0c8b41b91d5f570b": "2026-12-02T02:01:59Z",
+"fd446ed0a23277f2": "2026-12-01T22:00:00Z",
+"6b38431d51b188f2": "2026-12-02T05:29:32Z",
+"5a11a5b224094a8c": "2026-12-02T04:07:42Z",
+"9f1470405da945fb": "2026-12-02T00:14:19Z",
+"64e72462a5f9ee89": "2026-12-02T03:18:08Z",
+"0f3a33b017c116c7": "2026-12-02T05:49:00Z",
+"e6d24c96564465b5": "2026-12-02T05:00:00Z",
+"ee18c7dca1a21396": "2026-12-02T04:23:13Z",
+"74acf49df11c92c1": "2026-12-02T02:45:12Z",
+"a1384408ba58d8e9": "2026-12-02T02:00:12Z",
+"a7cc69b96160f507": "2026-12-02T01:58:47Z",
+"2ec7a7f350c24da5": "2026-12-02T01:16:19Z",
+"fd87169d071b896e": "2026-12-02T00:35:24Z",
+"8833eb1abd48e5d7": "2026-12-02T00:33:11Z",
+"2467578cc19abf5b": "2026-12-02T00:23:56Z",
+"02f467f8536a1ef3": "2026-12-02T00:17:42Z",
+"6a28d0c92dd6009d": "2026-12-01T23:25:39Z",
+"e50f8babe2bc7e91": "2026-12-01T18:15:18Z",
+"6a4b9a60d5810efb": "2026-11-11T08:00:00Z",
+"d041938c1ccf5b52": "2026-12-01T16:00:00Z",
+"f48630bfeb50614c": "2026-11-30T06:34:00Z",
+"437951f5450f5f93": "2026-11-29T23:16:00Z",
+"1637a61eadfbbb4e": "2026-12-01T10:12:00Z",
+"35aaef9b3b674ea4": "2026-12-01T09:33:00Z",
+"a9fc09fa79ee0ac7": "2026-12-01T02:29:00Z",
+"1445dac0339319a2": "2026-12-01T16:00:00Z",
+"074f57d0744f35cd": "2026-12-01T16:00:00Z",
+"d1d4425b04020fc6": "2026-11-30T16:00:00Z",
+"dbace932b00addbe": "2026-11-08T07:57:00Z",
+"5804d146a5b26897": "2026-12-01T09:38:00Z",
+"c4bc6b0c08b6866e": "2026-12-01T07:05:00Z",
+"5445786b55adba5f": "2026-12-01T04:33:00Z",
+"f176b7a792b8215f": "2026-11-30T03:20:22Z",
+"0a6f1de02dfb9dec": "2026-11-29T16:00:00Z",
+"fa8dccb0fff2a116": "2026-11-30T03:00:00Z",
+"ee2fba8f645f8745": "2026-11-23T15:16:00Z",
+"8e0369d51c17b430": "2026-11-18T10:03:00Z",
+"b57ac9c43ec25d5c": "2026-12-01T19:36:27Z",
+"2da6c55d5c3b90ab": "2026-12-01T10:49:00Z",
+"ec14250415b148a6": "2026-12-01T09:26:00Z",
+"14e6b02f6ffe2b42": "2026-12-01T05:27:05Z"
 },
 "reports": [
 {
@@ -1950,6 +1996,47 @@
 }
 ],
 "news": [
+{
+"id": "0c8b41b91d5f570b",
+"title": "Republicans win 88th seat in Georgia House runoff",
+"url": "https://capitol-beat.org/2026/12/republicans-win-88th-seat-in-georgia-house-runoff/?utm_source=rss&utm_medium=rss&utm_campaign=republicans-win-88th-seat-in-georgia-house-runoff",
+"outlet": "Capitol Beat",
+"date": "2026-12-02T02:01:59Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 The only runoff after the 2026 general election had a Republican state representative holding on to his southwest Georgia seat, giving his party 88 members in the House of Representatives. The victory by Rep. Mike Cheokas, R-Americus, on Tuesday will not undo the Democrats\u2019 majority in the",
+"social": false,
+"foundAt": "2026-12-02T09:13:39Z"
+},
+{
+"id": "56125e1d2cb50c05",
+"title": "Republican lawmaker prevails in runoff, expanding GOP bulwark against House Dem majority",
+"url": "https://georgiarecorder.com/2026/12/01/republican-rep-mike-cheokas-prevails-in-runoff-expanding-gop-bulwark-against-house-dem-majority/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-02T01:41:32Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Bill Hitchens",
+"Chris Luchey",
+"David Dillie",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "Rep. Mike Cheokas is poised to maintain his seat after winning a primary in an election year where Democrats made historic gains. Ross Williams/Georgia Recorder Republican voters fended off Democratic efforts to extend last month\u2019s blue wave into a southwest Georgia House district Tuesday. Americus ",
+"social": false,
+"foundAt": "2026-12-02T09:13:39Z"
+},
 {
 "id": "7ee0b97f4725ca46",
 "title": "Sandy Springs Fire Station 1 ground breaking set for spring",
