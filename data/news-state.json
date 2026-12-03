@@ -2166,7 +2166,57 @@
 "4039098b9dcb5267": "2026-11-23T08:00:00Z",
 "561cc465b97684de": "2026-12-02T17:24:17Z",
 "39d09911f2d754ff": "2026-12-02T01:59:36Z",
-"7c95bfa6bf01aed6": "2026-12-03T04:03:00Z"
+"7c95bfa6bf01aed6": "2026-12-03T04:03:00Z",
+"e8cd0c241023902e": "2026-12-03T15:12:01Z",
+"bc2c056678699fb9": "2026-12-03T17:53:09Z",
+"5f194f8a71bee79f": "2026-12-03T16:45:00Z",
+"baec4b1606ebc2da": "2026-12-03T16:32:34Z",
+"df4521ffdec13868": "2026-12-03T15:57:36Z",
+"72677e85f6c613d5": "2026-12-03T15:54:47Z",
+"9c7df20e8f90ae1d": "2026-12-03T18:38:30Z",
+"ba207b818dd76516": "2026-12-03T17:48:17Z",
+"6e3b8a3a29add9f9": "2026-12-03T17:34:54Z",
+"4c8c39f519608e40": "2026-12-03T17:33:00Z",
+"e06425e3f938a5a1": "2026-12-03T16:21:51Z",
+"86d0e24c542cae0a": "2026-12-03T16:10:35Z",
+"f808b9259667ecb7": "2026-12-03T15:28:16Z",
+"b12ec4257733e5c4": "2026-12-03T14:26:00Z",
+"f67f9dd8186aef8e": "2026-12-03T13:43:18Z",
+"aa567873069258a5": "2026-12-03T18:55:00Z",
+"66488f74a305ad86": "2026-12-03T18:27:32Z",
+"7050a6245fce9b41": "2026-12-03T18:16:16Z",
+"9a91eab6edb2850e": "2026-12-03T18:10:58Z",
+"59601d31ff658fea": "2026-12-03T18:10:22Z",
+"95a77b7ab0a7c1e3": "2026-12-03T18:00:06Z",
+"57f9481437ce51f5": "2026-12-03T17:42:12Z",
+"5b0655e3f98dd0e4": "2026-12-03T17:20:28Z",
+"8c02900078693c60": "2026-12-03T17:08:53Z",
+"913bd41bbe5a55e5": "2026-12-03T16:57:30Z",
+"95ffd0670a9f563d": "2026-12-03T16:50:29Z",
+"b800fd3dcf9424c2": "2026-12-03T16:34:38Z",
+"00d31572500e9ff0": "2026-12-03T16:28:36Z",
+"d6dc7857ff791f02": "2026-12-03T16:27:46Z",
+"7e545b5773b91bd1": "2026-12-03T16:16:54Z",
+"2a2cc071b3feda0c": "2026-11-23T08:00:00Z",
+"33f934e9141d8e98": "2026-12-03T07:29:00Z",
+"ccec882061016d5d": "2026-11-04T08:00:00Z",
+"8ca57ff74aea46d0": "2026-12-03T09:42:00Z",
+"20a9b120be35f989": "2026-11-12T08:00:00Z",
+"5e9fcf79a251cb2a": "2026-12-02T13:33:40Z",
+"fa73b74ab912af46": "2026-12-03T13:52:18Z",
+"f54a13f9b2d2c6ea": "2026-12-02T11:21:00Z",
+"8275088fd6a2efae": "2026-11-17T23:43:00Z",
+"910c98fb3f855c9c": "2026-12-03T09:23:17Z",
+"b63bc5894c54fd43": "2026-12-03T05:11:00Z",
+"8b1a014d150d48aa": "2026-12-03T00:58:00Z",
+"1c8f99e2b4ac4e9b": "2026-12-03T02:11:39Z",
+"8b4f5be0abc1258a": "2026-12-03T05:52:00Z",
+"33f9fd242eb45541": "2026-12-02T03:00:00Z",
+"3b012b88f2239c9a": "2026-11-24T08:00:00Z",
+"40a0cabaa50b1b02": "2026-12-01T02:00:00Z",
+"52f065a90a09561a": "2026-12-01T17:36:00Z",
+"d64f62f1dfdeaf73": "2026-11-11T08:00:00Z",
+"c1e9fcee0b59a9f2": "2026-12-03T05:19:16Z"
 },
 "reports": [
 {
@@ -2205,6 +2255,24 @@
 }
 ],
 "news": [
+{
+"id": "e8cd0c241023902e",
+"title": "Often overlooked, lieutenant governors gain influence after midterms",
+"url": "https://georgiarecorder.com/2026/12/03/repub/often-overlooked-lieutenant-governors-gain-influence-after-midterms/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-03T15:12:01Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Josh McLaurin"
+],
+"assignments": 0,
+"snippet": "Georgia state Sen. Josh McLaurin, a Democrat, speaks in the Georgia State Capitol in this file photo. McLaurin was elected to become the state\u2019s next lieutenant governor, and will preside over the Republican-controlled state Senate next year. (Photo by Ross Williams/Georgia Recorder) November\u2019s midt",
+"social": false,
+"foundAt": "2026-12-03T18:58:38Z"
+},
 {
 "id": "3b4be918d9fe6a29",
 "title": "\u2753 Jail deal in limbo",
@@ -5536,6 +5604,21 @@
 "snippet": "Georgia House Democrats nominate Columbus Rep. Carolyn Hugley for speaker WTVM.com",
 "social": false,
 "foundAt": "2026-11-24T16:07:37Z"
+},
+{
+"id": "20a9b120be35f989",
+"title": "Watch Georgia selects first Black woman to serve as house speaker - FOX LOCAL Atlanta",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1Bzc2NLRjBsWHlJVkdjMm1LbkdNaFZZN1FaeXAxal91Wnc0ekpnLXo4NlRVeVpURVRERFBmQjlzb19hSTZfMlE0cElZRXZSQnBBOWt0b08tZDdrUWI2NUt3TC1pTFVKa0hFcExtblNTclpid1ZxamlSYU9iUjNPTGFrVEE5VERVYkVZVDNCRjgxTUEwc0V6b3EzNk4wOXROa3ZqOVJ2ZjB6ODFvazdVRQ?oc=5",
+"outlet": "FOX One",
+"date": "2026-11-12T08:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Watch Georgia selects first Black woman to serve as house speaker - FOX LOCAL Atlanta FOX One",
+"social": false,
+"foundAt": "2026-12-03T18:58:38Z"
 },
 {
 "id": "34aa171b57af8597",
