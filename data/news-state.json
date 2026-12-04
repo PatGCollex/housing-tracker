@@ -2292,7 +2292,39 @@
 "9d7d46fc465f4a40": "2026-12-03T20:05:23Z",
 "3ec44f93bb427f1d": "2026-12-03T08:28:00Z",
 "2de0a71d812d062c": "2026-12-03T05:53:00Z",
-"ca8512cd0bbb7639": "2026-12-03T05:19:00Z"
+"ca8512cd0bbb7639": "2026-12-03T05:19:00Z",
+"4bd64e8a94715ca2": "2026-12-04T09:00:49Z",
+"39bee7090f6426a3": "2026-12-04T11:00:00Z",
+"fdf8d1fd437fe37f": "2026-12-03T23:00:00Z",
+"8cb7860c682a1a9b": "2026-12-04T10:58:46Z",
+"3940c98bea5b7dd0": "2026-12-04T10:01:07Z",
+"f9a6e6ba17c08388": "2026-12-04T10:00:49Z",
+"149402d0da93f70e": "2026-12-04T10:00:25Z",
+"2844bb020fc5a7d8": "2026-12-04T10:00:13Z",
+"8e77b7213bcb9062": "2026-12-04T07:12:34Z",
+"cc1e9afd5a7f4679": "2026-12-04T06:32:22Z",
+"bd48a1957d01d177": "2026-12-04T11:00:01Z",
+"f0e6abfb6643ae24": "2026-12-04T10:42:52Z",
+"00aea57a449c140b": "2026-12-04T07:20:16Z",
+"b68601f4cf21c0bb": "2026-12-04T09:06:29Z",
+"48c60accebe9e09e": "2026-11-06T08:00:00Z",
+"a822f5f1d7c0852e": "2026-12-02T10:30:00Z",
+"151a99d794d03088": "2026-11-05T08:00:00Z",
+"086eb880dca37f9d": "2026-12-01T01:00:00Z",
+"9b14a4aaa16b6008": "2026-11-16T08:00:00Z",
+"5022a8b383ccc3ef": "2026-12-03T10:44:00Z",
+"3a3b43518d28df01": "2026-11-12T16:20:00Z",
+"561bef4c26680ac3": "2026-12-04T03:24:00Z",
+"ff21583f9858c74a": "2026-12-04T01:00:00Z",
+"f39282501de33a9c": "2026-12-03T16:40:00Z",
+"fb7f11ac6c256632": "2026-11-24T08:00:00Z",
+"3d8695707ef3bfdd": "2026-11-06T08:00:00Z",
+"16de1378c1bfd86b": "2026-12-03T11:23:27Z",
+"bf863b707e9dfc96": "2026-11-18T08:08:00Z",
+"cbdb2ea9156c2034": "2026-12-03T15:04:00Z",
+"cf1c7a6a33dad5e2": "2026-12-03T14:20:00Z",
+"f79654d9cf5dc460": "2026-11-10T08:00:00Z",
+"978ee6de626f7700": "2026-12-03T05:19:00Z"
 },
 "reports": [
 {
@@ -2331,6 +2363,59 @@
 }
 ],
 "news": [
+{
+"id": "4bd64e8a94715ca2",
+"title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
+"url": "https://georgiarecorder.com/2026/12/04/georgias-new-legislative-office-building-is-ready-for-the-2027-session/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-04T09:00:49Z",
+"kinds": [
+"assignment",
+"staff"
+],
+"people": [
+"Ben Watson",
+"Kasey Carpenter"
+],
+"assignments": 0,
+"snippet": "The new Legislative Office Building, or LOB, will house lawmaker's offices, committee rooms, public meeting spaces and even a gift shop. Maya Homan/Georgia Recorder Georgia\u2019s new legislative office building is set to make its debut this winter, opening in time to provide a sparkling and more spaciou",
+"social": false,
+"foundAt": "2026-12-04T11:38:26Z"
+},
+{
+"id": "ff21583f9858c74a",
+"title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
+"url": "https://www.yahoo.com/news/politics/articles/georgia-legislative-office-building-ready-090049126.html",
+"outlet": "Bing News",
+"date": "2026-12-04T01:00:00Z",
+"kinds": [
+"assignment",
+"staff"
+],
+"people": [
+"Ben Watson",
+"Kasey Carpenter"
+],
+"assignments": 0,
+"snippet": "The new Legislative Office Building, or LOB, will house lawmaker's offices, committee rooms, public meeting spaces and even a gift shop. Maya Homan/Georgia Recorder Georgia's new legislative office building is set to make its debut this winter, opening in time to provide a sparkling and more spaciou",
+"social": false,
+"foundAt": "2026-12-04T11:38:26Z"
+},
+{
+"id": "fdf8d1fd437fe37f",
+"title": "\ud83d\udd4e Eight crazy nights",
+"url": "https://roughdraftatlanta.com/2026/12/03/eight-crazy-nights-2/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-03T23:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Hanukkah, oh Hanukkah Thursday, Dec. 3 (23 Kislev 5787) \u2014 Hanukkah starts at sundown on Friday, Dec. 4. If you\u2019re still looking for ways to celebrate, we have lots of options for you in this newsletter. But first, we want to make sure you\u2019re up to speed on the latest national and international headl",
+"social": false,
+"foundAt": "2026-12-04T11:38:26Z"
+},
 {
 "id": "3b42df9e12f443f4",
 "title": "Parents across 8 states sue Google over AI in schools",
@@ -2688,6 +2773,27 @@
 "snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Two legal challenges to Georgia House election results and a Tuesday runoff could affect the balance of power in the chamber when lawmakers return to the Capitol in January. A party needs 91 seats to hold a majority in the House. Control of the chamber could help ",
 "social": false,
 "foundAt": "2026-12-01T07:50:50Z"
+},
+{
+"id": "086eb880dca37f9d",
+"title": "House Democrats\u2019 majority in Georgia could depend on the outcome of Tuesday\u2019s legislative runoff",
+"url": "https://www.yahoo.com/news/politics/articles/house-democrats-majority-georgia-could-090059366.html",
+"outlet": "Bing News",
+"date": "2026-12-01T01:00:00Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"David Wilkerson",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "Rep. Mike Cheokas and Ethan Wolfe are set to compete in a Dec. 1 runoff. Photos courtesy of Georgia House of Representatives and Ethan Wolfe campaign. On Tuesday, some southwest Georgians will cast the final votes in a historic election year, and what they decide could help determine whether Democra",
+"social": false,
+"foundAt": "2026-12-04T11:38:26Z"
 },
 {
 "id": "e5aa64df6cb270f5",
@@ -4912,6 +5018,21 @@
 "snippet": "Cynthia Anderson, a 53-year-old insurance agent, shows off her \"I voted\" stickers outside a Fulton County polling place on Nov. 3, 2026. Maya Homan/Georgia Recorder Dondell Patterson spent much of Election Day nervously awaiting the results. Months after launching her own unsuccessful bid for chief ",
 "social": false,
 "foundAt": "2026-11-20T16:52:58Z"
+},
+{
+"id": "9b14a4aaa16b6008",
+"title": "Georgia Senate Democrats elect new members to leadership team",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVphVlZNM05NWnJaUVNmMkJBMTFMSXlFNVp6bDdtQlMxS2FKSUMwYy1iWndZaEc1eldqNmwzdkc2ME5qdGxoODBPYkhfeC1ONTRzQk9UZTJZQ0pCTG5seHdTVjBmdFhGeDFuRDh1aUNCVjJWUU5rSldXcFJHMlprd0lpWjZHVzYwRHFwdw?oc=5",
+"outlet": "AOL.co.uk",
+"date": "2026-11-16T08:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Georgia Senate Democrats elect new members to leadership team AOL.co.uk",
+"social": false,
+"foundAt": "2026-12-04T11:38:26Z"
 },
 {
 "id": "e3e584bb121d08f2",
