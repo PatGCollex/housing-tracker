@@ -2482,7 +2482,28 @@
 "ae472ad436e16681": "2026-11-19T13:56:00Z",
 "4350a7000d1a12f5": "2026-11-16T18:53:00Z",
 "d441661cede1d6ce": "2026-12-05T02:02:00Z",
-"3c88aa975092545a": "2026-12-02T01:44:00Z"
+"3c88aa975092545a": "2026-12-02T01:44:00Z",
+"53a360f973f599a8": "2026-12-05T18:20:13Z",
+"c7843b26f4604894": "2026-12-05T16:59:35Z",
+"feaa5d473792a7e4": "2026-12-05T16:45:02Z",
+"24e754a2c0f683aa": "2026-12-05T16:14:33Z",
+"75f475b6822f2ab2": "2026-12-05T15:59:15Z",
+"a9ed075d78091da0": "2026-12-05T15:34:12Z",
+"b935427fc63bc5ef": "2026-12-05T19:22:00Z",
+"a21d53f08f407f18": "2026-12-05T17:37:00Z",
+"f212913975da7292": "2026-12-05T16:00:00Z",
+"9ff6a49e852522ba": "2026-12-05T15:00:00Z",
+"4acd9b72baa31aa3": "2026-12-05T19:11:58Z",
+"e67eb63fd5f98678": "2026-12-05T17:35:45Z",
+"3fc560d3cf2c4e2b": "2026-12-05T16:23:05Z",
+"2acc1de5b19a5fe1": "2026-12-05T17:50:32Z",
+"45f26496e75efbab": "2026-12-05T19:03:42Z",
+"991b6bcbac46d743": "2026-12-05T18:58:36Z",
+"656c5f335531c979": "2026-12-05T18:13:50Z",
+"ded09aaa17db157d": "2026-12-05T17:38:28Z",
+"3ecf42ca2bcb3c60": "2026-12-05T17:02:16Z",
+"616508585e784177": "2026-11-20T14:15:00Z",
+"d109a19f7e9b30dd": "2026-12-05T07:00:00Z"
 },
 "reports": [
 {
@@ -2521,6 +2542,25 @@
 }
 ],
 "news": [
+{
+"id": "feaa5d473792a7e4",
+"title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
+"url": "https://thecurrentga.org/2026/12/05/georgias-new-legislative-office-building-is-ready-for-the-2027-session/",
+"outlet": "The Current",
+"date": "2026-12-05T16:45:02Z",
+"kinds": [
+"assignment",
+"staff"
+],
+"people": [
+"Ben Watson",
+"Kasey Carpenter"
+],
+"assignments": 0,
+"snippet": "Georgia\u2019s new legislative office building is set to make its debut this winter, opening in time to provide a sparkling and more spacious public venue when the lawmaking cranks back up in January. Known simply for now as the Legislative Office Building, or LOB, the $375 million project will house com",
+"social": false,
+"foundAt": "2026-12-05T19:26:03Z"
+},
 {
 "id": "4014ebb85c9de9a7",
 "title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
