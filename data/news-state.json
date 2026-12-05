@@ -2503,7 +2503,21 @@
 "ded09aaa17db157d": "2026-12-05T17:38:28Z",
 "3ecf42ca2bcb3c60": "2026-12-05T17:02:16Z",
 "616508585e784177": "2026-11-20T14:15:00Z",
-"d109a19f7e9b30dd": "2026-12-05T07:00:00Z"
+"d109a19f7e9b30dd": "2026-12-05T07:00:00Z",
+"4431a5c57d9eaf3c": "2026-12-05T22:01:00Z",
+"49639c70a4210454": "2026-12-05T19:59:09Z",
+"120b7e81ffee05f7": "2026-12-04T21:27:37Z",
+"0c754b7c7d2380b3": "2026-12-05T22:53:56Z",
+"67717c8fd5f048f7": "2026-12-05T22:43:14Z",
+"4a56d4277ae7d7ee": "2026-12-05T21:45:12Z",
+"f00eba8a06cfabcf": "2026-12-05T21:12:57Z",
+"c82082a4ae708be1": "2026-12-05T20:22:42Z",
+"5d074640243d53ad": "2026-12-05T20:06:23Z",
+"f331637ef4ceb911": "2026-12-03T00:23:00Z",
+"3c4eb4980a93ff31": "2026-12-04T05:42:00Z",
+"7fa4d15fccf1edb0": "2026-12-03T20:25:00Z",
+"c3b535744f1c3dd4": "2026-12-05T19:52:17Z",
+"30eb34637a0f6e63": "2026-12-03T11:05:00Z"
 },
 "reports": [
 {
@@ -2542,6 +2556,21 @@
 }
 ],
 "news": [
+{
+"id": "4a56d4277ae7d7ee",
+"title": "Georgia\u2019s Sacovie White-Helton opens SEC championship scoring with 56-yard punt return touchdown",
+"url": "https://www.atlantanewsfirst.com/2026/12/05/ugas-sacovie-white-helton-opens-scoring-sec-championship-with-return-td/",
+"outlet": "Atlanta News First",
+"date": "2026-12-05T21:45:12Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Georgia punt returner Sacovie White-Helton opened the scoring in Saturday\u2019s SEC championship game with a 56-yard touchdown. With 8:52 left in the first quarter, White-Helton returned a Mac Chiumento punt for his first punt return touchdown as a Bulldog and the lon",
+"social": false,
+"foundAt": "2026-12-05T23:22:15Z"
+},
 {
 "id": "feaa5d473792a7e4",
 "title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
