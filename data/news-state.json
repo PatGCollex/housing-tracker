@@ -2427,7 +2427,22 @@
 "6732f28be5e10f0e": "2026-11-07T07:15:00Z",
 "ec7cc7d8de7d6341": "2026-12-02T17:47:54Z",
 "d15b2d741ad2276f": "2026-12-04T13:20:00Z",
-"dd4650be9c9f34cf": "2026-12-04T12:51:00Z"
+"dd4650be9c9f34cf": "2026-12-04T12:51:00Z",
+"0ffc3345bad43fb7": "2026-12-05T03:52:19Z",
+"9c8967e97f569c9f": "2026-12-05T04:25:49Z",
+"4e98b530bd2e791d": "2026-12-05T04:19:17Z",
+"6a7ace79a7c3ff36": "2026-12-05T03:46:11Z",
+"cf7a6657debc77a2": "2026-12-05T02:59:54Z",
+"1f5bdfc85043be45": "2026-12-05T02:13:14Z",
+"9a2ecab49a956bf9": "2026-12-05T01:48:23Z",
+"e821d1a0cb0027b7": "2026-12-05T01:01:28Z",
+"751b1f38b760a713": "2026-12-04T09:49:00Z",
+"69f7bce4d6a7a4ed": "2026-12-03T10:09:00Z",
+"6ed584ff040840ce": "2026-12-04T01:46:00Z",
+"1576232a20e520a9": "2026-12-02T17:04:00Z",
+"c46d0664eac00c13": "2026-12-04T07:18:00Z",
+"3c67b69a1da3ea99": "2026-12-03T10:15:00Z",
+"7c82838b651562b9": "2026-12-05T12:00:00Z"
 },
 "reports": [
 {
@@ -2466,6 +2481,21 @@
 }
 ],
 "news": [
+{
+"id": "7c82838b651562b9",
+"title": "Bottoms tapped Statesboro Mayor Jonathan McCollar to chair a transition committee, per WSAV. He said it gives Statesboro and other rural com",
+"url": "https://bsky.app/profile/realgj2.bsky.social/post/3n3vehtn5za2j",
+"outlet": "Bluesky (@realgj2.bsky.social)",
+"date": "2026-12-05T12:00:00Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Bottoms tapped Statesboro Mayor Jonathan McCollar to chair a transition committee, per WSAV. He said it gives Statesboro and other rural communities a voice in the next administration. FBA question: will rural Black Georgia get policy, or just a seat? Tell me below. #GApol",
+"social": true,
+"foundAt": "2026-12-05T04:37:56Z"
+},
 {
 "id": "67d1bb9ffdcf4092",
 "title": "Virus suppression for Americans living with HIV reaches record high",
