@@ -2392,7 +2392,42 @@
 "bc93863076d569d9": "2026-11-26T08:00:00Z",
 "64fa70da879e7cdf": "2026-12-04T10:15:00Z",
 "49b0b21f942902a9": "2026-12-04T09:18:00Z",
-"2acd487ee6440dba": "2026-12-03T20:05:00Z"
+"2acd487ee6440dba": "2026-12-03T20:05:00Z",
+"67d1bb9ffdcf4092": "2026-12-04T22:57:52Z",
+"8a3a9b15bc6a6639": "2026-12-04T18:45:00Z",
+"85d0b099f3c77a6e": "2026-12-04T18:45:00Z",
+"d1a7722c759e7158": "2026-12-04T17:00:00Z",
+"ea03ae0057478848": "2026-12-04T23:47:24Z",
+"27e8e957fbbbc465": "2026-12-04T20:54:00Z",
+"decaa4b109953bce": "2026-12-04T20:49:06Z",
+"8388043e274213e5": "2026-12-04T20:32:52Z",
+"0f7d38d5bef33e57": "2026-12-04T20:27:08Z",
+"a75f2c802a75ec75": "2026-12-04T20:00:29Z",
+"a0227adf25fb91b7": "2026-12-04T23:45:02Z",
+"e68092ab6bb8a7c0": "2026-12-04T23:29:59Z",
+"44c3b2624b3df57a": "2026-12-04T22:55:14Z",
+"d441b9af94286beb": "2026-12-04T22:44:04Z",
+"338c74f1d0a3a0d9": "2026-12-04T22:26:27Z",
+"bf4aa1b80953ee2d": "2026-12-04T22:21:39Z",
+"076783a39a949ecd": "2026-12-04T22:10:57Z",
+"87e3284831cebb4e": "2026-12-04T22:01:56Z",
+"3444e831d96f0719": "2026-12-04T21:41:22Z",
+"2fae761c59efdd62": "2026-12-04T21:41:13Z",
+"895cb321bfe61911": "2026-12-04T21:31:35Z",
+"f6ec46f9cfaaa0a4": "2026-12-04T21:24:50Z",
+"4742d81161083294": "2026-12-04T20:47:50Z",
+"80e5f10ba986e4fd": "2026-12-04T20:29:26Z",
+"d365fb55fbed0713": "2026-12-04T20:17:32Z",
+"5933995b9332735a": "2026-12-04T20:08:14Z",
+"2010ac030c15684a": "2026-12-04T20:03:41Z",
+"9089fa1f2ffc44ce": "2026-12-04T21:59:00Z",
+"c07eaad3532f469f": "2026-12-03T16:00:00Z",
+"8b7b064698b83bd0": "2026-12-04T16:29:00Z",
+"c77501baa21140b1": "2026-12-04T09:49:00Z",
+"6732f28be5e10f0e": "2026-11-07T07:15:00Z",
+"ec7cc7d8de7d6341": "2026-12-02T17:47:54Z",
+"d15b2d741ad2276f": "2026-12-04T13:20:00Z",
+"dd4650be9c9f34cf": "2026-12-04T12:51:00Z"
 },
 "reports": [
 {
@@ -2431,6 +2466,21 @@
 }
 ],
 "news": [
+{
+"id": "67d1bb9ffdcf4092",
+"title": "Virus suppression for Americans living with HIV reaches record high",
+"url": "https://georgiarecorder.com/2026/12/04/virus-suppression-for-americans-living-with-hiv-reaches-record-high/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-04T22:57:52Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Health Resources and Services Administration Administrator Thomas J. Engels, left, came to Atlanta on Friday, Dec. 4, 2026 to announce a new milestone for the nation's Ryan White HIV/AIDS Program at Grady Health System's Ponce de Leon Center. Eric Paul Leue, right, is vice president of HIV services ",
+"social": false,
+"foundAt": "2026-12-05T00:00:20Z"
+},
 {
 "id": "ee239acceee55d20",
 "title": "Scores on new English tests show about half of Georgia students ready for next grade",
