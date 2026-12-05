@@ -2442,7 +2442,47 @@
 "1576232a20e520a9": "2026-12-02T17:04:00Z",
 "c46d0664eac00c13": "2026-12-04T07:18:00Z",
 "3c67b69a1da3ea99": "2026-12-03T10:15:00Z",
-"7c82838b651562b9": "2026-12-05T12:00:00Z"
+"7c82838b651562b9": "2026-12-05T12:00:00Z",
+"021cc1b3ff6409a5": "2026-12-05T09:00:07Z",
+"4014ebb85c9de9a7": "2026-12-05T14:32:00Z",
+"5ab2c1f5806c5b74": "2026-12-05T12:55:00Z",
+"eb7617367f256a4c": "2026-12-05T12:30:00Z",
+"c7d59e2a85cd143f": "2026-12-05T12:25:30Z",
+"38d5276b034ea0c1": "2026-12-05T12:41:18Z",
+"f7c987b9a8c329d7": "2026-12-05T12:41:18Z",
+"815121e952dc5d55": "2026-12-05T12:40:00Z",
+"46411060a30faeb5": "2026-12-05T12:00:09Z",
+"9f438a37cebb8bdb": "2026-12-05T10:43:08Z",
+"2e05391777adcd98": "2026-12-05T10:02:05Z",
+"dee0d2863db52f2d": "2026-12-05T10:00:37Z",
+"cec33d7e836bef52": "2026-12-05T10:00:33Z",
+"ff6dfbfcd38d8d96": "2026-12-05T05:33:26Z",
+"a3e81d161d901cf0": "2026-12-05T05:01:08Z",
+"eb6116f3283f50d8": "2026-12-05T14:32:07Z",
+"fba9e71883a4f50e": "2026-12-05T14:20:06Z",
+"780b217462f1a224": "2026-12-05T14:14:16Z",
+"3255149f07acb94a": "2026-12-05T13:36:01Z",
+"d1448da7a4e71981": "2026-12-05T10:27:01Z",
+"0ce9570df765f5e0": "2026-12-05T06:33:52Z",
+"6e9b486f4604dc4d": "2026-12-05T04:17:40Z",
+"62d012cbeab27c20": "2026-11-20T11:27:00Z",
+"162813cc84cd13fc": "2026-11-11T08:00:00Z",
+"d92e775bce206011": "2026-12-05T06:31:00Z",
+"642477a004a0146f": "2026-12-05T05:28:00Z",
+"d204bb37d10063ed": "2026-12-04T09:49:00Z",
+"ac17eeff8639f113": "2026-11-20T13:24:00Z",
+"877d5715f9d60743": "2026-11-20T02:25:00Z",
+"a86b1e9dbc29c67e": "2026-12-04T12:03:00Z",
+"896dcd960bb61c0b": "2026-11-20T20:37:00Z",
+"7f5736bdf17cfc66": "2026-11-20T06:36:00Z",
+"6e2c91f14a7e414f": "2026-11-06T08:00:00Z",
+"42eb6ebe51c75519": "2026-11-20T12:08:00Z",
+"524f485d898b14bc": "2026-11-20T06:44:00Z",
+"7ef2833b69f6400f": "2026-11-19T14:11:00Z",
+"ae472ad436e16681": "2026-11-19T13:56:00Z",
+"4350a7000d1a12f5": "2026-11-16T18:53:00Z",
+"d441661cede1d6ce": "2026-12-05T02:02:00Z",
+"3c88aa975092545a": "2026-12-02T01:44:00Z"
 },
 "reports": [
 {
@@ -2481,6 +2521,40 @@
 }
 ],
 "news": [
+{
+"id": "4014ebb85c9de9a7",
+"title": "Georgia\u2019s new legislative office building is ready for the 2027 session",
+"url": "https://roughdraftatlanta.com/2026/12/05/georgia-new-legislative-office-building-2027-session/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-05T14:32:00Z",
+"kinds": [
+"assignment",
+"staff"
+],
+"people": [
+"Ben Watson",
+"Kasey Carpenter"
+],
+"assignments": 0,
+"snippet": "Georgia\u2019s new legislative office building is set to make its debut this winter, opening in time to provide a sparkling and more spacious public venue when the lawmaking cranks back up in January. Georgia Building Authority chief of staff Gerald Pilgrim shows off one of the committee rooms in the new",
+"social": false,
+"foundAt": "2026-12-05T14:37:15Z"
+},
+{
+"id": "5ab2c1f5806c5b74",
+"title": "\ud83c\udfc8 SEC Championship swan song",
+"url": "https://roughdraftatlanta.com/2026/12/05/sec-championship-swan-song/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-05T12:55:00Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "UGA \u2013 UT Saturday, Dec. 5 \u2014 The No. 1 Georgia Bulldogs take on the third-ranked Texas Longhorns in the SEC Championship today at 4 p.m. at Mercedes-Benz Stadium (95.5 FM; ABC). It\u2019s the last SEC Championship, marking the end of an era before the College Football Playoff expands to 24 teams next seas",
+"social": false,
+"foundAt": "2026-12-05T14:37:15Z"
+},
 {
 "id": "7c82838b651562b9",
 "title": "Bottoms tapped Statesboro Mayor Jonathan McCollar to chair a transition committee, per WSAV. He said it gives Statesboro and other rural com",
@@ -5001,6 +5075,24 @@
 "snippet": "In January 2027, a new Georgia General Assembly begins with new faces after this month\u2019s elections. The Georgia State Senate Democrats and the Republican State House members elected new leaders Monday. At the State Capitol, House Republicans find themselves in the minority for the first time in more",
 "social": false,
 "foundAt": "2026-11-23T16:20:17Z"
+},
+{
+"id": "4350a7000d1a12f5",
+"title": "GA General Assembly: In January, State House gavel passes to new leadership",
+"url": "https://www.yahoo.com/news/politics/articles/ga-general-assembly-january-state-022429960.html",
+"outlet": "Bing News",
+"date": "2026-11-16T18:53:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Carolyn Hugley",
+"Jon Burns"
+],
+"assignments": 0,
+"snippet": "In January 2027, a new Georgia General Assembly begins with new faces after this month's elections. The Georgia State Senate Democrats and the Republican State House members elected new leaders Monday. At the State Capitol, House Republicans find themselves in the minority for the first time in more",
+"social": false,
+"foundAt": "2026-12-05T14:37:15Z"
 },
 {
 "id": "ddd12b91e118d440",
