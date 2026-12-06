@@ -2569,7 +2569,39 @@
 "cdb0ad982cd7626a": "2026-11-06T09:36:00Z",
 "38c5e9e97b09f491": "2026-11-04T08:02:00Z",
 "caed96fb7ae1f9b5": "2026-12-03T16:00:00Z",
-"11680f82f662513c": "2026-12-03T13:28:00Z"
+"11680f82f662513c": "2026-12-03T13:28:00Z",
+"baf61a58751948fc": "2026-12-06T13:00:00Z",
+"7a70c1b3d9304a41": "2026-12-06T13:00:00Z",
+"754dae7a988e4387": "2026-12-06T11:34:00Z",
+"25323a7465cb400b": "2026-12-06T11:32:52Z",
+"16d59b92fc11aa65": "2026-12-06T14:11:28Z",
+"2b9ebfa6848e867e": "2026-12-06T14:11:26Z",
+"b6291beaa176a23a": "2026-12-06T12:25:35Z",
+"7d3ed33de9733b23": "2026-12-06T12:00:20Z",
+"e8cc9e82ec67227c": "2026-12-06T10:00:25Z",
+"54d8be47286c8902": "2026-12-06T09:20:25Z",
+"86b8f780ac9f47d1": "2026-12-06T08:53:45Z",
+"ba9e08eb1143af92": "2026-12-06T14:37:05Z",
+"f9938c6ce57bd4a1": "2026-12-06T14:04:44Z",
+"6a8da36ad34bc834": "2026-12-06T13:57:48Z",
+"cfc97714f793559d": "2026-12-06T10:22:07Z",
+"1ac6b3ba0e5a493a": "2026-12-06T05:41:29Z",
+"0303d07f5d44af4a": "2026-11-23T08:00:00Z",
+"ea30a92767370f31": "2026-11-19T08:00:00Z",
+"db312d298164a61c": "2026-12-03T02:58:00Z",
+"2ab98fe2948a23e1": "2026-12-05T16:01:00Z",
+"b4c341dc830de487": "2026-12-04T09:49:00Z",
+"a9f78fe41865d455": "2026-12-04T06:20:00Z",
+"9848679289cee582": "2026-12-04T21:10:34Z",
+"8a5467dcd279b448": "2026-11-10T08:00:00Z",
+"57c08a1876f3c4fb": "2026-12-02T20:07:00Z",
+"05d06ebe92193c2b": "2026-11-19T09:32:00Z",
+"26af274599454fd4": "2026-11-19T03:31:00Z",
+"1bc91e8a16bbcd66": "2026-11-21T10:05:00Z",
+"1ac19babb577134a": "2026-12-03T19:17:00Z",
+"6f7ea88aec7e6638": "2026-12-06T00:08:00Z",
+"b206bdb40743404a": "2026-12-05T17:24:00Z",
+"34773e032db74d51": "2026-12-02T22:12:00Z"
 },
 "reports": [
 {
@@ -2608,6 +2640,22 @@
 }
 ],
 "news": [
+{
+"id": "baf61a58751948fc",
+"title": "\ud83d\udcda Must-read books",
+"url": "https://roughdraftatlanta.com/2026/12/06/must-read-books/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-06T13:00:00Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Sunday reading Sunday, Dec. 6 \u2014 Good Sunday morning to you. It\u2019s Executive Editor Collin Kelley at the helm, with news, features, and a little tooting of my own horn. If you\u2019re looking for some holiday fun, check out our holiday events guide , and Happy Hanukkah to all who celebrate. Severe thunders",
+"social": false,
+"foundAt": "2026-12-06T14:37:03Z"
+},
 {
 "id": "1fbcb0775c04cc3e",
 "title": "Google buys nearly 800 acres for a data center in Rincon, near OpenAI\u2019s. The mayor says he just learned of it",
