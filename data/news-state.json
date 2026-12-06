@@ -2601,7 +2601,39 @@
 "1ac19babb577134a": "2026-12-03T19:17:00Z",
 "6f7ea88aec7e6638": "2026-12-06T00:08:00Z",
 "b206bdb40743404a": "2026-12-05T17:24:00Z",
-"34773e032db74d51": "2026-12-02T22:12:00Z"
+"34773e032db74d51": "2026-12-02T22:12:00Z",
+"e3862f11612f80c5": "2026-12-06T17:30:48Z",
+"b6bf094a17d4cbdc": "2026-12-06T18:30:00Z",
+"bb8e3b030c0b8238": "2026-12-06T16:30:00Z",
+"89d5b45d2af81eea": "2026-12-06T18:11:27Z",
+"f55aa697440247c5": "2026-12-06T17:41:10Z",
+"d17b6c426a6f7c88": "2026-12-06T16:34:59Z",
+"1807c1bc089780c2": "2026-12-06T14:55:35Z",
+"e53b5005a2dd0a7a": "2026-12-06T14:58:22Z",
+"35787075e71ce9b1": "2026-12-06T14:47:07Z",
+"d6744de8034ee7ff": "2026-12-06T19:11:59Z",
+"ab3c0b0b76b92f38": "2026-12-06T18:43:37Z",
+"ac6822cbb324b779": "2026-12-06T18:29:35Z",
+"90d4fcc903020489": "2026-12-06T18:27:18Z",
+"89d71e565591a86e": "2026-12-06T17:30:25Z",
+"673a0c1fd4f751ad": "2026-12-06T17:25:32Z",
+"42b390fa91214ce3": "2026-12-06T17:22:03Z",
+"f2539d7131d50c3e": "2026-12-06T16:35:28Z",
+"7c408244a29106fc": "2026-12-06T15:57:34Z",
+"bc61b2d863cd19b3": "2026-12-06T15:51:17Z",
+"0053aed3152f7cbe": "2026-12-06T15:48:45Z",
+"46dc54f7a57e5a35": "2026-11-19T08:00:00Z",
+"ca697941c5ca97c9": "2026-12-06T13:04:00Z",
+"03ef42ffdbfe8807": "2026-12-06T08:13:00Z",
+"f2267261e89c6648": "2026-12-03T16:00:00Z",
+"4b269cdb3b17d660": "2026-12-03T14:29:00Z",
+"491e45a30d35bbe6": "2026-12-03T10:20:00Z",
+"82eee272da24115b": "2026-11-19T06:16:00Z",
+"1f0d38e57093c70b": "2026-11-07T06:31:00Z",
+"854e7b51cb9840ae": "2026-11-24T08:00:00Z",
+"11008fd5b368ee74": "2026-12-04T20:41:01Z",
+"2113ae5bafa7d082": "2026-12-06T07:25:00Z",
+"0c2e56fa51efda04": "2026-11-11T07:03:00Z"
 },
 "reports": [
 {
@@ -2640,6 +2672,40 @@
 }
 ],
 "news": [
+{
+"id": "89d71e565591a86e",
+"title": "Georgia lands No. 1 spot in final College Football Playoff bracket",
+"url": "https://www.atlantanewsfirst.com/2026/12/06/georgia-lands-no-1-spot-final-college-football-playoff-bracket/",
+"outlet": "Atlanta News First",
+"date": "2026-12-06T17:30:25Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released Sunday. The Bulldogs and Utes were ranked 1-2 for the fifth s",
+"social": false,
+"foundAt": "2026-12-06T19:26:05Z"
+},
+{
+"id": "7c408244a29106fc",
+"title": "Democrats face narrow House majority as agriculture commissioner-elect draws scrutiny | On the Record",
+"url": "https://www.atlantanewsfirst.com/2026/12/06/democrats-face-narrow-house-majority-agriculture-commissioner-elect-draws-scrutiny-record/",
+"outlet": "Atlanta News First",
+"date": "2026-12-06T15:57:34Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Jon Burns",
+"Mike Cheokas"
+],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) \u2014 Georgia Democrats will enter the next legislative session with a narrow majority in the state House after a Republican incumbent won a southwest Georgia runoff, while the state\u2019s agriculture commissioner-elect faces an ethics complaint and questions about her qual",
+"social": false,
+"foundAt": "2026-12-06T19:26:05Z"
+},
 {
 "id": "baf61a58751948fc",
 "title": "\ud83d\udcda Must-read books",
