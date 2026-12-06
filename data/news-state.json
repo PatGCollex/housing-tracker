@@ -2633,7 +2633,22 @@
 "854e7b51cb9840ae": "2026-11-24T08:00:00Z",
 "11008fd5b368ee74": "2026-12-04T20:41:01Z",
 "2113ae5bafa7d082": "2026-12-06T07:25:00Z",
-"0c2e56fa51efda04": "2026-11-11T07:03:00Z"
+"0c2e56fa51efda04": "2026-11-11T07:03:00Z",
+"7e0b11df485bda15": "2026-12-06T23:00:30Z",
+"531438f3832f0771": "2026-12-06T22:33:41Z",
+"db00c20742f98138": "2026-12-06T20:56:47Z",
+"34a59791d2c4ae96": "2026-12-06T20:54:50Z",
+"f8ef053953ae6a8d": "2026-12-06T19:19:55Z",
+"85d36688b31b143d": "2026-12-06T22:20:52Z",
+"de2cff8e9cf08152": "2026-12-06T22:50:54Z",
+"e898cb29398812d7": "2026-12-06T20:56:20Z",
+"f663c9bd15b77620": "2026-12-06T19:24:49Z",
+"6813386ffb7fc156": "2026-12-04T20:40:00Z",
+"3a9da9dc0aded0e2": "2026-12-06T21:24:00Z",
+"7c0b1df073b64885": "2026-11-25T08:00:00Z",
+"4bd1cddf3370d903": "2026-12-05T16:01:00Z",
+"0c420c99a84dfd5e": "2026-12-06T22:24:00Z",
+"2d5b2fee9a1c3ea0": "2026-12-06T01:51:00Z"
 },
 "reports": [
 {
@@ -2672,6 +2687,21 @@
 }
 ],
 "news": [
+{
+"id": "7e0b11df485bda15",
+"title": "Obituary: Businessman and community leader Harry Maziar dies at 92",
+"url": "https://roughdraftatlanta.com/2026/12/06/harry-maziar-obituary/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-06T23:00:30Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Harry Maziar passed away peacefully on Sunday, Dec. 6, surrounded by his family. He was 92. Memorial Service: Tuesday, December 8 at 1:30 p.m. at Ahavath Achim Synagogue. Harry is survived by his beloved wife of 72 years, Sherry Bredow Maziar; children, Todd (Susan) Maziar, Lisa (Hal) Philipson, and",
+"social": false,
+"foundAt": "2026-12-06T23:29:36Z"
+},
 {
 "id": "89d71e565591a86e",
 "title": "Georgia lands No. 1 spot in final College Football Playoff bracket",
