@@ -2657,7 +2657,71 @@
 "89226122f7213887": "2026-12-02T07:25:00Z",
 "7261b09f034f4472": "2026-12-05T16:46:12Z",
 "a183ee3effc62459": "2026-12-06T21:47:28Z",
-"a1f60d932ba7c849": "2026-12-05T16:01:00Z"
+"a1f60d932ba7c849": "2026-12-05T16:01:00Z",
+"afc7c530a07b1be4": "2026-12-07T13:51:34Z",
+"b2aa7d75a18cba40": "2026-12-07T16:30:00Z",
+"7869a4637c4a8373": "2026-12-07T15:31:41Z",
+"7804bba6b2c613fa": "2026-12-07T14:10:16Z",
+"62538b650bbac93b": "2026-12-07T14:07:01Z",
+"b082a5eb9d9b979e": "2026-12-07T14:03:27Z",
+"cbdeead3fe331700": "2026-12-07T17:09:00Z",
+"b40b07a7fcffe074": "2026-12-07T16:57:26Z",
+"8dcfbe2ee3824aed": "2026-12-07T16:56:25Z",
+"857d32804a537ace": "2026-12-07T16:19:20Z",
+"3764c480523a7471": "2026-12-07T16:02:53Z",
+"8606f83181b2aefa": "2026-12-07T15:49:01Z",
+"425933e2872195b4": "2026-12-07T15:38:13Z",
+"21ffaaafac381349": "2026-12-07T14:09:07Z",
+"cacd4dbeea146738": "2026-12-07T14:05:39Z",
+"d0be32e6030ad299": "2026-12-07T13:51:42Z",
+"b8663eeb780f6ac9": "2026-12-07T13:33:58Z",
+"f0998aed9ba7115d": "2026-12-07T12:09:08Z",
+"b7068720664041db": "2026-12-07T11:30:44Z",
+"9103f793587a372f": "2026-12-07T10:02:03Z",
+"6b0db93787d76917": "2026-12-07T07:28:30Z",
+"12313152426d5915": "2026-12-07T16:23:07Z",
+"eeb4ca58a6c07e65": "2026-12-07T16:40:52Z",
+"5e9821d35fab768d": "2026-12-07T16:31:00Z",
+"d91e89dc75acf97e": "2026-12-07T16:24:15Z",
+"7db4feef3867a3c0": "2026-12-07T16:12:02Z",
+"a0dd472cbc03dd9c": "2026-12-07T15:33:07Z",
+"0c5991d7b601f2c8": "2026-12-07T15:32:56Z",
+"75578dde21038231": "2026-12-07T15:16:12Z",
+"d7dad96fe34322b4": "2026-12-07T14:41:16Z",
+"6efcd0890f10d94d": "2026-12-07T14:25:23Z",
+"75f093e70b9d7ecb": "2026-12-07T14:15:42Z",
+"d70b8568db164c18": "2026-12-07T13:53:17Z",
+"278e8f7b434a12d8": "2026-12-07T13:30:16Z",
+"90558a2403586a1c": "2026-12-07T12:12:14Z",
+"62051611322d63d6": "2026-12-07T11:37:54Z",
+"01291bd0cb789ae4": "2026-12-07T11:05:59Z",
+"f2c3f6582711cc27": "2026-12-07T10:55:38Z",
+"0ab120f22e6b4412": "2026-12-07T10:25:48Z",
+"44db2c654e9e0640": "2026-12-07T08:44:44Z",
+"2a709e7a337070df": "2026-11-16T08:00:00Z",
+"6c3d392029082a25": "2026-12-07T14:43:00Z",
+"0207d5855fb4f41b": "2026-12-07T12:02:45Z",
+"3a1a14ff343a7139": "2026-12-07T04:00:00Z",
+"ef04b8d6f907b91c": "2026-12-02T12:52:06Z",
+"f5ee33319a7f5f45": "2026-12-07T05:53:00Z",
+"d5b487d79a007ef0": "2026-12-07T07:46:00Z",
+"00f0b540a934afcf": "2026-12-07T16:56:00Z",
+"cf3d61c0c135d50f": "2026-12-04T09:49:00Z",
+"aaf5ef42b6fe2aa6": "2026-12-03T14:59:00Z",
+"70f8bb9a8a5393ef": "2026-12-05T08:00:00Z",
+"576422aa03c56389": "2026-12-07T16:28:00Z",
+"8c12e3d6724c7382": "2026-11-23T08:00:00Z",
+"8c96f0b6c99968f3": "2026-12-05T11:30:53Z",
+"b10bbd056fb1a13b": "2026-11-23T04:24:00Z",
+"9e974956f9d5e79d": "2026-12-07T03:00:00Z",
+"971da3e55948ba22": "2026-12-03T16:00:00Z",
+"e34404000e7eb87e": "2026-12-04T18:09:44Z",
+"9055ef0fe7e1400a": "2026-12-07T04:37:23Z",
+"c7095c9ac914eebc": "2026-12-07T03:20:00Z",
+"184313d5e425df36": "2026-12-07T02:00:00Z",
+"7dc7cf4c47da8ac6": "2026-12-07T01:44:00Z",
+"8753e4b3ad7e4c40": "2026-12-07T02:05:00Z",
+"1872795badfa3e82": "2026-12-06T23:39:00Z"
 },
 "reports": [
 {
@@ -2696,6 +2760,92 @@
 }
 ],
 "news": [
+{
+"id": "7869a4637c4a8373",
+"title": "Scores on new English tests show about half of Georgia students ready for next grade",
+"url": "https://roughdraftatlanta.com/2026/12/07/georgia-milestones-english-scores/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-07T15:31:41Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "About half of the students who took Georgia\u2019s newly designed annual public school test for English scored well enough to indicate they were fully prepared for the next grade. Between 46% and 53% of students, depending on grade level, scored proficient or better on the Georgia Milestones English lang",
+"social": false,
+"foundAt": "2026-12-07T17:25:23Z"
+},
+{
+"id": "b082a5eb9d9b979e",
+"title": "Virus suppression for Americans living with HIV reaches record high",
+"url": "https://roughdraftatlanta.com/2026/12/07/hiv-virus-suppression-record-high-ryan-white/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-07T14:03:27Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "A federal program designed to fight HIV infections and AIDS has seen new record success, suppressing the virus in nearly 92% of its patients nationwide, according to Health Resources and Services Administration Administrator Thomas Engels. Engels came to Georgia on Friday to make the announcement at",
+"social": false,
+"foundAt": "2026-12-07T17:25:23Z"
+},
+{
+"id": "3a1a14ff343a7139",
+"title": "Republican challenges to two Georgia House losses test state\u2019s new political reality",
+"url": "https://heartlandsignal.com/2026/12/07/republican-challenges-to-two-georgia-house-losses-test-states-new-political-reality/",
+"outlet": "Bing News",
+"date": "2026-12-07T04:00:00Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"Chris Luchey",
+"David Dillie",
+"Mike Cheokas",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "Two election challenges could further narrow Georgia Democrats\u2019 new House majority, raising questions about representation, redistricting and how the legislature will function after two decades of Republican control. The 2026 election marked a historic shift in Georgia politics, with Democrats claim",
+"social": false,
+"foundAt": "2026-12-07T17:25:23Z"
+},
+{
+"id": "9e974956f9d5e79d",
+"title": "Political science majors selected for Georgia Legislative Internship Program",
+"url": "https://den.mercer.edu/political-science-majors-selected-for-georgia-legislative-internship-program/",
+"outlet": "Bing News",
+"date": "2026-12-07T03:00:00Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "MACON, Ga. \u2014 Mercer University \u2019s Cliff Alford , CLAS \u201928, and Emily Grant , CLAS \u201928, were selected to participate in the Georgia Legislative Internship Program (GLIP). GLIP interns will gain hands-on experience in state government through legislative tracking, constituent services, media assistanc",
+"social": false,
+"foundAt": "2026-12-07T17:25:23Z"
+},
+{
+"id": "8753e4b3ad7e4c40",
+"title": "Ga. Democrats face slim House majority as ag commissioner-elect draws scrutiny",
+"url": "https://www.wrdw.com/2026/12/07/democrats-face-narrow-house-majority-agriculture-commissioner-elect-draws-scrutiny/",
+"outlet": "Bing News",
+"date": "2026-12-07T02:05:00Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Jon Burns",
+"Mike Cheokas"
+],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. \u2014 Georgia Democrats will enter the next legislative session with a narrow majority in the state House after a Republican incumbent won a southwest Georgia runoff, while the state\u2019s agriculture commissioner-elect faces an ethics complaint and questions about her qualifications. The devel",
+"social": false,
+"foundAt": "2026-12-07T17:25:23Z"
+},
 {
 "id": "f76630a47d42218b",
 "title": "Former Braves owner Ted Turner falls short of Baseball Hall of Fame election",
