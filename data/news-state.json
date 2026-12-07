@@ -2648,7 +2648,16 @@
 "7c0b1df073b64885": "2026-11-25T08:00:00Z",
 "4bd1cddf3370d903": "2026-12-05T16:01:00Z",
 "0c420c99a84dfd5e": "2026-12-06T22:24:00Z",
-"2d5b2fee9a1c3ea0": "2026-12-06T01:51:00Z"
+"2d5b2fee9a1c3ea0": "2026-12-06T01:51:00Z",
+"0add8f63ef701223": "2026-12-07T04:17:38Z",
+"c3d9e7da4de2e8ee": "2026-12-07T02:32:30Z",
+"ee7a85073c9bea6d": "2026-12-07T02:09:59Z",
+"f76630a47d42218b": "2026-12-07T01:55:31Z",
+"71f9c3b3fb59a821": "2026-12-03T08:18:00Z",
+"89226122f7213887": "2026-12-02T07:25:00Z",
+"7261b09f034f4472": "2026-12-05T16:46:12Z",
+"a183ee3effc62459": "2026-12-06T21:47:28Z",
+"a1f60d932ba7c849": "2026-12-05T16:01:00Z"
 },
 "reports": [
 {
@@ -2687,6 +2696,21 @@
 }
 ],
 "news": [
+{
+"id": "f76630a47d42218b",
+"title": "Former Braves owner Ted Turner falls short of Baseball Hall of Fame election",
+"url": "https://www.atlantanewsfirst.com/2026/12/07/former-braves-owner-ted-turner-falls-short-baseball-hall-fame-election/",
+"outlet": "Atlanta News First",
+"date": "2026-12-07T01:55:31Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "ATLANTA, Ga. (Atlanta News First) - Ted Turner, the former Atlanta Braves owner who brought the team to a national audience, has fallen short of election to the National Baseball Hall of Fame. Turner, who died in May at age 87, was one of eight candidates on the Contemporary Baseball Era ballot. The",
+"social": false,
+"foundAt": "2026-12-07T04:26:31Z"
+},
 {
 "id": "7e0b11df485bda15",
 "title": "Obituary: Businessman and community leader Harry Maziar dies at 92",
