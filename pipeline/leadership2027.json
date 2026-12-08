@@ -4,6 +4,17 @@
  "summary": "Democrats won the House (about 91 to 92 of 180 seats; HD-103 uncalled and HD-151 in a Dec 1 runoff). Republicans kept the Senate, about 29 to 27. The new Speaker names every House committee chair after the Jan 11 vote, so all 2027 House chairs will be new.",
  "leaders": [
   {
+   "chamber": "Statewide",
+   "role": "Governor",
+   "name": "Keisha Lance Bottoms",
+   "party": "D",
+   "district": null,
+   "status": "Elected Nov 3; sworn in January",
+   "source": "https://www.multistate.us/elections/results/georgia-2026",
+   "sourceDate": "2026-11-04",
+   "note": null
+  },
+  {
    "chamber": "House",
    "role": "Speaker",
    "name": "Carolyn Hugley",
@@ -191,8 +202,8 @@
    "note": null
   },
   {
-   "chamber": "Senate",
-   "role": "Lieutenant Governor (presides)",
+   "chamber": "Statewide",
+   "role": "Lieutenant Governor (presides over the Senate)",
    "name": "Josh McLaurin",
    "party": "D",
    "district": null,
@@ -333,5 +344,20 @@
    "sourceDate": "2026-11-16",
    "note": null
   }
- ]
+ ],
+ "majority": {
+  "House": "D",
+  "Senate": "R"
+ },
+ "seats": {
+  "House": {
+   "D": 91,
+   "R": 89
+  },
+  "Senate": {
+   "R": 29,
+   "D": 27
+  }
+ },
+ "note": "Edit by hand. Set \"confirmed\": true on a leader once the vote happens (the update also does this on its own when a story after Jan 11 says they were elected or sworn in). Update seats when HD-103 and HD-151 are settled."
 }

@@ -1,0 +1,1190 @@
+{
+"updated": "2026-11-20",
+"source": "Wikipedia, 158th Georgia General Assembly (Since column), until the first update replaces it with legis.ga.gov session lists",
+"chambers": {
+"House": [
+{
+"district": "1",
+"since": 2021,
+"name": "Mike Cameron"
+},
+{
+"district": "2",
+"since": 2014,
+"name": "Steve Tarvin"
+},
+{
+"district": "3",
+"since": 2023,
+"name": "Mitchell Horner"
+},
+{
+"district": "4",
+"since": 2017,
+"name": "Kasey Carpenter"
+},
+{
+"district": "5",
+"since": 2019,
+"name": "Matt Barton"
+},
+{
+"district": "6",
+"since": 2017,
+"name": "Jason Ridley"
+},
+{
+"district": "7",
+"since": 2023,
+"name": "Johnny Chastain"
+},
+{
+"district": "8",
+"since": 2021,
+"name": "Stan Gunter"
+},
+{
+"district": "9",
+"since": 2013,
+"name": "Will Wade"
+},
+{
+"district": "10",
+"since": 2021,
+"name": "Victor Anderson"
+},
+{
+"district": "11",
+"since": 2010,
+"name": "Rick Jasperse"
+},
+{
+"district": "12",
+"since": 2013,
+"name": "Eddie Lumsden"
+},
+{
+"district": "13",
+"since": 2007,
+"name": "Katie Dempsey"
+},
+{
+"district": "14",
+"since": 2019,
+"name": "Mitchell Scoggins"
+},
+{
+"district": "15",
+"since": 2019,
+"name": "Matthew Gambill"
+},
+{
+"district": "16",
+"since": 2013,
+"name": "Trey Kelley"
+},
+{
+"district": "17",
+"since": 2019,
+"name": "Martin Momtahan"
+},
+{
+"district": "18",
+"since": 2021,
+"name": "Tyler Smith"
+},
+{
+"district": "19",
+"since": 2019,
+"name": "Joseph Gullett"
+},
+{
+"district": "20",
+"since": 2013,
+"name": "Charlice Byrd"
+},
+{
+"district": "21",
+"since": 2013,
+"name": "Brad Thomas"
+},
+{
+"district": "22",
+"since": 2023,
+"name": "Jordan Ridley"
+},
+{
+"district": "23",
+"since": 2026,
+"name": "Bill Fincher"
+},
+{
+"district": "24",
+"since": 2023,
+"name": "Carter Barrett"
+},
+{
+"district": "25",
+"since": 2017,
+"name": "Todd Jones"
+},
+{
+"district": "26",
+"since": 2021,
+"name": "Lauren McDonald"
+},
+{
+"district": "27",
+"since": 2013,
+"name": "Lee Hawkins"
+},
+{
+"district": "28",
+"since": 2023,
+"name": "Brent Cox"
+},
+{
+"district": "29",
+"since": 2017,
+"name": "Matt Dubnik"
+},
+{
+"district": "30",
+"since": 2023,
+"name": "Derrick McCollum"
+},
+{
+"district": "31",
+"since": 2011,
+"name": "Emory Dunahoo"
+},
+{
+"district": "32",
+"since": 2023,
+"name": "Chris Erwin"
+},
+{
+"district": "33",
+"since": 1991,
+"name": "Alan Powell"
+},
+{
+"district": "34",
+"since": 2021,
+"name": "Devan Seabaugh"
+},
+{
+"district": "35",
+"since": 2023,
+"name": "Lisa Campbell"
+},
+{
+"district": "36",
+"since": 2019,
+"name": "Ginny Ehrhart"
+},
+{
+"district": "37",
+"since": 2019,
+"name": "Mary Frances Williams"
+},
+{
+"district": "38",
+"since": 2011,
+"name": "David Wilkerson"
+},
+{
+"district": "39",
+"since": 2023,
+"name": "Terry Cummings"
+},
+{
+"district": "40",
+"since": 2023,
+"name": "Kimberly New"
+},
+{
+"district": "41",
+"since": 2013,
+"name": "Michael Smith"
+},
+{
+"district": "42",
+"since": 2025,
+"name": "Gabriel Sanchez"
+},
+{
+"district": "43",
+"since": 2023,
+"name": "Solomon Adesanya"
+},
+{
+"district": "44",
+"since": 1995,
+"name": "Don Parsons"
+},
+{
+"district": "45",
+"since": 1997,
+"name": "Sharon Cooper"
+},
+{
+"district": "46",
+"since": 2011,
+"name": "John Carson"
+},
+{
+"district": "47",
+"since": 2003,
+"name": "Jan Jones"
+},
+{
+"district": "48",
+"since": 2023,
+"name": "Scott Hilton"
+},
+{
+"district": "49",
+"since": 2003,
+"name": "Chuck Martin"
+},
+{
+"district": "50",
+"since": 2021,
+"name": "Michelle Au"
+},
+{
+"district": "51",
+"since": 2023,
+"name": "Esther Panitch"
+},
+{
+"district": "52",
+"since": 2021,
+"name": "Shea Roberts"
+},
+{
+"district": "53",
+"since": 2023,
+"name": "Deborah Silcox"
+},
+{
+"district": "54",
+"since": 2019,
+"name": "Betsy Holland"
+},
+{
+"district": "55",
+"since": 2023,
+"name": "Inga Willis"
+},
+{
+"district": "56",
+"since": 2025,
+"name": "Bryce Berry"
+},
+{
+"district": "57",
+"since": 2021,
+"name": "Stacey Evans"
+},
+{
+"district": "58",
+"since": 2016,
+"name": "Park Cannon"
+},
+{
+"district": "59",
+"since": 2023,
+"name": "Phil Olaleye"
+},
+{
+"district": "60",
+"since": 2005,
+"name": "Sheila Jones"
+},
+{
+"district": "61",
+"since": 2025,
+"name": "Mekyah McQueen"
+},
+{
+"district": "62",
+"since": 2023,
+"name": "Tanya F. Miller"
+},
+{
+"district": "63",
+"since": 2017,
+"name": "Kim Schofield"
+},
+{
+"district": "64",
+"since": 2025,
+"name": "Sylvia Wayfer Baker"
+},
+{
+"district": "65",
+"since": 2025,
+"name": "Robert Dawson"
+},
+{
+"district": "66",
+"since": 2013,
+"name": "Kimberly Alexander"
+},
+{
+"district": "67",
+"since": 2023,
+"name": "Lydia Glaize"
+},
+{
+"district": "68",
+"since": 2023,
+"name": "Derrick Jackson"
+},
+{
+"district": "69",
+"since": 2017,
+"name": "Debra Bazemore"
+},
+{
+"district": "70",
+"since": 1997,
+"name": "Lynn Smith"
+},
+{
+"district": "71",
+"since": 2025,
+"name": "Jutt Howard"
+},
+{
+"district": "72",
+"since": 2023,
+"name": "David Huddleston"
+},
+{
+"district": "73",
+"since": 2017,
+"name": "Josh Bonner"
+},
+{
+"district": "74",
+"since": 2025,
+"name": "Robert Flournoy"
+},
+{
+"district": "75",
+"since": 2023,
+"name": "Eric Bell"
+},
+{
+"district": "76",
+"since": 2011,
+"name": "Sandra Scott"
+},
+{
+"district": "77",
+"since": 2017,
+"name": "Rhonda Burnough"
+},
+{
+"district": "78",
+"since": 2013,
+"name": "Demetrius Douglas"
+},
+{
+"district": "79",
+"since": 2011,
+"name": "Yasmin Neal"
+},
+{
+"district": "80",
+"since": 2023,
+"name": "Long Tran"
+},
+{
+"district": "81",
+"since": 2025,
+"name": "Noelle Kahaian"
+},
+{
+"district": "82",
+"since": 2017,
+"name": "Karen Mathiak"
+},
+{
+"district": "83",
+"since": 2023,
+"name": "Karen Lupton"
+},
+{
+"district": "84",
+"since": 2003,
+"name": "Mary Margaret Oliver"
+},
+{
+"district": "85",
+"since": 2001,
+"name": "Karla Drenner"
+},
+{
+"district": "86",
+"since": 2023,
+"name": "Imani Barnes"
+},
+{
+"district": "87",
+"since": 2019,
+"name": "Viola Davis"
+},
+{
+"district": "88",
+"since": 2003,
+"name": "Billy Mitchell"
+},
+{
+"district": "89",
+"since": 2023,
+"name": "Omari Crawford"
+},
+{
+"district": "90",
+"since": 2023,
+"name": "Saira Draper"
+},
+{
+"district": "91",
+"since": 2021,
+"name": "Angela Moore"
+},
+{
+"district": "92",
+"since": 2021,
+"name": "Rhonda Taylor"
+},
+{
+"district": "93",
+"since": 2015,
+"name": "Doreen Carter"
+},
+{
+"district": "94",
+"since": 2026,
+"name": "Venola Mason"
+},
+{
+"district": "95",
+"since": 2023,
+"name": "Dar'shun Kendrick"
+},
+{
+"district": "96",
+"since": 2025,
+"name": "Arlene Beckles"
+},
+{
+"district": "97",
+"since": 2023,
+"name": "Ruwa Romman"
+},
+{
+"district": "98",
+"since": 2021,
+"name": "Marvin Lim"
+},
+{
+"district": "99",
+"since": 2023,
+"name": "Matt Reeves"
+},
+{
+"district": "100",
+"since": 2015,
+"name": "David Clark"
+},
+{
+"district": "101",
+"since": 2011,
+"name": "Scott Holcomb"
+},
+{
+"district": "102",
+"since": 2017,
+"name": "Gabe Okoye"
+},
+{
+"district": "103",
+"since": 2023,
+"name": "Soo Hong"
+},
+{
+"district": "104",
+"since": 2013,
+"name": "Chuck Efstration"
+},
+{
+"district": "105",
+"since": 2025,
+"name": "Sandy Donatucci"
+},
+{
+"district": "106",
+"since": 2025,
+"name": "Akbar Ali"
+},
+{
+"district": "107",
+"since": 2023,
+"name": "Sam Park"
+},
+{
+"district": "108",
+"since": 2019,
+"name": "Jasmine Clark"
+},
+{
+"district": "109",
+"since": 2023,
+"name": "Dewey McClain"
+},
+{
+"district": "110",
+"since": 2023,
+"name": "Segun Adeyina"
+},
+{
+"district": "111",
+"since": 2023,
+"name": "Reynaldo Martinez"
+},
+{
+"district": "112",
+"since": 2023,
+"name": "Bruce Williamson"
+},
+{
+"district": "113",
+"since": 2021,
+"name": "Sharon Henderson"
+},
+{
+"district": "114",
+"since": 2023,
+"name": "Tim Fleming"
+},
+{
+"district": "115",
+"since": 2023,
+"name": "Regina Lewis-Ward"
+},
+{
+"district": "116",
+"since": 2023,
+"name": "El-Mahdi Holly"
+},
+{
+"district": "117",
+"since": 2025,
+"name": "Mary Ann Santos"
+},
+{
+"district": "118",
+"since": 2023,
+"name": "Clint Crowe"
+},
+{
+"district": "119",
+"since": 2023,
+"name": "Holt Persinger"
+},
+{
+"district": "120",
+"since": 2019,
+"name": "Houston Gaines"
+},
+{
+"district": "121",
+"since": 2025,
+"name": "Eric Gisler"
+},
+{
+"district": "122",
+"since": 2013,
+"name": "Spencer Frye"
+},
+{
+"district": "123",
+"since": 2023,
+"name": "Rob Leverett"
+},
+{
+"district": "124",
+"since": 2015,
+"name": "Trey Rhodes"
+},
+{
+"district": "125",
+"since": 2024,
+"name": "Gary Richardson"
+},
+{
+"district": "126",
+"since": 2025,
+"name": "L.C. Myles"
+},
+{
+"district": "127",
+"since": 2023,
+"name": "Mark Newton"
+},
+{
+"district": "128",
+"since": 2009,
+"name": "Mack Jackson"
+},
+{
+"district": "129",
+"since": 2023,
+"name": "Karlton Howard"
+},
+{
+"district": "130",
+"since": 2026,
+"name": "Sheila Nelson"
+},
+{
+"district": "131",
+"since": 2025,
+"name": "Rob Clifton"
+},
+{
+"district": "132",
+"since": 2023,
+"name": "Brian Prince"
+},
+{
+"district": "133",
+"since": 2019,
+"name": "Danny Mathis"
+},
+{
+"district": "134",
+"since": 2011,
+"name": "Robert Dickey"
+},
+{
+"district": "135",
+"since": 2021,
+"name": "Beth Camp"
+},
+{
+"district": "136",
+"since": 2021,
+"name": "David Jenkins"
+},
+{
+"district": "137",
+"since": 2003,
+"name": "Debbie Buckner"
+},
+{
+"district": "138",
+"since": 2019,
+"name": "Vance Smith"
+},
+{
+"district": "139",
+"since": 2024,
+"name": "Carmen Rice"
+},
+{
+"district": "140",
+"since": 2023,
+"name": "Tremaine Teddy Reese"
+},
+{
+"district": "141",
+"since": 1993,
+"name": "Carolyn Hugley"
+},
+{
+"district": "142",
+"since": 2017,
+"name": "Miriam Paris"
+},
+{
+"district": "143",
+"since": 2025,
+"name": "Anissa Jones"
+},
+{
+"district": "144",
+"since": 2019,
+"name": "Dale Washburn"
+},
+{
+"district": "145",
+"since": 2025,
+"name": "Tangie Herring"
+},
+{
+"district": "146",
+"since": 2015,
+"name": "Shaw Blackmon"
+},
+{
+"district": "147",
+"since": 2023,
+"name": "Bethany Ballard"
+},
+{
+"district": "148",
+"since": 2019,
+"name": "Noel Williams Jr."
+},
+{
+"district": "149",
+"since": 2025,
+"name": "Floyd Griffin"
+},
+{
+"district": "150",
+"since": 2013,
+"name": "Patty Marie Stinson"
+},
+{
+"district": "151",
+"since": 2023,
+"name": "Mike Cheokas"
+},
+{
+"district": "152",
+"since": 2019,
+"name": "Bill Yearta"
+},
+{
+"district": "153",
+"since": 2023,
+"name": "David Sampson"
+},
+{
+"district": "154",
+"since": 2023,
+"name": "Gerald Greene"
+},
+{
+"district": "155",
+"since": 2023,
+"name": "Matt Hatchett"
+},
+{
+"district": "156",
+"since": 2021,
+"name": "Leesa Hagan"
+},
+{
+"district": "157",
+"since": 2015,
+"name": "Bill Werkheiser"
+},
+{
+"district": "158",
+"since": 1985,
+"name": "Butch Parrish"
+},
+{
+"district": "159",
+"since": 2005,
+"name": "Jon G. Burns"
+},
+{
+"district": "160",
+"since": 2023,
+"name": "Lehman Franklin"
+},
+{
+"district": "161",
+"since": 2013,
+"name": "Bill Hitchens"
+},
+{
+"district": "162",
+"since": 2016,
+"name": "Carl Gilliard"
+},
+{
+"district": "163",
+"since": 2023,
+"name": "Anne Allen Westbrook"
+},
+{
+"district": "164",
+"since": 1997,
+"name": "Ron Stephens"
+},
+{
+"district": "165",
+"since": 2021,
+"name": "Edna Jackson"
+},
+{
+"district": "166",
+"since": 2015,
+"name": "Jesse Petrea"
+},
+{
+"district": "167",
+"since": 2021,
+"name": "Buddy DeLoach"
+},
+{
+"district": "168",
+"since": 2003,
+"name": "Al Williams"
+},
+{
+"district": "169",
+"since": 2025,
+"name": "Angie O'Steen"
+},
+{
+"district": "170",
+"since": 2025,
+"name": "Jaclyn Ford"
+},
+{
+"district": "171",
+"since": 2020,
+"name": "Joe Campbell"
+},
+{
+"district": "172",
+"since": 2023,
+"name": "Charles Cannon"
+},
+{
+"district": "173",
+"since": 2011,
+"name": "Darlene Taylor"
+},
+{
+"district": "174",
+"since": 2015,
+"name": "John Corbett"
+},
+{
+"district": "175",
+"since": 2018,
+"name": "John LaHood"
+},
+{
+"district": "176",
+"since": 2019,
+"name": "James Burchett"
+},
+{
+"district": "177",
+"since": 2026,
+"name": "Alvin Payton"
+},
+{
+"district": "178",
+"since": 2019,
+"name": "Steven Meeks"
+},
+{
+"district": "179",
+"since": 2023,
+"name": "Rick Townsend"
+},
+{
+"district": "180",
+"since": 2019,
+"name": "Steven Sainz"
+}
+],
+"Senate": [
+{
+"district": "1",
+"since": 2015,
+"name": "Ben Watson"
+},
+{
+"district": "2",
+"since": 2023,
+"name": "Derek Mallow"
+},
+{
+"district": "3",
+"since": 2023,
+"name": "Mike Hodges"
+},
+{
+"district": "4",
+"since": 2020,
+"name": "Billy Hickman"
+},
+{
+"district": "5",
+"since": 2019,
+"name": "Sheikh Rahman"
+},
+{
+"district": "6",
+"since": 2017,
+"name": "Matt Brass"
+},
+{
+"district": "7",
+"since": 2026,
+"name": "Adrienne White Carden"
+},
+{
+"district": "8",
+"since": 2021,
+"name": "Russ Goodman"
+},
+{
+"district": "9",
+"since": 2021,
+"name": "Nikki Merritt"
+},
+{
+"district": "10",
+"since": 2005,
+"name": "Emanuel Jones"
+},
+{
+"district": "11",
+"since": 2023,
+"name": "Sam Watson"
+},
+{
+"district": "12",
+"since": 2009,
+"name": "Freddie Sims"
+},
+{
+"district": "13",
+"since": 2020,
+"name": "Carden Summers"
+},
+{
+"district": "14",
+"since": 2023,
+"name": "Josh McLaurin"
+},
+{
+"district": "15",
+"since": 1993,
+"name": "Ed Harbison"
+},
+{
+"district": "16",
+"since": 2015,
+"name": "Marty Harbin"
+},
+{
+"district": "17",
+"since": 2011,
+"name": "Gail Davenport"
+},
+{
+"district": "18",
+"since": 2026,
+"name": "Steven McNeel"
+},
+{
+"district": "19",
+"since": 2017,
+"name": "Blake Tillery"
+},
+{
+"district": "20",
+"since": 2015,
+"name": "Larry Walker III"
+},
+{
+"district": "21",
+"since": 2025,
+"name": "Jason T. Dickerson"
+},
+{
+"district": "22",
+"since": 2015,
+"name": "Harold V. Jones II"
+},
+{
+"district": "23",
+"since": 2021,
+"name": "Max Burns"
+},
+{
+"district": "24",
+"since": 2017,
+"name": "Lee Anderson"
+},
+{
+"district": "25",
+"since": 2023,
+"name": "Rick Williams"
+},
+{
+"district": "26",
+"since": 2013,
+"name": "David Lucas"
+},
+{
+"district": "27",
+"since": 2019,
+"name": "Greg Dolezal"
+},
+{
+"district": "28",
+"since": 2009,
+"name": "Donzella James"
+},
+{
+"district": "29",
+"since": 2019,
+"name": "Randy Robertson"
+},
+{
+"district": "30",
+"since": 2024,
+"name": "Tim Bearden"
+},
+{
+"district": "31",
+"since": 2021,
+"name": "Jason Anavitarte"
+},
+{
+"district": "32",
+"since": 2017,
+"name": "Kay Kirkpatrick"
+},
+{
+"district": "33",
+"since": 2015,
+"name": "Michael Rhett"
+},
+{
+"district": "34",
+"since": 2025,
+"name": "Kenya Wicks"
+},
+{
+"district": "35",
+"since": 2026,
+"name": "Jaha Howard"
+},
+{
+"district": "36",
+"since": 2007,
+"name": "Nan Orrock"
+},
+{
+"district": "37",
+"since": 2023,
+"name": "Ed Setzler"
+},
+{
+"district": "38",
+"since": 2025,
+"name": "RaShaun Kemp"
+},
+{
+"district": "39",
+"since": 2021,
+"name": "Sonya Halpern"
+},
+{
+"district": "40",
+"since": 2019,
+"name": "Sally Harrell"
+},
+{
+"district": "41",
+"since": 2021,
+"name": "Kim Jackson"
+},
+{
+"district": "42",
+"since": 2018,
+"name": "Brian Strickland"
+},
+{
+"district": "43",
+"since": 2017,
+"name": "Tonya Anderson"
+},
+{
+"district": "44",
+"since": 2015,
+"name": "Elena Parent"
+},
+{
+"district": "45",
+"since": 2021,
+"name": "Clint Dixon"
+},
+{
+"district": "46",
+"since": 2007,
+"name": "Bill Cowsert"
+},
+{
+"district": "47",
+"since": 2011,
+"name": "Frank Ginn"
+},
+{
+"district": "48",
+"since": 2023,
+"name": "Shawn Still"
+},
+{
+"district": "49",
+"since": 2025,
+"name": "Drew Echols"
+},
+{
+"district": "50",
+"since": 2021,
+"name": "Bo Hatchett"
+},
+{
+"district": "51",
+"since": 2011,
+"name": "Steve Gooch"
+},
+{
+"district": "52",
+"since": 2013,
+"name": "Chuck Hufstetler"
+},
+{
+"district": "53",
+"since": 2026,
+"name": "Lanny Thomas"
+},
+{
+"district": "54",
+"since": 2017,
+"name": "Chuck Payne"
+},
+{
+"district": "55",
+"since": 2025,
+"name": "Randal Mangham"
+},
+{
+"district": "56",
+"since": 2011,
+"name": "John Albers"
+}
+]
+}
+}
