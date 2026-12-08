@@ -3,13 +3,15 @@
 No AI: word rules decide what an item is about and pull out "who got which committee".
 Every finding keeps its source link and date so you can judge it.
 
-Sources (all free, no accounts):
-  - Official press offices: House (house-press.com), Senate (senatepress.net), Lt. Governor's office
-  - Georgia news sites' RSS feeds (Georgia Recorder, Capitol Beat, The Current, Rough Draft, WABE, GPB,
-    Peach Pundit, AllOnGeorgia, Atlanta News First, 11Alive)
-  - Google News and Bing News searches (they cover the AJC, TV stations and local papers)
-  - Reddit searches (r/Georgia, r/Atlanta, r/gapolitics)
-  - Bluesky searches (public posts)
+Sources (all free, no accounts), over 100 in all. Runs every hour.
+  - Official: House and Senate press offices, all four party caucuses, and the Governor, Lt. Governor,
+    Attorney General and Secretary of State press release pages
+  - About 70 Georgia news outlets' RSS feeds: statewide and Capitol coverage (Georgia Recorder, Capitol Beat,
+    GPB, WABE, AJC, The Current...), Atlanta outlets, TV stations in every Georgia market, and regional and
+    local papers. Feeds that move are found again automatically from the outlet's home page.
+  - Google News searches, including site searches for outlets with no free feed or a paywall (AJC, AP,
+    Axios, Politico, the Gannett and McClatchy papers...), plus Bing News and Yahoo News searches
+  - Reddit and Bluesky searches (public posts)
 X and Facebook need paid access, so they are not included.
 
 Writes docs/data/outlook2027.json and docs/data/capitol-news.json.
@@ -18,45 +20,137 @@ import hashlib
 import html
 import json
 import re
+import threading
 import time
 import traceback
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote_plus, urlparse, parse_qs, unquote
+from urllib.parse import quote_plus, urlparse, parse_qs, unquote, urljoin
 
 import requests
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
-S = requests.Session()
-S.headers["User-Agent"] = UA
 
 SINCE = "2026-11-04"          # the day after the election: anything older is about the current term
 KEEP_DAYS = 150               # how long news items stay in the feed
 MAX_ARTICLE_READS = 80        # full articles read per run (the rest use the headline and summary)
 
 # ---------- where to look ----------
+#
+# Every source is free and public. Each one is listed by its home page plus the feed address(es) we
+# know. If a listed feed stops working, the home page is searched for its RSS link and the usual feed
+# addresses are tried, so a moved feed fixes itself. Working feed addresses are remembered in
+# data/news-state.json. Sources that don't answer are listed in the run log and simply skipped.
 
-FEEDS = {
-    "House Press Office": "https://house-press.com/feed/",
-    "Senate Press Office": "https://senatepress.net/feed/",
-    "Georgia Recorder": "https://georgiarecorder.com/feed/",
-    "Capitol Beat": "https://capitol-beat.org/feed/",
-    "The Current": "https://thecurrentga.org/feed/",
-    "Rough Draft Atlanta": "https://roughdraftatlanta.com/feed/",
-    "WABE": "https://www.wabe.org/feed/",
-    "GPB News": "https://www.gpb.org/news/rss.xml",
-    "Peach Pundit": "https://peachpundit.com/feed/",
-    "AllOnGeorgia": "https://allongeorgia.com/feed/",
-    "Atlanta News First": "https://www.atlantanewsfirst.com/arc/outboundfeeds/rss/?outputType=xml",
-    "11Alive": "https://www.11alive.com/feeds/syndication/rss/news/politics",
-    "Georgia House Democrats": "https://www.gahousedems.com/feed/",
-    "Georgia Senate Democrats": "https://www.gasenatedems.com/feed/",
+# Official offices and caucuses. Their releases count as "Announced".
+OFFICIAL_FEEDS = {
+    "House Press Office": ("https://house-press.com", ["https://house-press.com/feed/"]),
+    "Senate Press Office": ("https://senatepress.net", ["https://senatepress.net/feed/"]),
+    "Georgia House Democrats": ("https://www.gahousedems.com", ["https://www.gahousedems.com/feed/"]),
+    "Georgia Senate Democrats": ("https://www.gasenatedems.com", ["https://www.gasenatedems.com/feed/"]),
+    "Georgia House Republicans": ("https://www.gahousegop.com", ["https://www.gahousegop.com/feed/"]),
+    "Georgia Senate Republicans": ("https://www.gasenategop.com", ["https://www.gasenategop.com/feed/"]),
 }
 
+# georgia.gov press release pages (no RSS): Governor, Lt. Governor, Attorney General, Secretary of State.
 HTML_PAGES = {
+    "Governor's Office": "https://gov.georgia.gov/press-releases",
     "Lt. Governor's Office": "https://ltgov.georgia.gov/press-releases",
+    "Attorney General's Office": "https://law.georgia.gov/press-releases",
+    "Secretary of State": "https://sos.ga.gov/news",
 }
+
+# Georgia news outlets: statewide, Atlanta, TV stations, regional and local papers, party organizations.
+NEWS_FEEDS = {
+    # Statewide and Capitol coverage
+    "Georgia Recorder": ("https://georgiarecorder.com", ["https://georgiarecorder.com/feed/"]),
+    "Capitol Beat": ("https://capitol-beat.org", ["https://capitol-beat.org/feed/"]),
+    "The Current": ("https://thecurrentga.org", ["https://thecurrentga.org/feed/"]),
+    "GPB News": ("https://www.gpb.org/news", ["https://www.gpb.org/news/rss.xml", "https://www.gpb.org/news/politics/rss.xml"]),
+    "WABE": ("https://www.wabe.org", ["https://www.wabe.org/feed/"]),
+    "Atlanta Journal-Constitution": ("https://www.ajc.com", ["https://www.ajc.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+                                                              "https://www.ajc.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "Georgia Health News": ("https://www.georgiahealthnews.com", ["https://www.georgiahealthnews.com/feed/"]),
+    "Georgia Trend": ("https://www.georgiatrend.com", ["https://www.georgiatrend.com/feed/"]),
+    "InsiderAdvantage Georgia": ("https://insideradvantage.com", ["https://insideradvantage.com/feed/"]),
+    "Peach Pundit": ("https://peachpundit.com", ["https://peachpundit.com/feed/"]),
+    "AllOnGeorgia": ("https://allongeorgia.com", ["https://allongeorgia.com/feed/"]),
+    "The Georgia Virtue": ("https://www.georgiavirtue.com", ["https://www.georgiavirtue.com/feed/"]),
+    "Atlanta Civic Circle": ("https://atlantaciviccircle.org", ["https://atlantaciviccircle.org/feed/"]),
+    "Capital B Atlanta": ("https://atlanta.capitalbnews.org", ["https://atlanta.capitalbnews.org/feed/"]),
+    "SaportaReport": ("https://saportareport.com", ["https://saportareport.com/feed/"]),
+    "Rough Draft Atlanta": ("https://roughdraftatlanta.com", ["https://roughdraftatlanta.com/feed/"]),
+    "Decaturish": ("https://decaturish.com", ["https://decaturish.com/feed/"]),
+    "The Atlanta Voice": ("https://theatlantavoice.com", ["https://theatlantavoice.com/feed/"]),
+    "Atlanta Daily World": ("https://atlantadailyworld.com", ["https://atlantadailyworld.com/feed/"]),
+    "Axios Atlanta": ("https://www.axios.com/local/atlanta", ["https://api.axios.com/feed/local/atlanta"]),
+    "Georgia Asian Times": ("https://gasiantimes.com", ["https://gasiantimes.com/feed/"]),
+    "Mundo Hispanico": ("https://mundohispanico.com", ["https://mundohispanico.com/feed/"]),
+    "Atlanta Jewish Times": ("https://www.atlantajewishtimes.com", ["https://www.atlantajewishtimes.com/feed/"]),
+    "Patch Atlanta": ("https://patch.com/georgia/atlanta", ["https://patch.com/feeds/georgia/atlanta"]),
+    # TV stations
+    "Atlanta News First": ("https://www.atlantanewsfirst.com", ["https://www.atlantanewsfirst.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "11Alive": ("https://www.11alive.com", ["https://www.11alive.com/feeds/syndication/rss/news/politics"]),
+    "WSB-TV": ("https://www.wsbtv.com", ["https://www.wsbtv.com/arc/outboundfeeds/rss/category/news/politics/?outputType=xml",
+                                         "https://www.wsbtv.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "FOX 5 Atlanta": ("https://www.fox5atlanta.com", ["https://www.fox5atlanta.com/rss/category/news/politics",
+                                                      "https://www.fox5atlanta.com/rss/category/news"]),
+    "13WMAZ (Macon)": ("https://www.13wmaz.com", ["https://www.13wmaz.com/feeds/syndication/rss/news/politics"]),
+    "WGXA (Macon)": ("https://wgxa.tv", ["https://wgxa.tv/feed"]),
+    "WTOC (Savannah)": ("https://www.wtoc.com", ["https://www.wtoc.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "WSAV (Savannah)": ("https://www.wsav.com", ["https://www.wsav.com/feed/"]),
+    "WJCL (Savannah)": ("https://www.wjcl.com", ["https://www.wjcl.com/topstories-rss"]),
+    "WRDW (Augusta)": ("https://www.wrdw.com", ["https://www.wrdw.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "WJBF (Augusta)": ("https://www.wjbf.com", ["https://www.wjbf.com/feed/"]),
+    "WALB (Albany)": ("https://www.walb.com", ["https://www.walb.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "WTVM (Columbus)": ("https://www.wtvm.com", ["https://www.wtvm.com/arc/outboundfeeds/rss/?outputType=xml"]),
+    "WRBL (Columbus)": ("https://www.wrbl.com", ["https://www.wrbl.com/feed/"]),
+    "WTXL (Tallahassee/South GA)": ("https://www.wtxl.com", ["https://www.wtxl.com/news.rss"]),
+    "WRCB (Chattanooga/NW GA)": ("https://www.local3news.com", ["https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    # Regional and local papers
+    "Savannah Morning News": ("https://www.savannahnow.com", []),
+    "Augusta Chronicle": ("https://www.augustachronicle.com", []),
+    "Athens Banner-Herald": ("https://www.onlineathens.com", []),
+    "The Telegraph (Macon)": ("https://www.macon.com", []),
+    "Ledger-Enquirer (Columbus)": ("https://www.ledger-enquirer.com", []),
+    "Marietta Daily Journal": ("https://www.mdjonline.com", ["https://www.mdjonline.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc"]),
+    "Gainesville Times": ("https://www.gainesvilletimes.com", ["https://www.gainesvilletimes.com/rss/"]),
+    "AccessWDUN": ("https://accesswdun.com", ["https://accesswdun.com/rss/news"]),
+    "Rome News-Tribune": ("https://www.northwestgeorgianews.com", ["https://www.northwestgeorgianews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Albany Herald": ("https://www.albanyherald.com", ["https://www.albanyherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Valdosta Daily Times": ("https://www.valdostadailytimes.com", ["https://www.valdostadailytimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Thomasville Times-Enterprise": ("https://www.timesenterprise.com", ["https://www.timesenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Tifton Gazette": ("https://www.tiftongazette.com", ["https://www.tiftongazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Moultrie Observer": ("https://www.moultrieobserver.com", ["https://www.moultrieobserver.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Dalton Daily Citizen": ("https://www.dailycitizen.news", ["https://www.dailycitizen.news/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "The Brunswick News": ("https://thebrunswicknews.com", ["https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Newnan Times-Herald": ("https://times-herald.com", ["https://times-herald.com/rss"]),
+    "LaGrange Daily News": ("https://www.lagrangenews.com", ["https://www.lagrangenews.com/feed/"]),
+    "The Citizen (Fayette)": ("https://thecitizen.com", ["https://thecitizen.com/feed/"]),
+    "Statesboro Herald": ("https://www.statesboroherald.com", ["https://www.statesboroherald.com/rss/"]),
+    "Forsyth County News": ("https://www.forsythnews.com", ["https://www.forsythnews.com/rss/"]),
+    "Coastal Courier": ("https://www.coastalcourier.com", ["https://www.coastalcourier.com/rss/"]),
+    "Cherokee Tribune-Ledger": ("https://www.tribuneledgernews.com", ["https://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Henry Herald": ("https://www.henryherald.com", ["https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Gwinnett Daily Post": ("https://www.gwinnettdailypost.com", ["https://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "The Champion (DeKalb)": ("https://thechampionnewspaper.com", ["https://thechampionnewspaper.com/feed/"]),
+    "Flagpole (Athens)": ("https://flagpole.com", ["https://flagpole.com/rss"]),
+    "The Red & Black (UGA)": ("https://www.redandblack.com", ["https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Douglas County Sentinel": ("https://www.douglascountysentinel.com", ["https://www.douglascountysentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    "Union-Recorder (Milledgeville)": ("https://www.unionrecorder.com", ["https://www.unionrecorder.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]),
+    # Party organizations
+    "Georgia GOP": ("https://gagop.org", ["https://gagop.org/feed/"]),
+    "Democratic Party of Georgia": ("https://www.georgiademocrat.org", ["https://www.georgiademocrat.org/feed/"]),
+}
+
+# Outlets with no free feed (or a paywall) are searched through Google News instead.
+SITE_SEARCH = ["ajc.com", "apnews.com", "axios.com", "politico.com", "savannahnow.com", "augustachronicle.com",
+               "onlineathens.com", "macon.com", "ledger-enquirer.com", "bloomberg.com", "reuters.com",
+               "newsweek.com", "thehill.com", "nytimes.com", "washingtonpost.com", "atlantamagazine.com",
+               "bizjournals.com/atlanta", "gpb.org", "georgiarecorder.com", "capitol-beat.org"]
+SITE_TOPIC = '("General Assembly" OR legislature OR lawmakers OR "state Rep." OR "state Sen." OR Hugley OR McLaurin) Georgia'
 
 SEARCHES = [
     '"Georgia House" committee chairman 2027',
@@ -66,8 +160,11 @@ SEARCHES = [
     '"Georgia Senate" committee assignments',
     'Hugley committee chairs',
     'Hugley speaker appoints',
+    'Speaker Hugley',
     'McLaurin Senate committees',
+    'Lt. Gov. McLaurin',
     '"Georgia General Assembly" committee assignments 2027',
+    '"Georgia General Assembly" leadership 2027',
     'Georgia lawmaker named chair committee',
     'Georgia legislator "vice chair" committee 2027',
     '"Georgia House" "chief of staff"',
@@ -81,24 +178,41 @@ SEARCHES = [
     '"Bottoms" transition "legislative director" OR "chief of staff" Georgia',
     'Todd Jones minority leader Georgia House',
     'Georgia House Republicans committee ranking 2027',
+    'Georgia House Democrats caucus leadership',
+    'Georgia Senate Republicans caucus leadership',
+    'Georgia Senate "President Pro Tempore"',
+    'Georgia "majority leader" OR "minority leader" legislature',
+    '"Gold Dome" committee chair',
+    'Georgia "Clerk of the House" OR "Secretary of the Senate"',
 ]
 
 SOCIAL_SEARCHES = [
     "Georgia House committee chair",
     "Hugley committee",
+    "Speaker Hugley",
     "Georgia Senate committee chair",
+    "McLaurin Senate",
     "gapol committee chair",
     "gapol chief of staff",
+    "gapol leadership",
     "Georgia legislature staff",
+    "Gold Dome committee",
 ]
 
+FEED_PATHS = ["/feed/", "/rss/", "/rss", "/feed", "/rss.xml", "/feed.xml", "/index.xml",
+              "/arc/outboundfeeds/rss/?outputType=xml", "/search/?f=rss&t=article&l=50&s=start_time&sd=desc"]
 
-def google_news(q):
-    return f"https://news.google.com/rss/search?q={quote_plus(q + ' when:30d')}&hl=en-US&gl=US&ceid=US:en"
+
+def google_news(q, days=30):
+    return f"https://news.google.com/rss/search?q={quote_plus(q + f' when:{days}d')}&hl=en-US&gl=US&ceid=US:en"
 
 
 def bing_news(q):
     return f"https://www.bing.com/news/search?q={quote_plus(q)}&format=rss&qft=sortbydate%3d%221%22"
+
+
+def yahoo_news(q):
+    return f"https://news.search.yahoo.com/rss?p={quote_plus(q)}"
 
 
 # ---------- rules ----------
@@ -136,8 +250,7 @@ SPECULATIVE = re.compile(r"\b(expected|likely|could|poised|in line|frontrunner|f
                          r"eyeing|seeking|would|may|might|possible|speculat\w*|sources say|reportedly)\b", re.I)
 PAST = re.compile(r"\b(who chairs|currently chairs|has chaired|chaired|former|outgoing|previously|longtime chair|"
                   r"current chair|until)\b", re.I)
-OFFICIAL_SOURCES = {"House Press Office", "Senate Press Office", "Lt. Governor's Office",
-                    "Georgia House Democrats", "Georgia Senate Democrats", "legis.ga.gov"}
+OFFICIAL_SOURCES = set(OFFICIAL_FEEDS) | set(HTML_PAGES) | {"legis.ga.gov"}
 SOCIAL_SOURCES = ("Reddit", "Bluesky")
 
 TITLE = re.compile(r"\b(Rep\.|Reps\.|Representative|Sen\.|Senator|state Rep\.|state Sen\.|Rep\.-elect|"
@@ -149,14 +262,15 @@ TITLE = re.compile(r"\b(Rep\.|Reps\.|Representative|Sen\.|Senator|state Rep\.|st
 def get(url, tries=2, **kw):
     for i in range(tries):
         try:
-            r = S.get(url, timeout=25, **kw)
+            r = requests.get(url, timeout=25, headers={"User-Agent": UA}, **kw)   # one call per request: safe in threads
             if r.status_code == 200:
                 return r
             if r.status_code in (403, 404, 410):
                 return None
         except Exception:
             pass
-        time.sleep(2 + 3 * i)
+        if i < tries - 1:
+            time.sleep(2 + 3 * i)
     return None
 
 
@@ -193,10 +307,12 @@ def parse_rss(xml_text, outlet):
                 body = text_of(child.text or "")
         src = it.find("source")
         name = outlet
-        if src is not None and src.text and outlet.startswith(("Google", "Bing")):
+        if src is not None and src.text and outlet.startswith(("Google", "Bing", "Yahoo")):
             name = src.text.strip()
         if "bing.com" in link and "url=" in link:
             link = unquote(parse_qs(urlparse(link).query).get("url", [link])[0])
+        if "yahoo.com" in link and "/RU=" in link:
+            link = unquote(link.split("/RU=", 1)[1].split("/RK=", 1)[0])
         if outlet.startswith("Google") and " - " in title:
             title, _, pub = title.rpartition(" - ")
             name = name if name != outlet else pub
@@ -213,60 +329,152 @@ def parse_rss(xml_text, outlet):
     return items
 
 
-def collect(log):
+def looks_like_feed(text):
+    head = (text or "")[:3000].lower()
+    return "<rss" in head or "<feed" in head or "<rdf" in head
+
+
+def find_feed(name, home, listed, cache, today):
+    """(feed address, feed text) for one outlet, or (None, None). Remembers what worked."""
+    c = cache.setdefault(name, {})
+    tries = []
+    for u in ([c["url"]] if c.get("url") else []) + list(listed):
+        if u not in tries:
+            tries.append(u)
+    for u in tries:
+        r = get(u, tries=1)
+        if r is not None and looks_like_feed(r.text):
+            c.update(url=u, ok=today)
+            return u, r.text
+    # Look for the feed on the home page (at most once a day per outlet).
+    if c.get("searched") == today:
+        return None, None
+    c["searched"] = today
     found = []
-
-    def take(name, url, kind="rss"):
-        r = get(url)
-        if r is None:
-            log.append(f"{name}: not reachable")
-            return
-        got = parse_rss(r.text, name) if kind == "rss" else []
-        log.append(f"{name}: {len(got)} items")
-        found.extend(got)
-
-    for name, url in FEEDS.items():
-        take(name, url)
-    for name, url in HTML_PAGES.items():
-        r = get(url)
-        if r is None:
-            log.append(f"{name}: not reachable")
+    r = get(home, tries=1)
+    if r is not None:
+        for tag in re.findall(r"<link[^>]+>", r.text[:200000], re.I):
+            if re.search(r"application/(rss|atom)\+xml", tag, re.I):
+                m = re.search(r'href=["\']([^"\']+)', tag)
+                if m:
+                    found.append(urljoin(r.url, html.unescape(m.group(1))))
+    base = "{0.scheme}://{0.netloc}".format(urlparse(home))
+    found += [base + p for p in FEED_PATHS]
+    for u in found:
+        if u in tries or "comments" in u:
             continue
-        links = re.findall(r'<a[^>]+href="(/press-releases/(\d{4}-\d{2}-\d{2})/[^"]+)"[^>]*>(.*?)</a>', r.text, re.S)
-        for href, date, label in links[:30]:
-            found.append({"title": text_of(label).strip(), "url": urlparse(url)._replace(path=href).geturl(),
-                          "outlet": name, "via": name, "date": date + "T12:00:00Z", "text": "", "full": False})
-        log.append(f"{name}: {len(links[:30])} items")
-    for q in SEARCHES:
-        take("Google News", google_news(q))
-        take("Bing News", bing_news(q))
-        time.sleep(1)
-    for q in SOCIAL_SEARCHES:
-        r = get(f"https://www.reddit.com/search.rss?q={quote_plus(q)}&sort=new&t=month")
-        if r is not None:
-            got = parse_rss(r.text, "Reddit")
-            for g in got:
-                g["outlet"] = "Reddit"
-            found.extend(got)
-            log.append(f"Reddit '{q}': {len(got)}")
-        else:
-            log.append(f"Reddit '{q}': not reachable")
-        r = get("https://api.bsky.app/xrpc/app.bsky.feed.searchPosts", params={"q": q, "sort": "latest", "limit": 50})
-        if r is not None:
-            posts = r.json().get("posts", [])
-            for p in posts:
-                rec = p.get("record", {})
-                handle = p.get("author", {}).get("handle", "")
-                rkey = p.get("uri", "").rsplit("/", 1)[-1]
-                txt = rec.get("text", "")
-                found.append({"title": txt[:140], "url": f"https://bsky.app/profile/{handle}/post/{rkey}",
-                              "outlet": f"Bluesky (@{handle})", "via": "Bluesky", "date": iso_date(rec.get("createdAt")),
-                              "text": txt, "full": True})
-            log.append(f"Bluesky '{q}': {len(posts)}")
-        else:
-            log.append(f"Bluesky '{q}': not reachable")
-        time.sleep(1)
-    return found
+        r = get(u, tries=1)
+        if r is not None and looks_like_feed(r.text):
+            c.update(url=u, ok=today)
+            return u, r.text
+    c.pop("url", None)
+    return None, None
+
+
+def georgia_gov_releases(name, url):
+    """Press release lists on georgia.gov sites (no RSS)."""
+    r = get(url)
+    if r is None:
+        return None
+    out = []
+    links = re.findall(r'<a[^>]+href="([^"]*/(?:press-releases|news)/(\d{4}-\d{2}-\d{2})/[^"]+)"[^>]*>(.*?)</a>', r.text, re.S)
+    if not links:
+        # Some pages show the date beside the link instead of inside it.
+        for href, label in re.findall(r'<a[^>]+href="([^"]*/(?:press-releases|news)/[^"#?]+)"[^>]*>(.*?)</a>', r.text, re.S):
+            t = text_of(label).strip()
+            if len(t) > 20:
+                links.append((href, None, label))
+    for href, date, label in links[:40]:
+        out.append({"title": text_of(label).strip(), "url": urljoin(url, href), "outlet": name, "via": name,
+                    "date": date + "T12:00:00Z" if date else None, "text": "", "full": False})
+    return out
+
+
+def bluesky(q):
+    for host in ("https://api.bsky.app", "https://public.api.bsky.app"):
+        r = get(f"{host}/xrpc/app.bsky.feed.searchPosts", tries=1, params={"q": q, "sort": "latest", "limit": 50})
+        if r is None:
+            continue
+        out = []
+        for p in r.json().get("posts", []):
+            rec = p.get("record", {})
+            handle = p.get("author", {}).get("handle", "")
+            rkey = p.get("uri", "").rsplit("/", 1)[-1]
+            txt = rec.get("text", "")
+            out.append({"title": txt[:140], "url": f"https://bsky.app/profile/{handle}/post/{rkey}",
+                        "outlet": f"Bluesky (@{handle})", "via": "Bluesky", "date": iso_date(rec.get("createdAt")),
+                        "text": txt, "full": True})
+        return out
+    return None
+
+
+def collect(log, cache, now):
+    """Read every source. Outlets are read in parallel; each search engine is asked one query at a time."""
+    today = now.strftime("%Y-%m-%d")
+    found, lock = [], threading.Lock()
+    tally = {"checked": 0, "working": 0}
+
+    def note(name, items, where=""):
+        with lock:
+            tally["checked"] += 1
+            if items is None:
+                log.append(f"{name}: not reachable")
+                return
+            tally["working"] += 1
+            found.extend(items)
+            log.append(f"{name}: {len(items)} items{(' (' + where + ')') if where else ''}")
+
+    def outlet(name, home, listed):
+        try:
+            u, text = find_feed(name, home, listed, cache, today)
+            note(name, parse_rss(text, name) if u else None, u or "")
+        except Exception as e:
+            note(name, None)
+
+    def page(name, url):
+        try:
+            note(name, georgia_gov_releases(name, url))
+        except Exception:
+            note(name, None)
+
+    def engine(label, make, queries, pause):
+        for q in queries:
+            try:
+                r = get(make(q), tries=1)
+                note(f"{label} '{q[:60]}'", parse_rss(r.text, label) if r is not None and looks_like_feed(r.text) else None)
+            except Exception:
+                note(f"{label} '{q[:60]}'", None)
+            time.sleep(pause)
+
+    def social():
+        for q in SOCIAL_SEARCHES:
+            try:
+                r = get(f"https://www.reddit.com/search.rss?q={quote_plus(q)}&sort=new&t=month", tries=1)
+                got = parse_rss(r.text, "Reddit") if r is not None else None
+                for g in got or []:
+                    g["outlet"] = "Reddit"
+                note(f"Reddit '{q}'", got)
+            except Exception:
+                note(f"Reddit '{q}'", None)
+            try:
+                note(f"Bluesky '{q}'", bluesky(q))
+            except Exception:
+                note(f"Bluesky '{q}'", None)
+            time.sleep(1.5)
+
+    site_queries = [f"{SITE_TOPIC} site:{s}" for s in SITE_SEARCH]
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        jobs = [pool.submit(outlet, n, h, l) for n, (h, l) in {**OFFICIAL_FEEDS, **NEWS_FEEDS}.items()]
+        jobs += [pool.submit(page, n, u) for n, u in HTML_PAGES.items()]
+        jobs.append(pool.submit(engine, "Google News", google_news, SEARCHES, 1.5))
+        jobs.append(pool.submit(engine, "Google News", lambda q: google_news(q, 14), site_queries, 1.5))
+        jobs.append(pool.submit(engine, "Bing News", bing_news, SEARCHES, 1.5))
+        jobs.append(pool.submit(engine, "Yahoo News", yahoo_news, SEARCHES[:15], 2))
+        jobs.append(pool.submit(social))
+        for j in jobs:
+            j.result()
+    log.sort(key=lambda s: (s.endswith("not reachable"), s.lower()))
+    return found, tally
 
 
 def read_article(item):
@@ -464,7 +672,8 @@ def run(people, committees, departures, official_next, out, state_path, leadersh
     finder = People(people, departures, leadership.get("leaders", []))
     pats = committee_patterns(committees)
 
-    items = collect(log)
+    cache = state.get("feeds", {})
+    items, tally = collect(log, cache, now)
     reads = 0
     for item in items:
         if not item.get("url") or not item.get("title"):
@@ -557,10 +766,11 @@ def run(people, committees, departures, official_next, out, state_path, leadersh
     cutoff = (now - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     feed = sorted((n for n in news.values() if n["date"][:10] >= cutoff), key=lambda n: n["date"], reverse=True)
     out.joinpath("capitol-news.json").write_text(json.dumps(
-        {"generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": feed[:400]}, separators=(",", ":")))
+        {"generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "sourcesChecked": tally["checked"],
+         "sourcesWorking": tally["working"], "items": feed[:400]}, separators=(",", ":")))
 
     seen = {k: v for k, v in seen.items() if v[:10] >= cutoff}
     state_path.parent.mkdir(parents=True, exist_ok=True)
-    state_path.write_text(json.dumps({"seen": seen, "reports": reports, "news": feed}, indent=0))
-    print(f"News: {len(items)} items checked, {len(feed)} kept, {len(rows)} reported assignments")
+    state_path.write_text(json.dumps({"seen": seen, "reports": reports, "news": feed, "feeds": cache}, indent=0))
+    print(f"News: {tally['working']} of {tally['checked']} sources answered, {len(items)} items checked, {len(feed)} kept, {len(rows)} reported assignments")
     print("\n".join(log))

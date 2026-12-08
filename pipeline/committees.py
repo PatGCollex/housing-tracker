@@ -1,4 +1,8 @@
-"""Committee tracker (free: no AI, no paid services). Runs 4 times a day.
+"""Committee tracker (free: no AI, no paid services).
+
+Two ways to run:
+  python pipeline/committees.py          full run, 4 times a day: reads legis.ga.gov, then news
+  python pipeline/committees.py --news   news only, every hour: reuses the last committee list (fast, no browser)
 
 Writes, for the app:
   docs/data/committees.json     every current House and Senate committee: chair, vice chair, secretary,
@@ -22,6 +26,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import news
+import projections
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "docs" / "data"
@@ -122,6 +127,78 @@ def scrape(session_label=None):
     return result.get("house", []), result.get("senate", []), sessions
 
 
+# Runs inside the members page: switch through every regular session and note the first one each
+# current member appears in. That is their seniority (years of service in that chamber).
+SENIORITY_JS = r"""
+async () => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const read = () => { const t = document.querySelector('main').innerText; const re = /MEMBER NAME\n(.+)\nParty: (\w+)\nDistrict: (\d+)/g;
+                       let m, o = []; while ((m = re.exec(t))) o.push({n: m[1], p: m[2], d: m[3]}); return o; };
+  const key = n => { const w = n.toUpperCase().replace(/[^A-Z ]/g, ' ').replace(/\b(JR|SR|II|III|IV)\b/g, '').trim().split(/\s+/); return [w[0], w[w.length - 1]]; };
+  for (let i = 0; i < 80 && read().length < 50; i++) await sleep(250);
+  const sel = document.querySelector('select');
+  const sessions = [...sel.options].filter(o => /Regular Session/.test(o.text));
+  const res = {};
+  for (const o of sessions) {
+    const before = JSON.stringify(read().slice(0, 3));
+    sel.value = o.value; sel.dispatchEvent(new Event('change'));
+    for (let i = 0; i < 80; i++) { await sleep(300); const now = read(); if (now.length > 40 && (JSON.stringify(now.slice(0, 3)) != before || o.text.includes('Current'))) break; }
+    await sleep(800);
+    res[o.text.slice(0, 4)] = read();
+  }
+  const cur = res['2025'] || [];
+  return cur.map(m => { const [f, l] = key(m.n); let first = 2025;
+    for (const y of Object.keys(res)) if (res[y].some(x => { const [f2, l2] = key(x.n); return l2 == l && (f2 == f || f2[0] == f[0]); })) first = Math.min(first, +y);
+    return {district: m.d, party: m.p[0], since: first, name: m.n.replace(/\w\S*/g, w => w[0] + w.slice(1).toLowerCase())}; });
+}
+"""
+
+
+def build_seniority():
+    """Refresh pipeline/seniority.json from legis.ga.gov once a month."""
+    path = ROOT / "seniority.json"
+    old = load_json(path, {})
+    if str(old.get("source", "")).startswith("legis.ga.gov") and old.get("updated", "") >= NOW.strftime("%Y-%m"):
+        return
+    from playwright.sync_api import sync_playwright
+
+    chambers = {}
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        page.set_default_timeout(60000)
+        for ch in ("house", "senate"):
+            page.goto(f"{SITE}/members/{ch}", wait_until="domcontentloaded")
+            page.wait_for_selector("select")
+            rows = page.evaluate(SENIORITY_JS)
+            if len(rows) < (150 if ch == "house" else 50):
+                raise RuntimeError(f"seniority: only {len(rows)} {ch} members read")
+            chambers[ch.capitalize()] = rows
+        browser.close()
+    path.write_text(json.dumps({"updated": NOW.strftime("%Y-%m-%d"), "source": "legis.ga.gov session member lists",
+                                "chambers": chambers}, indent=0))
+    print(f"seniority.json: {len(chambers['House'])} House, {len(chambers['Senate'])} Senate")
+
+
+def confirm_leaders(leadership, feed, now):
+    """After the session opens, mark a leader confirmed when a story says they were elected or sworn in."""
+    starts = leadership.get("sessionStarts", "9999")
+    for l in leadership.get("leaders", []):
+        if l.get("confirmed"):
+            continue
+        lastname = l["name"].replace(",", "").split()[-1 if l["name"].split()[-1] not in ("II", "III") else -2]
+        role_word = l["role"].split()[0].split("(")[0]
+        for n in feed:
+            text = f"{n['title']} {n.get('snippet') or ''}"
+            if n["date"][:10] >= starts and lastname in text and role_word.lower() in text.lower() \
+                    and re.search(r"\b(elected|sworn|confirmed|chosen|voted)\b", text, re.I):
+                l["confirmed"] = True
+                l["confirmedSource"] = n["url"]
+                l["confirmedDate"] = n["date"][:10]
+                break
+    return leadership
+
+
 def from_seed(chamber):
     """Committees saved from legis.ga.gov on Nov 20, 2026, used if the site can't be read."""
     path = SEED / f"{chamber}-2026.txt"
@@ -193,24 +270,32 @@ def main():
     departures = load_json(ROOT / "departures.json", {}).get("members", [])
     previous = load_json(OUT / "committees.json", {})
 
+    # Hourly news run (--news): reuse the committee list from the last full run and skip the browser.
+    news_only = "--news" in sys.argv and bool(previous.get("house"))
     source = "legis.ga.gov"
     sessions = []
-    try:
-        house, senate, sessions = scrape()
-        if len(house) < 30 or len(senate) < 20:
-            raise RuntimeError(f"only {len(house)} House and {len(senate)} Senate committees read")
-    except Exception:
-        traceback.print_exc()
-        if previous.get("house"):
-            house, senate, source = previous["house"], previous["senate"], previous.get("source", "legis.ga.gov")
-            print("Kept the last good committee list")
-        else:
-            house, senate, source = from_seed("house"), from_seed("senate"), "legis.ga.gov (saved Nov 20, 2026)"
-            print("Used the saved committee list")
+    if news_only:
+        house, senate, source = previous["house"], previous["senate"], previous.get("source", source)
+        for c in house + senate:
+            for m in c["members"]:
+                m.pop("leaving", None)
+    else:
+        try:
+            house, senate, sessions = scrape()
+            if len(house) < 30 or len(senate) < 20:
+                raise RuntimeError(f"only {len(house)} House and {len(senate)} Senate committees read")
+        except Exception:
+            traceback.print_exc()
+            if previous.get("house"):
+                house, senate, source = previous["house"], previous["senate"], previous.get("source", "legis.ga.gov")
+                print("Kept the last good committee list")
+            else:
+                house, senate, source = from_seed("house"), from_seed("senate"), "legis.ga.gov (saved Nov 20, 2026)"
+                print("Used the saved committee list")
 
     # When the legislature posts 2027-2028 committees, read those too and mark them official.
     official_next = previous.get("next")
-    if any(s.startswith("2027-2028") for s in sessions):
+    if not news_only and any(s.startswith("2027-2028") for s in sessions):
         try:
             nh, ns, _ = scrape("2027-2028")
             official_next = {"session": "2027-2028 Regular Session", "checkedAt": STAMP,
@@ -235,12 +320,33 @@ def main():
     (OUT / "committees.json").write_text(json.dumps(data, separators=(",", ":")))
     print(f"committees.json: {len(house)} House, {len(senate)} Senate, {len(departures)} departures")
 
+    leadership = load_json(ROOT / "leadership2027.json", {})
+    failed = False
     try:
         news.run(people=people, committees=house + senate, departures=departures, official_next=official_next,
-                 out=OUT, state_path=ROOT.parent / "data" / "news-state.json",
-                 leadership=load_json(ROOT / "leadership2027.json", {}), now=NOW)
+                 out=OUT, state_path=ROOT.parent / "data" / "news-state.json", leadership=leadership, now=NOW)
     except Exception:
         traceback.print_exc()
+        failed = True
+
+    if not news_only:
+        try:
+            build_seniority()
+        except Exception:
+            traceback.print_exc()
+
+    # Leaders, filled in as seats are confirmed.
+    feed = load_json(OUT / "capitol-news.json", {}).get("items", [])
+    leadership = confirm_leaders(leadership, feed, NOW)
+    (OUT / "leadership.json").write_text(json.dumps(dict(leadership, generatedAt=STAMP), separators=(",", ":")))
+
+    try:
+        reports = [r for c in load_json(OUT / "outlook2027.json", {}).get("committees", []) for r in c["reports"]]
+        projections.run(house, senate, leadership, reports, official_next, OUT, STAMP)
+    except Exception:
+        traceback.print_exc()
+        failed = True
+    if failed:
         sys.exit(1)
 
 
