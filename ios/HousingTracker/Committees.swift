@@ -88,11 +88,16 @@ struct Leader: Codable, Hashable, Identifiable {
     let source: String?
     let sourceDate: String?
     let note: String?
+    let confirmed: Bool?
+    let confirmedSource: String?
+    let confirmedDate: String?
 
     var id: String { "\(chamber)-\(role)" }
+    var isConfirmed: Bool { confirmed == true }
 }
 
 struct Leadership2027: Codable, Hashable {
+    let generatedAt: String?
     let updated: String?
     let sessionStarts: String?
     let summary: String?
@@ -159,17 +164,83 @@ struct CapitolNewsItem: Codable, Hashable, Identifiable {
 
 struct CapitolNewsFeed: Codable {
     let generatedAt: String?
+    let sourcesChecked: Int?
+    let sourcesWorking: Int?
     let items: [CapitolNewsItem]
+}
+
+struct ProjectedPerson: Codable, Hashable {
+    let name: String
+    let party: String?
+    let district: String?
+    let since: Int?
+    let personId: Int?
+    let confidence: String
+    let reasons: [String]
+    let basis: String
+}
+
+struct ProjectedMember: Codable, Hashable, Identifiable {
+    let name: String
+    let party: String?
+    let district: String
+    let since: Int?
+    let now: String
+    let outlook: String
+    let note: String?
+
+    var id: String { "\(name)-\(district)" }
+}
+
+struct AlsoMentioned: Codable, Hashable {
+    let name: String
+    let role: String
+    let level: String
+    let source: String?
+}
+
+struct CommitteeProjection: Codable, Hashable, Identifiable {
+    let chamber: String
+    let name: String
+    let size: Int
+    let chair: ProjectedPerson?
+    let viceChair: ProjectedPerson?
+    let alsoMentioned: [AlsoMentioned]?
+    let currentChair: String?
+    let currentViceChair: String?
+    let seats: [String: Int]
+    let openSeats: [String: Int]
+    let returning: [String: Int]
+    let members: [ProjectedMember]
+
+    var id: String { "\(chamber)|\(name)" }
+}
+
+struct ProjectionsFeed: Codable {
+    let generatedAt: String?
+    let house: [CommitteeProjection]
+    let senate: [CommitteeProjection]
+    let method: String?
 }
 
 // MARK: - Store
 
-/// Committees now, the 2027 outlook and Capitol news. Updated 4 times a day by the GitHub job.
+/// Committees now, the 2027 outlook and Capitol news. Committees update 4 times a day, news every hour.
 @MainActor
 final class CommitteeStore: ObservableObject {
     @Published private(set) var feed: CommitteesFeed?
     @Published private(set) var outlook: Outlook2027?
     @Published private(set) var news: [CapitolNewsItem] = []
+    @Published private(set) var newsInfo: (updated: String?, working: Int?, checked: Int?) = (nil, nil, nil)
+    @Published private(set) var projections: ProjectionsFeed?
+    @Published private(set) var leadershipFeed: Leadership2027?
+
+    /// 2027 leaders: the confirmed list from leadership.json, or the one inside the outlook.
+    var leadership: Leadership2027? { leadershipFeed ?? outlook?.leadership }
+
+    func projection(chamber: String, name: String) -> CommitteeProjection? {
+        (chamber == "Senate" ? projections?.senate : projections?.house)?.first { $0.name == name }
+    }
 
     private let dataURL: URL = {
         let base = Bundle.main.object(forInfoDictionaryKey: "DataURL") as? String ?? ""
@@ -183,7 +254,12 @@ final class CommitteeStore: ObservableObject {
     init() {
         feed = load("committees.json")
         outlook = load("outlook2027.json")
-        news = (load("capitol-news.json") as CapitolNewsFeed?)?.items ?? []
+        if let n: CapitolNewsFeed = load("capitol-news.json") {
+            news = n.items
+            newsInfo = (n.generatedAt, n.sourcesWorking, n.sourcesChecked)
+        }
+        projections = load("projections2027.json")
+        leadershipFeed = load("leadership.json")
     }
 
     var allReports: [AssignmentReport] { outlook?.committees.flatMap(\.reports) ?? [] }
@@ -204,7 +280,12 @@ final class CommitteeStore: ObservableObject {
     func refresh() async {
         if let f: CommitteesFeed = await fetch("committees.json") { feed = f }
         if let o: Outlook2027 = await fetch("outlook2027.json") { outlook = o }
-        if let n: CapitolNewsFeed = await fetch("capitol-news.json") { news = n.items }
+        if let n: CapitolNewsFeed = await fetch("capitol-news.json") {
+            news = n.items
+            newsInfo = (n.generatedAt, n.sourcesWorking, n.sourcesChecked)
+        }
+        if let p: ProjectionsFeed = await fetch("projections2027.json") { projections = p }
+        if let l: Leadership2027 = await fetch("leadership.json") { leadershipFeed = l }
         checkForAlerts()
     }
 
@@ -249,6 +330,12 @@ final class CommitteeStore: ObservableObject {
                 alerts.append(("Leadership news", "\(n.title) (\(n.outlet))"))
             }
         }
+        var confirmed = Set(defaults.stringArray(forKey: "seenConfirmed") ?? [])
+        for l in leadership?.leaders ?? [] where l.isConfirmed && !confirmed.contains(l.id) {
+            confirmed.insert(l.id)
+            alerts.append(("Confirmed: \(l.role)", "\(l.name) is confirmed as \(l.chamber == "Statewide" ? "" : l.chamber + " ")\(l.role)."))
+        }
+        defaults.set(Array(confirmed), forKey: "seenConfirmed")
         defaults.set(Array(seenReports), forKey: "seenReports")
         defaults.set(Array(Array(seenNews).suffix(2000)), forKey: "seenNews")
         guard !firstTime else { return }
@@ -257,7 +344,7 @@ final class CommitteeStore: ObservableObject {
         }
         if alerts.count > 5 {
             Notifier.send(id: "committees", title: "\(alerts.count - 5) more committee and staff updates",
-                          body: "Open Capitol > Committees to see them.", urgent: false)
+                          body: "Open the News tab to see them.", urgent: false)
         }
     }
 }
@@ -273,13 +360,11 @@ struct CommitteesView: View {
             Picker("View", selection: $tab) {
                 Text("Now").tag("Now")
                 Text("2027").tag("2027")
-                Text("News").tag("News")
             }
             .pickerStyle(.segmented)
             .padding(.horizontal).padding(.bottom, 6)
             switch tab {
             case "2027": OutlookView()
-            case "News": CapitolNewsView()
             default: CurrentCommitteesView()
             }
         }
@@ -505,9 +590,19 @@ struct DeparturesView: View {
 struct OutlookView: View {
     @EnvironmentObject var committees: CommitteeStore
     @AppStorage("outlookChamber") private var chamber = "House"
+    @State private var query = ""
 
-    private var leaders: [Leader] { (committees.outlook?.leadership?.leaders ?? []).filter { $0.chamber == chamber } }
-    private var list: [OutlookCommittee] { (committees.outlook?.committees ?? []).filter { $0.chamber == chamber } }
+    private var list: [CommitteeProjection] {
+        let all = chamber == "Senate" ? committees.projections?.senate ?? [] : committees.projections?.house ?? []
+        let q = query.lowercased().trimmingCharacters(in: .whitespaces)
+        guard !q.isEmpty else { return all }
+        return all.filter { p in
+            p.name.lowercased().contains(q) || (p.chair?.name.lowercased().contains(q) ?? false)
+                || p.members.contains { $0.name.lowercased().contains(q) }
+        }
+    }
+
+    private var reportCount: Int { committees.allReports.filter { $0.chamber == chamber }.count }
 
     var body: some View {
         List {
@@ -517,56 +612,292 @@ struct OutlookView: View {
                     Text("Senate").tag("Senate")
                 }
                 .pickerStyle(.segmented)
-                if let summary = committees.outlook?.leadership?.summary {
+                if let summary = committees.leadership?.summary {
                     Text(summary).font(.callout)
                 }
                 if committees.outlook?.officialPosted == true {
                     Label("Official 2027 committee lists are posted on legis.ga.gov", systemImage: "checkmark.seal.fill")
                         .foregroundStyle(.green)
                 }
+                Text(reportCount == 0
+                     ? "No 2027 assignments reported yet, so everything below is a projection. Reports and official lists replace projections as they come in."
+                     : "\(reportCount) reported 2027 assignment\(reportCount == 1 ? "" : "s") so far. They replace the projections below.")
+                    .font(.caption).foregroundStyle(.secondary)
             }
 
-            Section("Committee assignments reported for 2027") {
-                if list.isEmpty {
-                    Text("None reported yet. The new Speaker names House chairs after the Jan 11 vote. This is checked 4 times a day, and you'll get an alert when one appears.")
-                        .font(.callout).foregroundStyle(.secondary)
-                }
-            }
-            ForEach(list) { c in
-                Section(c.name) {
-                    ForEach(c.reports) { r in NavigationLink { ReportDetailView(report: r) } label: { ReportRow(report: r) } }
+            Section("Every \(chamber) committee, 2027") {
+                ForEach(list) { p in
+                    NavigationLink { ProjectionDetailView(projection: p) } label: { ProjectionRow(projection: p) }
                 }
             }
 
-            Section("2027 leadership") {
-                ForEach(leaders) { l in
+            if let method = committees.projections?.method {
+                Section {
+                    Text(method).font(.caption).foregroundStyle(.secondary)
+                    if let how = committees.outlook?.how { Text(how).font(.caption).foregroundStyle(.secondary) }
+                } header: {
+                    Text("How projections work")
+                } footer: {
+                    Text("Updated \(DateText.pretty(committees.projections?.generatedAt))")
+                }
+            }
+        }
+        .listStyle(.insetGrouped)
+        .searchable(text: $query, prompt: "Committee or member")
+        .overlay { EmptyMessage(text: committees.projections == nil ? "Projections load after the next update. Pull down to try." : nil) }
+    }
+}
+
+struct BasisTag: View {
+    let basis: String
+    let confidence: String?
+
+    var body: some View {
+        if basis == "Projection" {
+            ColorTag(text: "Projection\(confidence.map { " · \($0)" } ?? "")", color: .gray)
+        } else {
+            ColorTag(text: basis, color: LevelColor.of(basis))
+        }
+    }
+}
+
+struct ProjectionRow: View {
+    let projection: CommitteeProjection
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(projection.name).font(.subheadline.weight(.semibold))
+            if let c = projection.chair {
+                HStack(spacing: 6) {
+                    PartyDot(party: c.party)
+                    Text("Chair: \(c.name)").font(.caption)
+                    BasisTag(basis: c.basis, confidence: c.confidence)
+                }
+            } else {
+                Text("Chair: no clear pick yet, likely a new member").font(.caption).foregroundStyle(.secondary)
+            }
+            if let v = projection.viceChair {
+                HStack(spacing: 6) {
+                    PartyDot(party: v.party)
+                    Text("Vice: \(v.name)").font(.caption).foregroundStyle(.secondary)
+                }
+            }
+        }
+        .padding(.vertical, 2)
+    }
+}
+
+struct ProjectedPersonView: View {
+    let title: String
+    let person: ProjectedPerson?
+
+    var body: some View {
+        if let p = person {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.caption).foregroundStyle(.secondary)
+                HStack(spacing: 8) {
+                    PartyDot(party: p.party)
+                    Text(p.name).font(.headline)
+                    BasisTag(basis: p.basis, confidence: p.confidence)
+                }
+                Text([p.district.map { "District \($0)" }, p.since.map { "serving since \($0)" }]
+                    .compactMap { $0 }.joined(separator: " · "))
+                    .font(.caption).foregroundStyle(.secondary)
+                ForEach(p.reasons, id: \.self) { r in
+                    Label(r, systemImage: "checkmark.circle").font(.caption)
+                }
+            }
+            .padding(.vertical, 2)
+        } else {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.caption).foregroundStyle(.secondary)
+                Text("No clear pick yet. Every likely candidate is leaving or projected elsewhere, so this may go to a new member.")
+                    .font(.callout).foregroundStyle(.secondary)
+            }
+        }
+    }
+}
+
+struct ProjectionDetailView: View {
+    @EnvironmentObject var committees: CommitteeStore
+    let projection: CommitteeProjection
+
+    private var current: Committee? {
+        let list = projection.chamber == "Senate" ? committees.feed?.senate : committees.feed?.house
+        return list?.first { $0.name == projection.name }
+    }
+
+    var body: some View {
+        let reports = current.map { committees.reports(for: $0) } ?? []
+        List {
+            Section {
+                ProjectedPersonView(title: "Chair, 2027", person: projection.chair)
+                ProjectedPersonView(title: "Vice chair, 2027", person: projection.viceChair)
+            } footer: {
+                Text("Now: chair \(projection.currentChair ?? "none"), vice chair \(projection.currentViceChair ?? "none").")
+            }
+
+            if let also = projection.alsoMentioned, !also.isEmpty {
+                Section("Also mentioned") {
+                    ForEach(also, id: \.self) { a in
+                        Text("\(a.name) for \(a.role) (\(a.level)\(a.source.map { ", \($0)" } ?? ""))").font(.callout)
+                    }
+                }
+            }
+
+            if !reports.isEmpty {
+                Section("Reported for 2027") {
+                    ForEach(reports) { r in NavigationLink { ReportDetailView(report: r) } label: { ReportRow(report: r) } }
+                }
+            }
+
+            Section {
+                ForEach(projection.seats.keys.sorted(), id: \.self) { party in
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(l.role).font(.caption).foregroundStyle(.secondary)
-                        HStack {
-                            PartyDot(party: l.party)
-                            Text(l.name).font(.subheadline.weight(.semibold))
-                            if let d = l.district { Text("District \(d)").font(.caption).foregroundStyle(.secondary) }
-                        }
-                        if let s = l.status { Text(s).font(.caption) }
-                        if let n = l.note { Text(n).font(.caption).foregroundStyle(.secondary) }
-                        if let src = l.source, let url = URL(string: src) {
-                            Link("Source (\(DateText.pretty(l.sourceDate)))", destination: url).font(.caption)
+                        Text(seatTitle(party)).font(.subheadline.weight(.semibold))
+                        Text(seatDetail(party)).font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            } header: {
+                Text("Likely party split")
+            } footer: {
+                Text("Seats are split to match each party's share of the \(projection.chamber).")
+            }
+
+            Section("Members today and their outlook") {
+                ForEach(projection.members) { m in
+                    HStack(alignment: .top, spacing: 10) {
+                        PartyDot(party: m.party)
+                        VStack(alignment: .leading, spacing: 2) {
+                            HStack(spacing: 6) {
+                                Text(m.name).font(.subheadline)
+                                ColorTag(text: m.outlook, color: m.outlook == "Likely stays" ? .green
+                                         : m.outlook == "Leaving" ? .red : .orange)
+                            }
+                            Text(["District \(m.district)", m.now == "Member" ? nil : m.now, m.since.map { "since \($0)" }]
+                                .compactMap { $0 }.joined(separator: " · "))
+                                .font(.caption).foregroundStyle(.secondary)
+                            if let n = m.note { Text(n).font(.caption2).foregroundStyle(.secondary) }
                         }
                     }
                 }
             }
 
-            if let how = committees.outlook?.how {
-                Section {
-                    Text(how).font(.caption).foregroundStyle(.secondary)
-                } header: {
-                    Text("How this works")
-                } footer: {
-                    Text("Updated \(DateText.pretty(committees.outlook?.generatedAt))")
-                }
+            Section {
+                Text("A projection is a best guess from seniority, current seats and the new majority, made by fixed rules. It is not a report. Reported and official picks replace it automatically.")
+                    .font(.caption).foregroundStyle(.secondary)
             }
         }
-        .listStyle(.insetGrouped)
+        .navigationTitle(projection.name)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func seatTitle(_ party: String) -> String {
+        let name = party == "D" ? "Democrats" : "Republicans"
+        return "\(name): about \(projection.seats[party] ?? 0) of \(projection.size) seats"
+    }
+
+    private func seatDetail(_ party: String) -> String {
+        let back = projection.returning[party] ?? 0
+        let open = projection.openSeats[party] ?? 0
+        let target = projection.seats[party] ?? 0
+        if open > 0 { return "\(back) coming back, about \(open) seat\(open == 1 ? "" : "s") to fill" }
+        if back > target { return "\(back) coming back, about \(back - target) may lose their seat" }
+        return "\(back) coming back"
+    }
+}
+
+// MARK: - Leaders tab
+
+/// 2027 leaders and likely committee chairs. Shown in the Legislators tab.
+struct LeadersList: View {
+    @EnvironmentObject var committees: CommitteeStore
+    @EnvironmentObject var store: BillStore
+
+    private func leaders(_ chamber: String) -> [Leader] {
+        (committees.leadership?.leaders ?? []).filter { $0.chamber == chamber }
+    }
+
+    private var confirmedCount: Int { (committees.leadership?.leaders ?? []).filter(\.isConfirmed).count }
+    private var total: Int { committees.leadership?.leaders?.count ?? 0 }
+
+    var body: some View {
+            List {
+                Section {
+                    NavigationLink { QuizView() } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "graduationcap.fill").font(.title2).foregroundStyle(Color.orange)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Quiz: who's who at the Capitol").font(.headline)
+                                Text("Flashcards and tests on leaders, committee chairs and every member")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+                Section {
+                    if let summary = committees.leadership?.summary { Text(summary).font(.callout) }
+                    Text("\(confirmedCount) of \(total) confirmed. Roles turn green as votes happen; the House and Senate vote on Jan 11, 2027.")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                ForEach(["Statewide", "House", "Senate"], id: \.self) { chamber in
+                    let list = leaders(chamber)
+                    if !list.isEmpty {
+                        Section(chamber == "Statewide" ? "Statewide" : "\(chamber) leadership") {
+                            ForEach(list) { LeaderRow(leader: $0) }
+                        }
+                    }
+                }
+                ForEach(["House", "Senate"], id: \.self) { chamber in
+                    let list = chamber == "Senate" ? committees.projections?.senate ?? [] : committees.projections?.house ?? []
+                    if !list.isEmpty {
+                        Section("\(chamber) committee chairs, 2027") {
+                            ForEach(list) { p in
+                                NavigationLink { ProjectionDetailView(projection: p) } label: {
+                                    VStack(alignment: .leading, spacing: 3) {
+                                        Text(p.name).font(.caption).foregroundStyle(.secondary)
+                                        HStack(spacing: 6) {
+                                            PartyDot(party: p.chair?.party)
+                                            Text(p.chair?.name ?? "No clear pick yet").font(.subheadline.weight(.semibold))
+                                            if let c = p.chair { BasisTag(basis: c.basis, confidence: c.confidence) }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .listStyle(.insetGrouped)
+            .overlay { EmptyMessage(text: committees.leadership == nil ? "Leaders load after the next update. Pull down to try." : nil) }
+    }
+}
+
+struct LeaderRow: View {
+    let leader: Leader
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(leader.role).font(.caption).foregroundStyle(.secondary)
+            HStack(spacing: 8) {
+                PartyDot(party: leader.party)
+                Text(leader.name).font(.subheadline.weight(.semibold))
+                if let d = leader.district { Text("District \(d)").font(.caption).foregroundStyle(.secondary) }
+                Spacer()
+                ColorTag(text: leader.isConfirmed ? "Confirmed" : "Pending", color: leader.isConfirmed ? .green : .orange)
+            }
+            if leader.isConfirmed, let d = leader.confirmedDate {
+                Text("Confirmed \(DateText.pretty(d))").font(.caption)
+            } else if let s = leader.status {
+                Text(s).font(.caption)
+            }
+            if let n = leader.note { Text(n).font(.caption).foregroundStyle(.secondary) }
+            if let src = leader.confirmedSource ?? leader.source, let url = URL(string: src) {
+                Link("Source (\(DateText.pretty(leader.confirmedDate ?? leader.sourceDate)))", destination: url).font(.caption)
+            }
+        }
+        .padding(.vertical, 2)
     }
 }
 
@@ -645,6 +976,12 @@ struct CapitolNewsView: View {
         kind == "all" ? committees.news : committees.news.filter { $0.kinds.contains(kind) }
     }
 
+    /// "Dec 2, 2026 at 3:15 PM" in the phone's time zone.
+    static func when(_ s: String?) -> String {
+        guard let s, let d = ISO8601DateFormatter().date(from: s) else { return DateText.pretty(s) }
+        return d.formatted(date: .abbreviated, time: .shortened)
+    }
+
     var body: some View {
         List {
             Section {
@@ -656,7 +993,12 @@ struct CapitolNewsView: View {
                 }
                 .pickerStyle(.segmented)
             } footer: {
-                Text("From press offices, Georgia news sites, Google and Bing News, Reddit and Bluesky. Checked 4 times a day.")
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Checked every hour: House and Senate press offices, all four caucuses, the Governor, Lt. Governor, Attorney General and Secretary of State, about 70 Georgia news outlets, Google, Bing and Yahoo News, Reddit and Bluesky.")
+                    if let w = committees.newsInfo.working, let c = committees.newsInfo.checked {
+                        Text("Last check: \(Self.when(committees.newsInfo.updated)) · \(w) of \(c) sources and searches answered.")
+                    }
+                }
             }
             ForEach(items) { n in
                 if let url = URL(string: n.url) {

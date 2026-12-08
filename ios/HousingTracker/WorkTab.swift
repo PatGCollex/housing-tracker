@@ -10,6 +10,7 @@ struct WorkTab: View {
     @State private var askingNewFolder = false
     @State private var renaming: Folder?
     @State private var nameText = ""
+    @State private var showReports = false
 
     private var watched: [Bill] { store.search(query, in: store.watching, notes: workspace.notes) }
     private var priority: [Bill] { watched.filter { workspace.isPriority($0) } }
@@ -116,9 +117,19 @@ struct WorkTab: View {
                 }
             }
             .toolbar {
-                Button { nameText = ""; askingNewFolder = true } label: {
-                    Label("New folder", systemImage: "folder.badge.plus")
+                ToolbarItem(placement: .topBarLeading) {
+                    Button { showReports = true } label: {
+                        Label("Reports and alerts", systemImage: "chart.bar.doc.horizontal")
+                    }
                 }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { nameText = ""; askingNewFolder = true } label: {
+                        Label("New folder", systemImage: "folder.badge.plus")
+                    }
+                }
+            }
+            .sheet(isPresented: $showReports) {
+                ReportsTab().environmentObject(store).environmentObject(workspace)
             }
             .alert("New folder", isPresented: $askingNewFolder) {
                 TextField("Name, like Property tax", text: $nameText)

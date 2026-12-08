@@ -1,17 +1,19 @@
 import SwiftUI
 
-/// Four tabs: Bills (the legislation), My Work (your workspace), Capitol (today, calendar, people), Reports.
+/// Five tabs: Bills, News, Legislators (coming and going, leaders, everyone, quiz), Capitol, My Work (Reports is a button there).
 struct ContentView: View {
     var body: some View {
         TabView {
             BillsTab()
                 .tabItem { Label("Bills", systemImage: "doc.text") }
-            WorkTab()
-                .tabItem { Label("My Work", systemImage: "briefcase") }
+            NewsTab()
+                .tabItem { Label("News", systemImage: "newspaper") }
+            LegislatorsTab()
+                .tabItem { Label("Legislators", systemImage: "person.3") }
             CapitolTab()
                 .tabItem { Label("Capitol", systemImage: "building.columns") }
-            ReportsTab()
-                .tabItem { Label("Reports", systemImage: "chart.bar.doc.horizontal") }
+            WorkTab()
+                .tabItem { Label("My Work", systemImage: "briefcase") }
         }
     }
 }

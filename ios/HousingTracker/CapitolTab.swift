@@ -70,10 +70,9 @@ struct CapitolTab: View {
 
                 Section {
                     NavigationLink { CommitteesView() } label: {
-                        Label("Committees, 2027 outlook and staff news", systemImage: "person.3.sequence")
+                        Label("Committees (now and 2027)", systemImage: "person.3.sequence")
                     }
                     NavigationLink { SessionCalendarView() } label: { Label("Session calendar", systemImage: "calendar") }
-                    NavigationLink { LegislatorsView(meetingMode: false) } label: { Label("Legislators", systemImage: "person.3") }
                     if let url = URL(string: "https://openstates.org/find_your_legislator/") {
                         Link(destination: url) { Label("Find legislators by address", systemImage: "map") }
                     }

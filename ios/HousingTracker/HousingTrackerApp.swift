@@ -34,10 +34,10 @@ struct HousingTrackerApp: App {
         }
     }
 
-    /// Ask iOS to wake the app every few hours to check for changes on starred bills.
+    /// Ask iOS to wake the app about every hour (iOS decides the exact time) to check for news and bill changes.
     static func scheduleBackgroundRefresh() {
         let req = BGAppRefreshTaskRequest(identifier: refreshTaskID)
-        req.earliestBeginDate = Date(timeIntervalSinceNow: 3 * 60 * 60)
+        req.earliestBeginDate = Date(timeIntervalSinceNow: 60 * 60)   // news updates hourly
         try? BGTaskScheduler.shared.submit(req)
     }
 
