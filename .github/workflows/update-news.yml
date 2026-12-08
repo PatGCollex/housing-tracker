@@ -1,0 +1,38 @@
+name: Update Capitol news (hourly)
+
+# Every hour at 15 past. News only: reuses the last committee list, so no browser is needed and it
+# finishes in a few minutes. The full committee run (update-committees.yml) still runs 4 times a day.
+# Free: the repository is public, so GitHub Actions minutes cost nothing.
+on:
+  schedule:
+    - cron: "15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python pipeline/committees.py --news
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "news-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Update Capitol news"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
