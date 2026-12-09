@@ -4777,7 +4777,309 @@
 "2fc6fa7c010d0335": "2026-12-07T04:45:00Z",
 "a3abc0b8aa895fb8": "2026-12-03T05:11:00Z",
 "84e7d50c08e165eb": "2026-12-02T18:07:00Z",
-"372877e5305d203a": "2026-12-06T13:00:00Z"
+"372877e5305d203a": "2026-12-06T13:00:00Z",
+"0f09b48aba872f1a": "2026-12-09T01:50:04Z",
+"f34b2ee49c389638": "2026-12-09T01:05:27Z",
+"a210171327dc90fa": "2026-12-09T00:30:39Z",
+"60270e96030fd087": "2026-12-08T23:25:17Z",
+"d9312e696eb31a70": "2026-12-08T22:40:41Z",
+"965da5af11f75e0d": "2026-12-09T01:18:32Z",
+"4bf091e4fa031163": "2026-12-09T02:08:52Z",
+"86adde5ff5b53db7": "2026-12-09T01:30:39Z",
+"83db2ca2584f273f": "2026-12-09T01:21:46Z",
+"574be0888b60364d": "2026-12-09T00:47:39Z",
+"dd781ef4103538c0": "2026-12-09T00:04:31Z",
+"1d4a3701a28e5f99": "2026-12-08T23:49:50Z",
+"915a6a15e4d1225d": "2026-12-08T23:47:29Z",
+"8d06ea0c40576a23": "2026-12-08T23:42:47Z",
+"ab39eaf28f134dd6": "2026-12-08T23:40:00Z",
+"f89d750242d4df0e": "2026-12-08T23:30:06Z",
+"cb455d1d85cdebdd": "2026-12-08T22:59:14Z",
+"d82b5c48de892824": "2026-12-08T22:50:19Z",
+"66a2c66495e137ce": "2026-12-08T22:48:25Z",
+"027d077e2e8454d9": "2026-12-08T22:43:46Z",
+"136040b190b4579d": "2026-12-08T22:41:45Z",
+"00bbf6381c9158f8": "2026-12-08T22:41:05Z",
+"32a4c3d355c64070": "2026-12-08T22:37:11Z",
+"c9e6d57c0fdcafc4": "2026-12-08T22:31:24Z",
+"aa838da796fc293e": "2026-12-09T02:21:00Z",
+"eeb4318ce0006051": "2026-12-09T02:00:00Z",
+"abe603c918751bb7": "2026-12-09T01:53:00Z",
+"dde55170d4290df8": "2026-12-09T01:19:00Z",
+"caa23936ec9f1ef4": "2026-12-09T01:13:00Z",
+"707b340761acda06": "2026-12-09T01:01:00Z",
+"551eeaeedade7ee0": "2026-12-09T00:58:00Z",
+"428a9e1c13ffba68": "2026-12-09T00:51:00Z",
+"77001293b9639275": "2026-12-09T00:14:00Z",
+"346957ce1102d28d": "2026-12-08T23:54:00Z",
+"e121849f492da1a5": "2026-12-08T23:48:00Z",
+"36211a30d6726f0e": "2026-12-08T23:42:00Z",
+"680abf11f067146d": "2026-12-08T23:36:00Z",
+"7599c3366a378341": "2026-12-08T23:34:00Z",
+"6cebf158e0892802": "2026-12-08T23:31:00Z",
+"149fa34c7a3d7451": "2026-12-08T23:21:00Z",
+"8213bf28e7057819": "2026-12-08T23:08:00Z",
+"91765766bcc36c83": "2026-12-08T23:03:00Z",
+"4d023ea1bba63033": "2026-12-09T01:31:21Z",
+"766f627fcaca82d1": "2026-12-08T23:11:05Z",
+"e602b76cfa29b695": "2026-12-08T23:28:48Z",
+"d795c1ff74cfcebc": "2026-12-08T23:14:37Z",
+"0f4cf04d95d3bf79": "2026-12-09T02:30:29Z",
+"0251f614cce75b33": "2026-12-09T02:04:58Z",
+"0297440d6ac7c035": "2026-12-09T01:20:01Z",
+"804b61fafa38ec72": "2026-12-09T01:16:23Z",
+"8d387b117ca063db": "2026-12-09T02:08:51Z",
+"8e36607be6077ae5": "2026-12-09T01:34:12Z",
+"d692bb568d60ae87": "2026-12-09T01:02:36Z",
+"b18db73e10d0f00f": "2026-12-09T00:34:08Z",
+"bc02b3cd44f8642d": "2026-12-09T00:20:30Z",
+"329b82ad15d44415": "2026-12-09T00:49:01Z",
+"bdf008dd23e90b1e": "2026-12-08T21:52:58Z",
+"17ddb535beda446c": "2026-12-08T21:50:44Z",
+"93e41c452a5e624f": "2026-12-08T21:31:47Z",
+"7f15b61c9fbbc10f": "2026-12-08T20:52:51Z",
+"35a6ab22e1f7e0a1": "2026-12-08T20:49:11Z",
+"01a2535b8c4c11d3": "2026-12-08T20:38:18Z",
+"5af7bfb920dfe1dc": "2026-12-06T19:23:34Z",
+"f93b2be81ca0a8af": "2026-12-08T23:07:48Z",
+"6cbd7514ec821fbb": "2026-12-08T23:23:56Z",
+"9e5680cc425e0109": "2026-12-08T23:05:31Z",
+"57458d205f6398b7": "2026-12-08T22:53:23Z",
+"e2142e0a77c94a08": "2026-12-08T22:49:34Z",
+"593f89fef87f8486": "2026-12-08T22:37:11Z",
+"c0f8ca5f38d13d68": "2026-12-08T21:34:25Z",
+"698652a793eccdfd": "2026-12-09T02:08:52Z",
+"4c7c91936e93fd9c": "2026-12-09T01:54:26Z",
+"245ae90fabb0c077": "2026-12-09T01:30:39Z",
+"78153edd0bce6bb6": "2026-12-09T01:21:46Z",
+"cf4d8b90324fa9c3": "2026-12-09T01:00:58Z",
+"53c012069a135200": "2026-12-09T00:11:59Z",
+"dcd026c8df0ee40b": "2026-12-08T23:51:08Z",
+"ddcb009dde28ad1e": "2026-12-08T23:49:57Z",
+"05d23d3032e8c949": "2026-12-08T23:49:50Z",
+"dd00e3798a485c49": "2026-12-08T23:49:19Z",
+"856cab2520c1ac36": "2026-12-08T23:47:29Z",
+"1fbcdda9b710c295": "2026-12-08T23:44:17Z",
+"3439c9c45b30146f": "2026-12-08T23:42:47Z",
+"ff3d5033cfe703ac": "2026-12-08T23:31:59Z",
+"87deb68a3b21de6b": "2026-12-08T23:30:06Z",
+"47988ef43488843a": "2026-12-08T23:21:02Z",
+"90ed2ae3cc7da7a0": "2026-12-08T23:04:46Z",
+"f1476ad9fd09a8ff": "2026-12-08T22:48:25Z",
+"72711d52b93366e8": "2026-12-08T22:37:42Z",
+"d956fdb6b667cbae": "2026-12-09T02:08:52Z",
+"46306b75e68beb8d": "2026-12-09T01:30:39Z",
+"ab3715e08f6a88f0": "2026-12-09T01:21:46Z",
+"3119b444e947fa7d": "2026-12-09T00:56:10Z",
+"0ecfd451bd5404a1": "2026-12-09T00:05:39Z",
+"04a78903e6f3cafd": "2026-12-08T23:49:50Z",
+"b4d7020168a23d0d": "2026-12-08T23:47:29Z",
+"0034ceb626962f46": "2026-12-08T23:42:47Z",
+"267c54ef593d9305": "2026-12-08T23:30:06Z",
+"8ffe424b1c28aa9e": "2026-12-08T23:04:46Z",
+"ccbae97433bfdc13": "2026-12-08T22:48:25Z",
+"1f6245cc63260ac3": "2026-12-08T22:37:11Z",
+"32e8472acfacc577": "2026-12-09T01:37:56Z",
+"8c24c4da3f18fd7a": "2026-12-09T02:43:16Z",
+"a2fa79da0b05ba07": "2026-12-09T00:19:43Z",
+"9c858a07e75d899f": "2026-12-08T23:15:35Z",
+"0ba277a8bf85fb0a": "2026-12-08T22:39:43Z",
+"e672781ae96f9156": "2026-12-09T01:18:34Z",
+"9dde760e89bb4e83": "2026-12-09T00:38:47Z",
+"73737b7e97a88e15": "2026-12-09T00:18:40Z",
+"70a25f48d36a4aee": "2026-12-08T23:36:01Z",
+"026d8b92bd6f0852": "2026-12-08T23:16:02Z",
+"d9531f97578269d2": "2026-12-08T23:13:22Z",
+"faa339e7c09edb4e": "2026-12-08T23:07:48Z",
+"2f3342391991334f": "2026-12-08T22:45:38Z",
+"f5132d1b7d91f4f4": "2026-12-09T02:08:52Z",
+"578558cfd9afaf4d": "2026-12-09T01:30:39Z",
+"07829ad41e8ad76c": "2026-12-09T01:21:46Z",
+"3e61d42a2337bda7": "2026-12-08T23:56:17Z",
+"6c70bd2b1bf39762": "2026-12-08T23:49:50Z",
+"0895f8f796ad2b1e": "2026-12-08T23:47:29Z",
+"ada154e9857123d8": "2026-12-08T23:42:47Z",
+"24fe1bfb8c59afca": "2026-12-08T23:24:15Z",
+"44d1ed7ad8dd1153": "2026-12-08T23:16:07Z",
+"a84827e78b6d4cd1": "2026-12-08T23:12:19Z",
+"491cac8bd43d6193": "2026-12-08T22:58:30Z",
+"4593e061ec6c09c9": "2026-12-08T22:48:25Z",
+"61e0b160e754ebd1": "2026-12-08T22:37:11Z",
+"cde8ceb339d4a81d": "2026-12-09T02:14:34Z",
+"e2f6b6c30cbb447a": "2026-12-09T02:14:05Z",
+"ce53e8434edf1a82": "2026-12-09T02:00:44Z",
+"8ee1b9d6ffb15399": "2026-12-09T01:39:00Z",
+"f2f53a2bd4323717": "2026-12-09T00:48:21Z",
+"579f7449c87e9ace": "2026-12-09T00:21:32Z",
+"747fb425a25f8c7d": "2026-12-09T00:15:39Z",
+"e9922e265305b0f6": "2026-12-09T00:07:41Z",
+"ae3fe2c18d9b09a6": "2026-12-09T00:04:59Z",
+"702f8472b99115f9": "2026-12-08T23:49:38Z",
+"894e8d1b15edcaa9": "2026-12-08T23:34:25Z",
+"9dea70c6ff1757e3": "2026-12-08T23:01:47Z",
+"e5c160ee87e496b1": "2026-12-08T22:55:26Z",
+"49214a6495080c9e": "2026-12-08T22:55:32Z",
+"4f7f33183d63b28c": "2026-12-08T22:43:00Z",
+"0a65c76123646733": "2026-12-08T22:31:26Z",
+"acd65edb3d4fd42c": "2026-12-08T20:01:00Z",
+"ecd2348998b84a68": "2026-12-09T02:35:54Z",
+"4a95aa6062797d66": "2026-12-09T01:33:57Z",
+"ced9034b470b4be7": "2026-12-09T01:02:00Z",
+"a61eea005d27622f": "2026-12-09T00:27:33Z",
+"637216ff110d9f16": "2026-12-08T23:14:00Z",
+"4d2f4c0cc1ba98d0": "2026-12-08T23:04:00Z",
+"3a597d778eb898f6": "2026-12-08T22:41:00Z",
+"8428d20dbd10812d": "2026-12-08T21:51:00Z",
+"f1600cf4de9449ef": "2026-12-08T21:24:00Z",
+"fa400393964db6ff": "2026-12-08T20:58:00Z",
+"0e51094c8c592cbb": "2026-12-08T17:50:00Z",
+"3928482ce29a1a92": "2026-12-08T15:17:33Z",
+"51902e2e017d3719": "2026-12-08T14:50:15Z",
+"4e5de5ad58c4d76c": "2026-12-08T14:37:50Z",
+"c75bc0a3865877cc": "2026-12-08T14:00:15Z",
+"4baf84703e45674f": "2026-12-08T13:40:00Z",
+"967cd2fd00d93874": "2026-12-08T13:39:26Z",
+"aa3c303faf8cf26d": "2026-12-08T11:00:00Z",
+"6334c63dee1463d4": "2026-12-08T05:00:00Z",
+"4014e58576dbfd70": "2026-12-08T02:34:03Z",
+"7df0ba394c0249d6": "2026-12-08T02:25:23Z",
+"eff7041e29a52840": "2026-12-09T00:44:40Z",
+"87e438daadcb6095": "2026-12-09T00:41:39Z",
+"506e6c8fdac32765": "2026-12-02T18:07:17Z",
+"445adc81c85bdf44": "2026-12-09T02:04:04Z",
+"04bcf9d94e428439": "2026-12-09T02:07:54Z",
+"0bc0b5bc6ca99a6a": "2026-12-09T02:34:44Z",
+"3da3ef91d1864876": "2026-12-09T01:12:31Z",
+"8bb75a30fa08feb2": "2026-12-09T00:33:13Z",
+"c500a1879074d874": "2026-12-09T00:27:15Z",
+"a7c82978d56d9355": "2026-12-09T00:27:33Z",
+"6316bf7934b41a75": "2026-12-09T00:15:44Z",
+"3a486fc4b0e8b5ad": "2026-12-08T22:59:18Z",
+"eb535d7000256ca7": "2026-12-08T23:02:28Z",
+"522f364d96413760": "2026-12-08T23:02:37Z",
+"492a58f57ea3d947": "2026-12-08T22:38:35Z",
+"fe32d2dcb6237071": "2026-12-09T02:34:44Z",
+"c7a4005e6e09a25c": "2026-12-09T02:15:52Z",
+"f71e55e3f41846f2": "2026-12-09T02:04:04Z",
+"a4b903abe09ad05e": "2026-12-09T02:07:54Z",
+"665e7ddd0c6a3375": "2026-12-09T01:42:45Z",
+"a3dc3e86c3f83272": "2026-12-09T01:20:15Z",
+"c26ffb8c30df103f": "2026-12-09T01:12:31Z",
+"13f352a2ebb83444": "2026-12-09T00:49:18Z",
+"3096e9127970efd6": "2026-12-09T00:33:13Z",
+"931459a493378390": "2026-12-09T00:32:44Z",
+"419f0a11dad74a7b": "2026-12-09T00:30:59Z",
+"b0cf2b4500888f85": "2026-12-09T00:31:46Z",
+"55251884fce88dae": "2026-12-09T00:23:27Z",
+"23857fa109b77ae8": "2026-12-09T00:27:15Z",
+"79487c1813d19a02": "2026-12-09T00:27:33Z",
+"87a45d52019c4d80": "2026-12-09T00:15:44Z",
+"2fc05adcbb38b536": "2026-12-09T00:11:32Z",
+"c32972de4cbb4278": "2026-12-08T23:14:00Z",
+"797c40dfb91a62b5": "2026-12-08T23:03:34Z",
+"44f1fefe5c5b3eec": "2026-12-08T22:59:18Z",
+"d8b089470fc6b9be": "2026-12-08T23:02:28Z",
+"9342d3b2bc69a472": "2026-12-08T23:02:37Z",
+"439872a56efcfbfd": "2026-12-08T22:47:45Z",
+"65fcbaae9f2eea41": "2026-12-08T22:38:35Z",
+"747444e09749c19e": "2026-12-08T21:59:45Z",
+"35d80f79ca39b464": "2026-12-08T22:02:50Z",
+"e5d03f3286b99895": "2026-12-08T21:35:54Z",
+"58a815f14bc3298d": "2026-12-08T21:24:37Z",
+"1c37afe82dfb924b": "2026-12-08T21:24:34Z",
+"422079af8485c85c": "2026-12-08T21:14:09Z",
+"31e6a613c980f162": "2026-12-08T21:15:35Z",
+"8b5aa0e097413f34": "2026-12-08T20:41:06Z",
+"aff33626fddab228": "2026-12-08T20:38:21Z",
+"8a09920025003981": "2026-12-08T20:30:56Z",
+"97dc93f732ec326e": "2026-12-08T20:24:03Z",
+"b9dcde2037920c9a": "2026-12-08T19:55:32Z",
+"2931322ab43f5632": "2026-12-08T19:51:34Z",
+"a3c021e27a974d46": "2026-12-08T19:45:07Z",
+"79a4e37d57356b1b": "2026-12-08T19:39:06Z",
+"eaa9959012d8aa03": "2026-12-08T18:57:29Z",
+"c78960274798088b": "2026-12-08T18:43:21Z",
+"b834501067761c79": "2026-12-08T17:27:29Z",
+"ffdc092f688f7797": "2026-12-08T17:06:02Z",
+"6629e65c6836c80b": "2026-12-08T17:00:00Z",
+"b599e05bbec533b9": "2026-12-08T16:39:43Z",
+"cd8d68cce3a6e97e": "2026-12-08T14:48:39Z",
+"a51d7172d0efd0e7": "2026-12-08T14:44:31Z",
+"7b0a5ffae1c19e9c": "2026-12-08T14:30:30Z",
+"9700c1f1a90374b8": "2026-12-08T14:21:58Z",
+"4b17880922f53a66": "2026-12-08T13:30:27Z",
+"bd0cd8627216380a": "2026-12-09T01:03:54Z",
+"09e83b3aa01b04e1": "2026-12-08T23:07:17Z",
+"9226efcd137f897f": "2026-12-08T23:04:34Z",
+"b10ec51771151cea": "2026-12-08T22:59:47Z",
+"09b98b05127382f8": "2026-12-08T23:29:28Z",
+"cdda27f173f04428": "2026-12-08T22:44:36Z",
+"65d375062d73c283": "2026-12-08T23:22:41Z",
+"70816189a75f3b86": "2026-12-07T11:00:01Z",
+"6b2d4899691ae2e7": "2026-12-08T18:00:00Z",
+"35442d45224a36d4": "2026-12-04T11:00:00Z",
+"9067067fe9a126da": "2026-12-08T21:02:36Z",
+"ce8f4f238ae94bc0": "2026-12-08T23:16:00Z",
+"b142fa1ab95e1213": "2026-12-08T21:15:00Z",
+"f97410abe9de2ff1": "2026-11-06T20:09:38Z",
+"f1561eb8264b58b1": "2026-12-03T18:13:00Z",
+"67968fa0f4b6d2c7": "2026-12-03T16:33:00Z",
+"3f4e6cb8e0f2f9bb": "2026-11-27T15:34:00Z",
+"206ccdea48b50efa": "2026-11-26T08:00:00Z",
+"e7333778f17c9333": "2026-12-08T22:34:16Z",
+"d29ed8b9bb7ff53a": "2026-11-28T08:00:00Z",
+"ce582d33b571226b": "2026-12-05T04:03:00Z",
+"8cd62818c1ebf4f9": "2026-12-08T20:51:00Z",
+"e07068a09b57ef86": "2026-12-07T16:03:00Z",
+"2b1d8f8a7398208a": "2026-11-25T08:00:00Z",
+"05c112861ee3d57a": "2026-11-30T08:00:00Z",
+"fe75e713fd5bc8e1": "2026-12-02T22:41:00Z",
+"24030c360d85a513": "2026-12-02T21:36:00Z",
+"66edb50c1ee33cb7": "2026-12-08T23:05:00Z",
+"c5cd571c64d517f7": "2026-11-20T11:01:00Z",
+"437278abb0e0aabb": "2026-11-16T14:10:00Z",
+"1b4866fb88060ff0": "2026-11-20T01:51:00Z",
+"a219874f89c84df9": "2026-12-08T11:43:00Z",
+"86d154fb185545a0": "2026-12-09T00:35:00Z",
+"465b0c233f7df1bc": "2026-12-08T22:45:00Z",
+"656bc5091ac54dc9": "2026-12-01T15:45:00Z",
+"04acf0ec3f2eeb1d": "2026-11-18T08:00:00Z",
+"d7472877d970942a": "2026-12-07T22:02:00Z",
+"8209a7797875eedb": "2026-12-03T13:00:00Z",
+"447c259db027adb1": "2026-12-09T02:05:00Z",
+"3b19b5ad540aea1b": "2026-12-08T19:25:00Z",
+"4e6d140a684f5afa": "2026-12-02T16:18:00Z",
+"0c2b639e35aa2661": "2026-12-04T05:22:00Z",
+"73c728cdbbd97bc7": "2026-12-08T21:26:07Z",
+"aadeca0293360307": "2026-12-07T01:55:40Z",
+"43aa2cedf1609f06": "2026-12-08T11:02:55Z",
+"baa67df9f0bcab51": "2026-12-07T01:55:43Z",
+"28e30e971a3b37b5": "2026-11-23T08:00:00Z",
+"2049e3879b7bbb7f": "2026-12-07T22:01:26Z",
+"3684323ab2487c52": "2026-12-09T02:35:01Z",
+"d5ec212e32c1aa24": "2026-11-25T08:00:00Z",
+"d4bb24e1a7e514ab": "2026-12-08T18:31:00Z",
+"bd7d6eb9e8c07604": "2026-12-01T19:51:31Z",
+"0672c990dafa27dc": "2026-12-08T20:31:11Z",
+"1b501e452f4db18e": "2026-12-03T03:00:00Z",
+"c6989626b97ac107": "2026-11-24T16:17:00Z",
+"28a3181a99203b9c": "2026-11-24T07:45:00Z",
+"16b1c924311ad704": "2026-12-07T16:00:00Z",
+"0cbb2e3b222dc265": "2026-11-24T16:07:00Z",
+"257761920cd95d23": "2026-12-08T18:17:00Z",
+"b63e1434a7776ea9": "2026-12-08T15:46:00Z",
+"9388b7234541f0ce": "2026-12-08T17:50:00Z",
+"717470256228345c": "2026-12-08T14:36:00Z",
+"0a87fe8a1570fc8d": "2026-12-08T13:48:00Z",
+"f7c6f118955005aa": "2026-12-08T04:55:00Z",
+"02893606a9943909": "2026-12-08T04:57:00Z",
+"7366581217a8f811": "2026-12-07T02:27:00Z",
+"4838f7f6227bf3d3": "2026-11-29T08:00:00Z",
+"898d71b4a4cb5ff0": "2026-11-13T08:00:00Z",
+"420e5e67a0a1bfd2": "2026-12-08T16:01:00Z",
+"fc9d07359f590d18": "2026-12-08T15:34:00Z",
+"89699308cdb1ecfc": "2026-12-08T12:29:00Z",
+"9e187bd1f52acaba": "2026-12-07T17:54:00Z"
 },
 "reports": [
 {
@@ -4830,6 +5132,40 @@
 "title": "Rep. Michelle Au Returns as Chair of Georgia\u2019s Legislative AAPI Caucus, Announces 2027\u20132028 Leadership",
 "date": "2026-12-08T19:40:51Z",
 "foundAt": "2026-12-08T22:30:30Z"
+},
+{
+"chamber": "Senate",
+"committee": "Finance",
+"role": "Vice Chair",
+"name": "Sally Harrell",
+"district": "40",
+"party": "D",
+"personId": 20735,
+"memberElect": false,
+"level": "Reported",
+"quote": "The new members elected to be part of the team are Sen. Derek Mallow as Caucus Chair, Sen. Sally Harrell as Vice Chair and Finance and Sen. Jaha Howard as Caucus Vice Chair.",
+"source": "Bing News",
+"url": "https://www.yahoo.com/news/politics/articles/georgia-senate-democrats-elect-members-221014392.html",
+"title": "Georgia Senate Democrats elect new members to leadership team",
+"date": "2026-11-16T14:10:00Z",
+"foundAt": "2026-12-09T02:50:34Z"
+},
+{
+"chamber": "Senate",
+"committee": "Finance",
+"role": "Vice Chair",
+"name": "Jaha Howard",
+"district": "35",
+"party": "D",
+"personId": 26568,
+"memberElect": false,
+"level": "Reported",
+"quote": "The new members elected to be part of the team are Sen. Derek Mallow as Caucus Chair, Sen. Sally Harrell as Vice Chair and Finance and Sen. Jaha Howard as Caucus Vice Chair.",
+"source": "Bing News",
+"url": "https://www.yahoo.com/news/politics/articles/georgia-senate-democrats-elect-members-221014392.html",
+"title": "Georgia Senate Democrats elect new members to leadership team",
+"date": "2026-11-16T14:10:00Z",
+"foundAt": "2026-12-09T02:50:34Z"
 }
 ],
 "news": [
@@ -4934,6 +5270,21 @@
 "foundAt": "2026-12-08T22:30:30Z"
 },
 {
+"id": "aa3c303faf8cf26d",
+"title": "Golden Peanut broke Dawson\u2019s sewer limits for 12 years. Georgia got $71,720; Dawson got the bill",
+"url": "https://albanyherald.com/news/golden-peanut-dawson-wastewater-violations/",
+"outlet": "Albany Herald",
+"date": "2026-12-08T11:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "State records show a subsidiary of one of the world\u2019s largest agricultural companies sent unpermitted wastewater into Dawson\u2019s sewer for years, broke its limits again and again, and settled for a penalty that never went out for public comment. Editor\u2019s Note: First in a series. A hopper rail car sits",
+"social": false,
+"foundAt": "2026-12-09T02:50:34Z"
+},
+{
 "id": "6d1635b74398057a",
 "title": "Georgia\u2019s surplus is shrinking. What does it mean for Bottoms\u2019 agenda?",
 "url": "https://www.atlantanewsfirst.com/2026/12/08/georgias-surplus-is-shrinking-what-does-it-mean-bottoms-agenda/",
@@ -4980,6 +5331,23 @@
 "snippet": "Delta Air Lines is facing a new lawsuit over claims it uses artificial intelligence to individually adjust ticket prices for its customers. Channel 2 Action News has covered similar claims , and Delta\u2019s response to them, in previous stories. Each time, some claim Delta is using AI to individually ch",
 "social": false,
 "foundAt": "2026-12-08T00:39:02Z"
+},
+{
+"id": "16b1c924311ad704",
+"title": "Speaker Burns: \u2018No association\u2019 with sons\u2019 company in Google data center deal",
+"url": "https://www.ajc.com/news/2026/12/georgia-house-speaker-burns-comments-on-sons-google-land-deal/",
+"outlet": "Bing News",
+"date": "2026-12-07T16:00:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Jon Burns"
+],
+"assignments": 0,
+"snippet": "A development company founded by Georgia House Speaker Jon Burns and now run by his two sons has sold land in an industrial park to Google for $300 million.",
+"social": false,
+"foundAt": "2026-12-09T02:50:34Z"
 },
 {
 "id": "7869a4637c4a8373",
@@ -8279,6 +8647,28 @@
 "foundAt": "2026-11-20T16:52:58Z"
 },
 {
+"id": "437278abb0e0aabb",
+"title": "Georgia Senate Democrats elect new members to leadership team",
+"url": "https://www.yahoo.com/news/politics/articles/georgia-senate-democrats-elect-members-221014392.html",
+"outlet": "Bing News",
+"date": "2026-11-16T14:10:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Derek Mallow",
+"Harold Jones",
+"Jaha Howard",
+"Kim Jackson",
+"Nan Orrock",
+"Sally Harrell"
+],
+"assignments": 2,
+"snippet": "GEORGIA (WSAV) \u2014 The Georgia State Democrats elected new leadership team that will support the Bottoms and McLaurin administration on Monday. The new members elected to be part of the team are Sen. Derek Mallow as Caucus Chair, Sen. Sally Harrell as Vice Chair and Finance and Sen. Jaha Howard as Cau",
+"social": false,
+"foundAt": "2026-12-09T02:50:34Z"
+},
+{
 "id": "6f8ebf0d7bf9629e",
 "title": "Georgia House GOP votes in new leaders following disappointing midterm",
 "url": "https://www.ajc.com/politics/2026/11/georgia-house-gop-votes-in-new-leaders-following-disappointing-midterm/",
@@ -10804,311 +11194,318 @@
 "feeds": {
 "House Press Office": {
 "url": "https://house-press.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Senate Press Office": {
 "url": "https://senatepress.net/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia House Democrats": {
 "url": "https://www.gahousedems.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia Senate Democrats": {
 "searched": "2026-12-08",
 "url": "https://www.gasenatedems.com/blog-feed.xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia House Republicans": {
 "searched": "2026-12-08",
 "url": "https://www.gahousegop.com/feed/rss2",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia Senate Republicans": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Georgia Recorder": {
 "url": "https://georgiarecorder.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Capitol Beat": {
 "url": "https://capitol-beat.org/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Current": {
 "url": "https://thecurrentga.org/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "GPB News": {
 "url": "https://www.gpb.org/news/rss.xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WABE": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Atlanta Journal-Constitution": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Georgia Health News": {
 "url": "https://www.georgiahealthnews.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia Trend": {
 "url": "https://www.georgiatrend.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "InsiderAdvantage Georgia": {
 "url": "https://insideradvantage.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Peach Pundit": {
 "url": "https://peachpundit.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "AllOnGeorgia": {
 "url": "https://allongeorgia.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Georgia Virtue": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Atlanta Civic Circle": {
 "url": "https://atlantaciviccircle.org/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Capital B Atlanta": {
 "url": "https://atlanta.capitalbnews.org/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "SaportaReport": {
 "url": "https://saportareport.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Rough Draft Atlanta": {
 "url": "https://roughdraftatlanta.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Decaturish": {
-"searched": "2026-12-08"
+"searched": "2026-12-09",
+"url": "http://www.decaturish.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+"ok": "2026-12-09"
 },
 "The Atlanta Voice": {
 "searched": "2026-12-08",
 "url": "https://theatlantavoice.com/rss.xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Atlanta Daily World": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Axios Atlanta": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Georgia Asian Times": {
 "url": "https://gasiantimes.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Mundo Hispanico": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Atlanta Jewish Times": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Patch Atlanta": {
 "url": "https://patch.com/feeds/georgia/atlanta",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Atlanta News First": {
 "url": "https://www.atlantanewsfirst.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "11Alive": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "WSB-TV": {
 "url": "https://www.wsbtv.com/arc/outboundfeeds/rss/category/news/politics/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "FOX 5 Atlanta": {
 "url": "https://www.fox5atlanta.com/rss/category/news",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "13WMAZ (Macon)": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "WGXA (Macon)": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "WTOC (Savannah)": {
 "url": "https://www.wtoc.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WSAV (Savannah)": {
 "url": "https://www.wsav.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WJCL (Savannah)": {
 "url": "https://www.wjcl.com/topstories-rss",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WRDW (Augusta)": {
 "url": "https://www.wrdw.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WJBF (Augusta)": {
 "url": "https://www.wjbf.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WALB (Albany)": {
 "url": "https://www.walb.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WTVM (Columbus)": {
 "url": "https://www.wtvm.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WRBL (Columbus)": {
 "url": "https://www.wrbl.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WTXL (Tallahassee/South GA)": {
 "url": "https://www.wtxl.com/news.rss",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "WRCB (Chattanooga/NW GA)": {
 "url": "https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Savannah Morning News": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Augusta Chronicle": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Athens Banner-Herald": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "The Telegraph (Macon)": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Ledger-Enquirer (Columbus)": {
-"searched": "2026-12-08"
+"searched": "2026-12-09"
 },
 "Marietta Daily Journal": {
 "searched": "2026-12-08",
 "url": "http://www.mdjonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Gainesville Times": {
 "url": "https://www.gainesvilletimes.com/rss/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "AccessWDUN": {
 "searched": "2026-12-08",
 "url": "https://accessnorthga.com/feed",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Rome News-Tribune": {
 "url": "https://www.northwestgeorgianews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Albany Herald": {
-"searched": "2026-12-08"
+"searched": "2026-12-09",
+"url": "https://www.albanyherald.com/feed/",
+"ok": "2026-12-09"
 },
 "Valdosta Daily Times": {
 "searched": "2026-12-08",
 "url": "https://www.valdostadailytimes.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Thomasville Times-Enterprise": {
 "searched": "2026-12-08",
 "url": "https://www.timesenterprise.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Tifton Gazette": {
 "searched": "2026-12-08",
 "url": "https://www.tiftongazette.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Moultrie Observer": {
 "searched": "2026-12-08",
 "url": "https://www.moultrieobserver.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Dalton Daily Citizen": {
 "searched": "2026-12-08",
 "url": "https://www.dailycitizen.news/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Brunswick News": {
-"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-08"
+"ok": "2026-12-08",
+"searched": "2026-12-09"
 },
 "Newnan Times-Herald": {
-"searched": "2026-12-08",
-"url": "http://www.times-herald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+"searched": "2026-12-09",
 "ok": "2026-12-08"
 },
 "LaGrange Daily News": {
 "searched": "2026-12-08",
 "url": "https://www.lagrangenews.com/rss.xml",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Citizen (Fayette)": {
 "url": "https://thecitizen.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Statesboro Herald": {
 "url": "https://www.statesboroherald.com/rss/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Forsyth County News": {
 "url": "https://www.forsythnews.com/rss/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Coastal Courier": {
 "url": "https://www.coastalcourier.com/rss/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Cherokee Tribune-Ledger": {
 "url": "https://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Henry Herald": {
-"searched": "2026-12-08"
+"searched": "2026-12-08",
+"url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
+"ok": "2026-12-09"
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-08",
 "url": "http://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Champion (DeKalb)": {
-"url": "https://thechampionnewspaper.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-08",
+"searched": "2026-12-09"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "The Red & Black (UGA)": {
 "searched": "2026-12-08",
 "url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Douglas County Sentinel": {
-"searched": "2026-12-08"
+"searched": "2026-12-09",
+"url": "http://www.douglascountysentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+"ok": "2026-12-09"
 },
 "Union-Recorder (Milledgeville)": {
 "searched": "2026-12-08",
 "url": "https://www.unionrecorder.com/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Georgia GOP": {
 "searched": "2026-12-08",
 "url": "https://www.gagop.org/feed/rss2",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 },
 "Democratic Party of Georgia": {
 "url": "https://www.georgiademocrat.org/feed/",
-"ok": "2026-12-08"
+"ok": "2026-12-09"
 }
 }
 }
