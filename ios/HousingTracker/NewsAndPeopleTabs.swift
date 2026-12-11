@@ -93,6 +93,7 @@ struct LegislatorsTab: View {
         NavigationStack {
             VStack(spacing: 0) {
                 Picker("View", selection: $view) {
+                    Text("Scores").tag("Scores")
                     Text("Coming & going").tag("Coming & going")
                     Text("Leaders").tag("Leaders")
                     Text("Everyone").tag("Everyone")
@@ -100,6 +101,7 @@ struct LegislatorsTab: View {
                 .pickerStyle(.segmented)
                 .padding(.horizontal).padding(.bottom, 6)
                 switch view {
+                case "Scores": ScoresView()
                 case "Leaders": LeadersList()
                 case "Everyone": LegislatorsView(meetingMode: false)
                 default: ComingGoingView()

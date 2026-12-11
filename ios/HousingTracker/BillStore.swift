@@ -47,7 +47,33 @@ final class BillStore: ObservableObject {
 
     func person(id: Int?) -> Person? {
         guard let id else { return nil }
-        return people.first { $0.id == id }
+        return people.first { $0.id == id } ?? formerPeople.first { $0.id == id }
+    }
+
+    /// Members who voted in an earlier session but have left (from votes.json).
+    var formerPeople: [Person] { votes?.former ?? [] }
+
+    /// Everyone with a vote on record: this session's members, then former members.
+    var allPeople: [Person] { people + formerPeople }
+
+    // Fast lookups into votes.json, built once when it loads.
+    private var voteIndex: [Int: Int] = [:]
+    private var voteRows: [String: [UInt8]] = [:]
+
+    private func setVotes(_ v: VotesFeed?) {
+        votes = v
+        voteIndex = Dictionary((v?.people ?? []).enumerated().map { ($1, $0) }, uniquingKeysWith: { a, _ in a })
+        voteRows = (v?.rolls ?? [:]).mapValues { Array($0.utf8) }
+    }
+
+    /// True once legislator-by-legislator votes are loaded for this roll call.
+    func hasDetail(_ roll: VoteSummary) -> Bool { voteRows[roll.key] != nil }
+
+    /// The raw letter for one legislator on one roll call: Y, N, X (didn't vote), A (absent), or nil.
+    func voteLetter(of personId: Int, on rollKey: String) -> Character? {
+        guard let i = voteIndex[personId], let row = voteRows[rollKey], i < row.count else { return nil }
+        let c = Character(UnicodeScalar(row[i]))
+        return c == "." ? nil : c
     }
 
     /// Bills with any action in the past 7 days.
@@ -149,9 +175,11 @@ final class BillStore: ObservableObject {
                 try? data.write(to: cacheDir.appendingPathComponent("calendar.json"))
                 calendar = c
             }
-            votes = nil   // reloaded the next time someone opens a vote
+            let hadVotes = votes != nil
+            setVotes(nil)   // reloaded the next time someone opens a vote
             diffCache = [:]
             checkForAlerts()
+            if hadVotes { await loadVotes() }   // a scores screen may be open
         } catch {
             loadError = bills.isEmpty ? "Couldn't load bills. Pull down to try again." : nil
         }
@@ -162,22 +190,19 @@ final class BillStore: ObservableObject {
         guard votes == nil else { return }
         if let data = try? await fetch("votes.json"), let v = try? JSONDecoder().decode(VotesFeed.self, from: data) {
             try? data.write(to: cacheDir.appendingPathComponent("votes.json"))
-            votes = v
+            setVotes(v)
         } else if let data = try? Data(contentsOf: cacheDir.appendingPathComponent("votes.json")) {
-            votes = try? JSONDecoder().decode(VotesFeed.self, from: data)
+            setVotes(try? JSONDecoder().decode(VotesFeed.self, from: data))
         }
     }
 
     /// How one legislator voted on one roll call: Yes, No, Didn't vote, Absent, or nil.
     func vote(of person: Person, on roll: VoteSummary) -> String? {
-        guard let votes, let row = votes.rolls[roll.key], let i = votes.people.firstIndex(of: person.id) else { return nil }
-        let chars = Array(row)
-        guard i < chars.count else { return nil }
-        switch chars[i] {
-        case "Y": return "Yes"
-        case "N": return "No"
-        case "X": return "Didn't vote"
-        case "A": return "Absent"
+        switch voteLetter(of: person.id, on: roll.key) {
+        case "Y"?: return "Yes"
+        case "N"?: return "No"
+        case "X"?: return "Didn't vote"
+        case "A"?: return "Absent"
         default: return nil
         }
     }
@@ -185,7 +210,7 @@ final class BillStore: ObservableObject {
     /// Everyone's vote on one roll call, grouped.
     func breakdown(of roll: VoteSummary) -> [VoteGroup] {
         ["Yes", "No", "Didn't vote", "Absent"].compactMap { label in
-            let list = people.filter { vote(of: $0, on: roll) == label }
+            let list = allPeople.filter { vote(of: $0, on: roll) == label }
             return list.isEmpty ? nil : VoteGroup(label: label, people: list)
         }
     }

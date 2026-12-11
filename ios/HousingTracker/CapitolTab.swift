@@ -318,7 +318,6 @@ struct LegislatorView: View {
     var body: some View {
         let sponsored = store.sponsored(by: person)
         let trackedSponsored = sponsored.filter { store.starred.contains($0.id) || $0.isHousing }
-        let starredWithVotes = store.watching.filter { !$0.allVotes.isEmpty }
         let meetings = workspace.meetings(with: person)
         let billIds = Set(trackedSponsored.map(\.id))
         let tasks = workspace.openTasks.filter { task in task.billId.map { billIds.contains($0) } ?? false }
@@ -337,6 +336,8 @@ struct LegislatorView: View {
                     Link(destination: url) { Label("Contact info on legis.ga.gov", systemImage: "phone") }
                 }
             }
+
+            ReportCardSection(person: person)
 
             let seats = committees.committees(of: person)
             if !seats.isEmpty {
@@ -369,28 +370,6 @@ struct LegislatorView: View {
             Section("Past meetings (\(meetings.count))") {
                 if meetings.isEmpty { Text("No meetings logged yet.").foregroundStyle(.secondary) }
                 ForEach(meetings) { m in MeetingRow(meeting: m) }
-            }
-
-            if !starredWithVotes.isEmpty {
-                Section("How they voted on bills you watch") {
-                    ForEach(starredWithVotes) { bill in
-                        ForEach(bill.allVotes) { roll in
-                            if let vote = store.vote(of: person, on: roll) {
-                                NavigationLink(value: bill) {
-                                    HStack {
-                                        VStack(alignment: .leading, spacing: 2) {
-                                            Text(bill.displayNumber).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
-                                            Text(roll.desc ?? "Vote").font(.subheadline).lineLimit(1)
-                                        }
-                                        Spacer()
-                                        Text(vote).font(.subheadline.weight(.bold))
-                                            .foregroundStyle(vote == "Yes" ? Color.green : vote == "No" ? Color.red : Color.secondary)
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
             }
 
             if sponsored.count > trackedSponsored.count {

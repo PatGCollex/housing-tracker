@@ -13,6 +13,8 @@ struct WorkspaceData: Codable {
     var deadlines: [Deadline] = []
     var reports: [ReportPreset] = []
     var orgName = ""
+    /// Roll calls you've switched on or off for report cards (roll call id -> counts).
+    var voteOverrides: [String: Bool] = [:]
 
     init() {}
 
@@ -28,6 +30,7 @@ struct WorkspaceData: Codable {
         deadlines = (try? c.decode([Deadline].self, forKey: .deadlines)) ?? []
         reports = (try? c.decode([ReportPreset].self, forKey: .reports)) ?? []
         orgName = (try? c.decode(String.self, forKey: .orgName)) ?? ""
+        voteOverrides = (try? c.decode([String: Bool].self, forKey: .voteOverrides)) ?? [:]
     }
 }
 

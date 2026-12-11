@@ -159,6 +159,7 @@ struct BillDetailView: View {
 
     private var ourWork: some View {
         Section("Our work") {
+            BillScoringRows(bill: bill)
             if let position = work.position {
                 HStack {
                     Text("Position")
@@ -450,7 +451,7 @@ struct VoteDetailView: View {
             let groups = store.breakdown(of: roll)
             if groups.isEmpty {
                 Section {
-                    Text(store.votes == nil ? "Loading…" : "Legislator-by-legislator votes aren't loaded for this bill yet. They're added for housing bills over the next few updates.")
+                    Text(store.votes == nil ? "Loading…" : "Legislator-by-legislator votes for this roll call aren't loaded yet. They're added over the next few updates.")
                         .foregroundStyle(.secondary)
                 }
             }

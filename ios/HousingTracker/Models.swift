@@ -194,8 +194,10 @@ struct PeopleFeed: Codable {
 }
 
 /// One letter per legislator in people order: Y, N, X (no vote), A (absent), "." (other chamber).
+/// "former" holds members who voted in an earlier session but aren't in people.json now.
 struct VotesFeed: Codable {
     let people: [Int]
+    let former: [Person]?
     let rolls: [String: String]
 }
 
