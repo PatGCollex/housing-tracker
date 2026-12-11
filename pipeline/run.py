@@ -4,7 +4,7 @@ Pulls every Georgia bill from LegiScan, marks the ones that touch housing direct
 or indirectly (see classify.py), and publishes for the app:
   docs/data/bills.json    every bill (official text only)
   docs/data/people.json   every legislator
-  docs/data/votes.json    how each legislator voted on housing bills
+  docs/data/votes.json    how each legislator voted on every bill (floor roll calls)
   docs/data/diffs/*.json  what changed between versions of housing bills
   docs/data/recap.json    Monday weekly recap
 docs/data/calendar.json is edited by hand (session days, Crossover Day, Sine Die).
@@ -26,7 +26,9 @@ NOW = datetime.now(timezone.utc)
 STAMP = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 CRITERIA = 4  # bump when the housing test changes, so every bill is looked at again
 ROLLCALLS = ROOT / "data" / "rollcalls.json"
-MAX_ROLLCALLS_PER_RUN = 400   # legislator-by-legislator votes fetched per run
+PEOPLE_ARCHIVE = ROOT / "data" / "people-archive.json"   # everyone who has served, so old votes keep their names
+MAX_ROLLCALLS_PER_RUN = 500   # legislator-by-legislator votes fetched per run (one LegiScan lookup each)
+MAX_PERSON_LOOKUPS_PER_RUN = 80
 MAX_DIFFS_PER_RUN = 60        # version comparisons made per run (each reads two bill texts)
 AI_FIELDS = ("headline", "impact", "recapSource")
 SUMMARY_CHARS = 1200
@@ -179,6 +181,7 @@ def run_georgia(state):
     people_file = OUT / "people.json"
     if sid and (not people_file.exists() or state.get("peopleDate") != NOW.date().isoformat()):
         people = sources.georgia_people(sid)
+        archive_people(people)
         OUT.mkdir(parents=True, exist_ok=True)
         people_file.write_text(json.dumps({"generatedAt": STAMP, "session": session_info.get("session_name"),
                                            "people": people}, separators=(",", ":")))
@@ -193,10 +196,32 @@ def housing_bills_newest_first(state):
     return bills
 
 
+def load_archive():
+    return json.loads(PEOPLE_ARCHIVE.read_text()) if PEOPLE_ARCHIVE.exists() else {}
+
+
+def archive_people(people):
+    """Remember every legislator ever seen, so votes from past sessions still show a name."""
+    archive = load_archive()
+    for p in people:
+        archive[str(p["id"])] = p
+    PEOPLE_ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
+    PEOPLE_ARCHIVE.write_text(json.dumps(archive, separators=(",", ":"), sort_keys=True))
+
+
+def bills_for_votes(state):
+    """Every Georgia bill: housing bills first, then the rest, newest activity first."""
+    housing = housing_bills_newest_first(state)
+    seen = {b["id"] for b in housing}
+    rest = [b for b in state["bills"].values() if b.get("jurisdiction") == "Georgia" and b["id"] not in seen]
+    rest.sort(key=lambda b: b.get("lastActionDate") or "", reverse=True)
+    return housing + rest
+
+
 def run_rollcalls(state):
-    """Legislator-by-legislator votes on housing bills (other bills show vote totals only)."""
+    """Legislator-by-legislator floor votes on every Georgia bill, for vote history and report cards."""
     rolls = json.loads(ROLLCALLS.read_text()) if ROLLCALLS.exists() else {}
-    todo = [v["id"] for b in housing_bills_newest_first(state) for v in b.get("votes", [])
+    todo = [v["id"] for b in bills_for_votes(state) for v in b.get("votes", [])
             if v.get("id") and str(v["id"]) not in rolls]
     fetched = 0
     for rc in todo[:MAX_ROLLCALLS_PER_RUN]:
@@ -205,15 +230,41 @@ def run_rollcalls(state):
             fetched += 1
         except Exception:
             traceback.print_exc()
+        if fetched and fetched % 100 == 0:
+            ROLLCALLS.parent.mkdir(parents=True, exist_ok=True)
+            ROLLCALLS.write_text(json.dumps(rolls, separators=(",", ":")))  # save progress
     ROLLCALLS.parent.mkdir(parents=True, exist_ok=True)
     ROLLCALLS.write_text(json.dumps(rolls, separators=(",", ":")))
-    print(f"Votes: {fetched} roll calls fetched, {max(0, len(todo) - fetched)} left for later runs")
+    print(f"Votes: {fetched} roll calls fetched, {max(0, len(todo) - fetched)} left for later runs, {len(rolls)} saved")
 
-    # Publish compactly: one letter per legislator, in people.json order.
     people_file = OUT / "people.json"
     if not people_file.exists():
         return
-    ids = [p["id"] for p in json.loads(people_file.read_text())["people"]]
+    current = json.loads(people_file.read_text())["people"]
+    archive = load_archive()
+    if not archive:
+        archive_people(current)
+        archive = load_archive()
+
+    # Anyone who voted but isn't in this session's list (they left): look them up once.
+    current_ids = [p["id"] for p in current]
+    voters = sorted({pid for groups in rolls.values() for ids in groups.values() for pid in ids})
+    missing = [pid for pid in voters if str(pid) not in archive]
+    found = []
+    for pid in missing[:MAX_PERSON_LOOKUPS_PER_RUN]:
+        try:
+            found.append(sources.georgia_person(pid))
+        except Exception:
+            traceback.print_exc()
+    if found:
+        archive_people(found)
+        archive = load_archive()
+        print(f"  {len(found)} former legislators looked up")
+
+    # Publish compactly: one letter per legislator, in the order of "people".
+    # This session's members come first; former members who voted follow, with their details in "former".
+    current_set = set(current_ids)
+    ids = current_ids + [pid for pid in voters if pid not in current_set]
     index = {pid: i for i, pid in enumerate(ids)}
     compact = {}
     for rc, groups in rolls.items():
@@ -222,9 +273,10 @@ def run_rollcalls(state):
             for pid in groups.get(code, []):
                 if pid in index:
                     row[index[pid]] = letter
-        compact[rc] = "".join(row)
-    (OUT / "votes.json").write_text(json.dumps({"generatedAt": STAMP, "people": ids, "rolls": compact},
-                                               separators=(",", ":")))
+        compact[rc] = "".join(row).rstrip(".")
+    former = [archive[str(pid)] for pid in ids[len(current_ids):] if str(pid) in archive]
+    (OUT / "votes.json").write_text(json.dumps({"generatedAt": STAMP, "people": ids, "former": former,
+                                                "rolls": compact}, separators=(",", ":")))
 
 
 def run_diffs(state):

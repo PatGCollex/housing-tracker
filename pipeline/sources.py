@@ -173,19 +173,25 @@ def georgia_masterlist():
 def georgia_people(session_id):
     """Every legislator in the session."""
     people = _legiscan("getSessionPeople", id=session_id)["sessionpeople"]["people"]
-    return [
-        {
-            "id": p["people_id"],
-            "name": p.get("name"),
-            "first": p.get("first_name"),
-            "last": p.get("last_name"),
-            "party": p.get("party"),
-            "chamber": "House" if p.get("role") == "Rep" else "Senate" if p.get("role") == "Sen" else p.get("role"),
-            "district": _district(p.get("district")),
-            "ballotpedia": p.get("ballotpedia") or None,
-        }
-        for p in people
-    ]
+    return [_person(p) for p in people]
+
+
+def georgia_person(people_id):
+    """One legislator by id (used for former members who voted in an earlier session)."""
+    return _person(_legiscan("getPerson", id=people_id)["person"])
+
+
+def _person(p):
+    return {
+        "id": p["people_id"],
+        "name": p.get("name"),
+        "first": p.get("first_name"),
+        "last": p.get("last_name"),
+        "party": p.get("party"),
+        "chamber": "House" if p.get("role") == "Rep" else "Senate" if p.get("role") == "Sen" else p.get("role"),
+        "district": _district(p.get("district")),
+        "ballotpedia": p.get("ballotpedia") or None,
+    }
 
 
 def _district(d):
