@@ -8184,7 +8184,473 @@
 "720c58b96630ed2f": "2026-12-10T02:00:00Z",
 "e41eba392d52efec": "2026-12-09T17:28:00Z",
 "a71e1c3cbf3b0757": "2026-12-09T16:43:00Z",
-"a0997d417b32ef39": "2026-12-08T16:01:00Z"
+"a0997d417b32ef39": "2026-12-08T16:01:00Z",
+"265899bef0739a11": "2026-12-10T22:29:33Z",
+"aa4ef35747302eee": "2026-12-10T21:36:43Z",
+"c84e4777ab97a5ca": "2026-12-10T23:58:53Z",
+"5953f75a3099b737": "2026-12-10T23:04:31Z",
+"3da833d8baf5365d": "2026-12-10T21:11:38Z",
+"2d2fa9b84e7de19c": "2026-12-10T20:06:19Z",
+"3d3d4cd52b4efa89": "2026-12-10T22:20:25Z",
+"0d2c75e706a117ba": "2026-12-10T21:53:01Z",
+"890e4117239bd725": "2026-12-10T23:42:16Z",
+"40c55b029ae51a12": "2026-12-10T13:35:21Z",
+"442f6b9f062eea20": "2026-12-10T13:33:06Z",
+"0548d01eeceb85b2": "2026-12-10T13:25:49Z",
+"e7e33d2ced4753e9": "2026-12-10T13:19:53Z",
+"dc69e361066ccffd": "2026-12-11T01:25:58Z",
+"976144e77d551bf4": "2026-12-11T01:04:16Z",
+"3db0150aca89cb71": "2026-12-11T00:55:24Z",
+"3c8047efa8ec2a1c": "2026-12-11T00:37:54Z",
+"3c2a3a1c61bc470d": "2026-12-11T00:33:01Z",
+"a49d41b9a4258ad2": "2026-12-11T00:26:23Z",
+"9efc5f742b4b5941": "2026-12-10T23:48:00Z",
+"09e4c340d166a2f1": "2026-12-10T23:34:06Z",
+"51a06ee1c7eb2cc7": "2026-12-10T23:29:46Z",
+"34877f8d34a90154": "2026-12-10T23:24:45Z",
+"f8cf0fc854d10971": "2026-12-10T23:21:31Z",
+"3705cc8729c053b9": "2026-12-10T23:12:17Z",
+"7d39e1996c4480ac": "2026-12-10T22:42:27Z",
+"d90b80c98b70363f": "2026-12-10T22:39:13Z",
+"3b5ec686ab0b89dc": "2026-12-10T22:30:48Z",
+"546f8b5c090e386b": "2026-12-10T22:16:58Z",
+"d8b78e340d266bb7": "2026-12-10T22:14:40Z",
+"fa30014faf155459": "2026-12-10T22:10:45Z",
+"e0f24f11aefd909d": "2026-12-10T21:46:08Z",
+"1ca4cd51e1b2a626": "2026-12-11T00:03:36Z",
+"3dd6378677b2709f": "2026-12-10T20:06:40Z",
+"89d0bcdcbe0d18b8": "2026-12-11T00:17:42Z",
+"bbc3f4605eb45718": "2026-12-10T20:44:13Z",
+"b15035e5b91a237e": "2026-12-10T16:57:39Z",
+"72bb2c0e9902e0b8": "2026-12-10T16:40:09Z",
+"158eb5c182e74e97": "2026-12-11T01:26:25Z",
+"de3d9b17cc1ea3df": "2026-12-10T22:15:13Z",
+"619bb922da96cf1f": "2026-12-10T23:34:18Z",
+"99e2fffca47c7d72": "2026-12-10T21:30:30Z",
+"d5c5b0945170fc18": "2026-12-10T22:44:03Z",
+"b42a5ecef3e38c36": "2026-12-11T01:07:58Z",
+"6264a1ef16de34e8": "2026-12-10T23:01:08Z",
+"4e2262823b0f868e": "2026-12-10T14:16:35Z",
+"a10ccc1b19ac7bb9": "2026-12-10T12:43:33Z",
+"e991e9e9597ce5cd": "2026-12-11T01:23:00Z",
+"ea50f4174b5989a9": "2026-12-11T01:03:00Z",
+"100157dc149ee28c": "2026-12-11T00:59:00Z",
+"c19185184788dddb": "2026-12-11T00:24:00Z",
+"7fc56acbcc711c9d": "2026-12-11T00:24:00Z",
+"9d6f2ee9b6e95cd7": "2026-12-10T23:55:00Z",
+"a16fe0733cf2210e": "2026-12-10T23:53:00Z",
+"123927f80ef69d1f": "2026-12-10T23:43:00Z",
+"42b453ca121cfbf2": "2026-12-10T23:26:00Z",
+"7cae23faa3897b10": "2026-12-10T23:23:00Z",
+"d39f525c0b0c9dc0": "2026-12-10T23:18:00Z",
+"09e5b3964ced352c": "2026-12-10T23:14:00Z",
+"8821cbc5c4eeb389": "2026-12-10T23:13:00Z",
+"73d828494aef5afa": "2026-12-10T22:52:00Z",
+"59ece72da3ea62d5": "2026-12-10T22:52:00Z",
+"7b5b974f24fab3fb": "2026-12-10T22:42:00Z",
+"c3967ca5a48c0cc1": "2026-12-10T22:05:00Z",
+"be951af1d7c0ce9f": "2026-12-10T22:05:00Z",
+"3ff2ea1443652519": "2026-12-11T01:25:58Z",
+"5529c886d8e1ab83": "2026-12-11T00:55:24Z",
+"c7aa7c2075bc404d": "2026-12-11T00:33:01Z",
+"5beb75b9ea4c2bce": "2026-12-11T00:29:59Z",
+"71173c9a2d36ed05": "2026-12-10T23:34:06Z",
+"2ee552afffa42acf": "2026-12-10T23:29:46Z",
+"6917e4bffd52fad8": "2026-12-10T23:24:45Z",
+"bafa2c88f5f5f5cf": "2026-12-10T23:21:31Z",
+"41d3464c0567d82d": "2026-12-10T23:12:26Z",
+"60b6066c60befa12": "2026-12-10T23:12:17Z",
+"84759d3dda304344": "2026-12-10T23:01:38Z",
+"4592eb3e41613628": "2026-12-10T22:52:18Z",
+"77f86481a212726d": "2026-12-10T22:46:54Z",
+"fde689ceb14e558c": "2026-12-10T22:43:08Z",
+"030ecdc34a9eeaa9": "2026-12-10T22:39:59Z",
+"2398fbfacd9df3ee": "2026-12-10T22:18:10Z",
+"8a23c52ef35308d3": "2026-12-10T22:16:58Z",
+"926968025170da12": "2026-12-10T22:10:45Z",
+"2b723d7438d8f792": "2026-12-10T21:52:01Z",
+"3fb77f6a7adcbc6a": "2026-12-10T23:31:32Z",
+"12fbaeded2222855": "2026-12-10T22:59:57Z",
+"4cc2937796cea5dc": "2026-12-10T22:56:10Z",
+"bbcc6ca0280d7f9a": "2026-12-10T21:46:06Z",
+"56497d47cc0e5a24": "2026-12-10T21:26:41Z",
+"6f6c803a7c8c9037": "2026-12-11T01:25:58Z",
+"77b2de40cf2a7777": "2026-12-11T00:55:24Z",
+"e40189801925c850": "2026-12-11T00:33:01Z",
+"004e1d4f082505dc": "2026-12-11T00:23:54Z",
+"633f530188b35277": "2026-12-11T00:13:44Z",
+"f205a6b37a93a074": "2026-12-10T23:57:35Z",
+"3bd19c7f3f90b406": "2026-12-10T23:42:24Z",
+"88a3da800528913a": "2026-12-10T23:29:46Z",
+"47a69374c56738d2": "2026-12-10T23:24:45Z",
+"4c63dcfc6213280c": "2026-12-10T23:21:31Z",
+"e21eab230ad9fa3c": "2026-12-10T22:35:48Z",
+"30898f11ce4be8db": "2026-12-10T22:16:58Z",
+"c29dcb7d6b3532ba": "2026-12-10T22:10:45Z",
+"978d1fbf70729c53": "2026-12-10T21:33:03Z",
+"c91ac26c4d138a4c": "2026-12-10T20:23:14Z",
+"cb19de092077f5dd": "2026-12-11T01:25:58Z",
+"75e59256064ab390": "2026-12-11T00:55:24Z",
+"a89681ad6cdf6edd": "2026-12-11T00:33:01Z",
+"fb5edd162482007b": "2026-12-10T23:29:46Z",
+"43049da6d78bfecd": "2026-12-10T23:24:45Z",
+"2e7b9cc25f4f0ec8": "2026-12-10T23:21:31Z",
+"1ab50bca5aae5466": "2026-12-10T23:15:25Z",
+"e03f5bb0a1d70cff": "2026-12-10T23:12:17Z",
+"4c938b28d125ec71": "2026-12-10T22:55:13Z",
+"902e672653181c9d": "2026-12-10T22:23:24Z",
+"21a944f643da8222": "2026-12-10T22:19:44Z",
+"9a2724a92030d7a9": "2026-12-10T22:16:58Z",
+"9f815d631b0dc43a": "2026-12-10T22:15:21Z",
+"aa2d31c2dbe22be9": "2026-12-10T22:10:45Z",
+"7248423c5927d0e8": "2026-12-10T21:33:03Z",
+"1b2bdada4bbe5cbc": "2026-12-11T01:25:58Z",
+"0e0e49ebf63693dc": "2026-12-11T00:55:24Z",
+"cd931a2f6800a65f": "2026-12-11T00:33:01Z",
+"93404929d35d7fb5": "2026-12-11T00:06:59Z",
+"ca47466750921842": "2026-12-10T23:56:08Z",
+"e6db2b18a5960765": "2026-12-10T23:39:35Z",
+"8d656a0ef2d6a527": "2026-12-10T23:38:01Z",
+"b7b8f1ec2cc3eae1": "2026-12-10T23:35:54Z",
+"613bc36c2439ad44": "2026-12-10T23:33:16Z",
+"30787462814b1dee": "2026-12-10T23:29:46Z",
+"e45e52fd90231730": "2026-12-10T23:24:45Z",
+"e1a0537535e01cc7": "2026-12-10T23:21:31Z",
+"159b226ee1a90b71": "2026-12-10T23:12:17Z",
+"63148825a76be909": "2026-12-10T22:38:21Z",
+"66d7ab65a9aae18c": "2026-12-10T22:23:10Z",
+"41b7176788064452": "2026-12-10T22:16:58Z",
+"5256b774fae90909": "2026-12-10T22:49:15Z",
+"8f295d4f30e0a4d6": "2026-12-11T01:06:50Z",
+"25a1c86659bdf45b": "2026-12-11T00:16:50Z",
+"ac17d62106686776": "2026-12-11T00:00:35Z",
+"39d16f55ed74c0eb": "2026-12-10T23:40:15Z",
+"71414411aa1d1358": "2026-12-10T23:21:16Z",
+"6fbc271d4e86b00b": "2026-12-10T22:08:16Z",
+"8697c30ad2b8e046": "2026-12-10T21:51:31Z",
+"16aaa85532e9a8a8": "2026-12-10T21:30:47Z",
+"e89622da0cf2069e": "2026-12-11T01:21:11Z",
+"a3688787da46b50c": "2026-12-11T01:16:30Z",
+"019eff497b0f93c9": "2026-12-11T00:56:23Z",
+"0d4d20c3dc86e859": "2026-12-11T00:48:04Z",
+"cda7aa8df476e07a": "2026-12-11T00:45:28Z",
+"07a4a38dab2ff52f": "2026-12-11T00:34:07Z",
+"4814561d8a4c1657": "2026-12-11T00:19:58Z",
+"784cd807c628d925": "2026-12-11T00:20:00Z",
+"c3a018cf568f3221": "2026-12-11T00:00:00Z",
+"4fc7576bc6dafd9d": "2026-12-10T23:55:03Z",
+"de0d2f204ed8ca27": "2026-12-10T23:50:59Z",
+"7b583a810058ef40": "2026-12-10T23:37:34Z",
+"eb68cfdef34b1104": "2026-12-10T23:28:43Z",
+"afb7f6fdab384432": "2026-12-10T23:31:34Z",
+"635e61cc994572f3": "2026-12-10T23:32:45Z",
+"c93bec06fab36da7": "2026-12-10T23:24:51Z",
+"691f7ec8aea3ef85": "2026-12-10T23:20:31Z",
+"bac88afa67af9675": "2026-12-10T23:15:00Z",
+"3bcc7231be123bdd": "2026-12-10T23:10:00Z",
+"93d6dbbff676b44b": "2026-12-10T23:04:05Z",
+"fe84b735bb12a25f": "2026-12-10T23:04:00Z",
+"19bb40720e35aa48": "2026-12-10T22:51:00Z",
+"c2c169bb895a7b6a": "2026-12-10T22:41:14Z",
+"31f9776c0dab675a": "2026-12-10T22:29:33Z",
+"14406d7c54144f4b": "2026-12-10T22:32:00Z",
+"47b4decec4ed8963": "2026-12-10T22:26:00Z",
+"d7ab38f9cdf237e8": "2026-12-10T22:19:31Z",
+"3da89aec915a010c": "2026-12-10T22:13:00Z",
+"660c88234c1d5511": "2026-12-10T22:04:00Z",
+"cca0050fdbdf1f1a": "2026-12-10T21:55:39Z",
+"c14aada580326ff4": "2026-12-10T21:51:00Z",
+"8de78bd757b302f5": "2026-12-10T21:46:00Z",
+"b137e36f635b32ee": "2026-12-10T21:45:00Z",
+"beaf589b91c7244d": "2026-12-10T21:47:24Z",
+"935de18d07834439": "2026-12-10T21:35:09Z",
+"d7c6f3e9475f0329": "2026-12-10T21:34:09Z",
+"5b08b3d5327a5481": "2026-12-10T21:28:47Z",
+"da981020561dd6af": "2026-12-10T21:09:00Z",
+"9b10626ae4cd1f29": "2026-12-10T21:10:00Z",
+"31f547b4e54224c6": "2026-12-10T21:00:12Z",
+"a2575eae35305220": "2026-12-11T00:20:00Z",
+"b45b586426936df2": "2026-12-10T23:10:00Z",
+"0ba7f7a325efa116": "2026-12-10T23:11:00Z",
+"0220b60b6deb9b5d": "2026-12-10T23:04:00Z",
+"f010f6950f8a70d6": "2026-12-10T23:00:00Z",
+"2c7c3f3ad37be36e": "2026-12-10T23:00:00Z",
+"2c1aa7f35ba50ba3": "2026-12-10T22:51:00Z",
+"420c4dccf749f3a6": "2026-12-10T22:29:33Z",
+"a75946178f79c8c9": "2026-12-10T22:32:00Z",
+"1240de612f6b83f2": "2026-12-10T22:26:00Z",
+"24ed2e1a3d819eb6": "2026-12-10T22:00:00Z",
+"3b25adab4aa749e2": "2026-12-10T21:46:00Z",
+"1f0dd093ff5613af": "2026-12-10T21:35:09Z",
+"c294199586ff5f5e": "2026-12-10T21:24:00Z",
+"dcb0ea0b9210701e": "2026-12-10T21:15:00Z",
+"c6b208532e27bd17": "2026-12-10T21:09:00Z",
+"c4ae92e3be090b77": "2026-12-10T20:58:49Z",
+"5bf6f34256fab45d": "2026-12-10T21:00:12Z",
+"078392a08a924604": "2026-12-10T20:28:00Z",
+"ea9985abf9423764": "2026-12-10T18:58:49Z",
+"6275641aceeb086c": "2026-12-10T16:35:58Z",
+"85542a7064b187a6": "2026-12-10T16:23:15Z",
+"7b919fe549298d82": "2026-12-10T16:02:50Z",
+"db4a3ef7eff44db3": "2026-12-10T14:10:57Z",
+"b3b1aec4ffc3b888": "2026-12-10T13:52:40Z",
+"385141dd1de422d2": "2026-12-10T13:35:53Z",
+"22ec466bb562edba": "2026-12-10T13:26:09Z",
+"51f4273e78cc8bed": "2026-12-10T13:16:09Z",
+"74e980574175cd63": "2026-12-10T22:46:33Z",
+"71becc239c43966e": "2026-12-10T21:23:47Z",
+"d81b2345b1283954": "2026-12-10T21:16:31Z",
+"63c7ab25aafb6181": "2026-12-10T21:21:18Z",
+"92ccf9382a554601": "2026-12-10T22:59:03Z",
+"c88b3fe593d292e2": "2026-12-10T22:46:33Z",
+"ff1859dfbd97db39": "2026-12-10T22:22:55Z",
+"587004f8c4056e41": "2026-12-10T22:19:20Z",
+"44d72955d32567ed": "2026-12-10T22:13:12Z",
+"c35040ecc27be8ed": "2026-12-10T22:12:14Z",
+"4e582a9fc516f779": "2026-12-10T22:11:10Z",
+"151d890db65c0ccf": "2026-12-10T22:08:55Z",
+"c0069739f5f6150f": "2026-12-10T23:20:36Z",
+"88ca0ef12be507a4": "2026-12-10T23:17:51Z",
+"17708e172021ada7": "2026-12-10T23:14:23Z",
+"7234a1e7c5aa3697": "2026-12-10T23:11:50Z",
+"866cd6cfa6ed64e0": "2026-12-10T23:08:35Z",
+"1462eb66be4888e0": "2026-12-10T23:06:05Z",
+"592869cf7d9173a1": "2026-12-10T22:23:39Z",
+"009991830d0e5e94": "2026-12-10T21:14:54Z",
+"28d2d37e48ec5ece": "2026-12-11T00:49:23Z",
+"05a563c08cdfdc90": "2026-12-10T23:09:43Z",
+"f17615020a1a3f57": "2026-12-10T23:04:44Z",
+"2172ec8c0e10a8f2": "2026-12-10T23:02:30Z",
+"0b09b780558a8a14": "2026-12-10T22:46:33Z",
+"9af755ab0e4def6d": "2026-12-11T00:48:00Z",
+"321e8f706be4893f": "2026-12-11T00:44:00Z",
+"f61ee43b6292971f": "2026-12-11T00:38:00Z",
+"cbf9902def83e32a": "2026-12-11T00:35:00Z",
+"6ea02dc49f070d6a": "2026-12-11T00:27:00Z",
+"771a901e951421f1": "2026-12-11T00:16:00Z",
+"0d1063e1bce4cbba": "2026-12-11T00:04:00Z",
+"1b7a52f23d1a017f": "2026-12-10T23:59:00Z",
+"fb8dab175b80087f": "2026-12-10T23:56:00Z",
+"e5ad8514442e802b": "2026-12-10T23:50:00Z",
+"416f3311b06ed84a": "2026-12-10T23:48:00Z",
+"e086c392769e5b72": "2026-12-10T23:45:00Z",
+"365e00a5cf041ca2": "2026-12-10T23:33:00Z",
+"caab0338d57a4e29": "2026-12-10T23:26:00Z",
+"d41860501a3f20ae": "2026-12-10T23:19:00Z",
+"178311076ddc064a": "2026-12-10T23:15:00Z",
+"fbb47e6e6a84ffd5": "2026-12-10T22:57:00Z",
+"8a04cf5129fd0da7": "2026-12-10T22:50:00Z",
+"5e9462b2192c7f58": "2026-12-10T22:46:00Z",
+"a5093af742b04883": "2026-12-10T22:47:00Z",
+"1bba669fa8d1d434": "2026-12-10T22:45:00Z",
+"4f49c794d3f74702": "2026-12-10T22:42:00Z",
+"3371e91b10a4687d": "2026-12-10T22:38:00Z",
+"c392abb2aa3e87a8": "2026-12-10T22:33:00Z",
+"53138966c1959c94": "2026-12-10T22:36:00Z",
+"484705259ec19bae": "2026-12-10T22:37:00Z",
+"c83b4003f6cb732c": "2026-12-10T22:31:00Z",
+"9af965510d3eba7b": "2026-12-10T22:26:00Z",
+"48eb1da4a12e366a": "2026-12-10T22:22:00Z",
+"00005495aff01bc2": "2026-12-10T22:20:00Z",
+"3f74f1706e5ab180": "2026-12-10T22:04:00Z",
+"d2df35b47209b943": "2026-12-10T22:00:00Z",
+"c0c91d7d557fbcb2": "2026-12-10T21:51:00Z",
+"838ceb83eba68e7f": "2026-12-10T21:41:00Z",
+"1069a6fb80ee1a29": "2026-12-10T21:33:00Z",
+"513f97368df6c713": "2026-12-10T21:29:00Z",
+"9cc67d84ecdb5a7e": "2026-12-10T21:31:00Z",
+"dfc7967fcf376da7": "2026-12-10T21:28:00Z",
+"48972509f365beb9": "2026-12-10T21:26:00Z",
+"f78faa1acb0e455f": "2026-12-10T21:27:00Z",
+"cdbf17076dbbfa0e": "2026-12-10T21:25:00Z",
+"aac30938ed4abec1": "2026-12-10T21:19:00Z",
+"fe3c6e720a2a2152": "2026-12-10T21:19:00Z",
+"8bff78909b891163": "2026-12-10T21:20:00Z",
+"a0c0dc907a8cdaa0": "2026-12-10T21:13:00Z",
+"6fc4ee3a11149ca1": "2026-12-10T21:16:00Z",
+"41811cb6d9fb3605": "2026-12-10T21:03:00Z",
+"e5939bf7b15697cb": "2026-12-10T21:02:00Z",
+"fa9b56721aed82f5": "2026-12-10T20:48:00Z",
+"b762935c1a3837d9": "2026-12-10T20:48:00Z",
+"da99727d28891bf5": "2026-12-11T00:54:01Z",
+"4d7fc1653f7c7221": "2026-12-11T00:56:23Z",
+"f6eae8334e63d95b": "2026-12-11T00:48:04Z",
+"3845262267a69b34": "2026-12-11T00:45:28Z",
+"64658659f48bc660": "2026-12-11T00:34:07Z",
+"6ff2d112334df74f": "2026-12-11T00:19:58Z",
+"8cebd28fe2f73ed6": "2026-12-10T23:50:59Z",
+"dea0c304cc62754c": "2026-12-10T23:39:59Z",
+"46ebce08880a3ea5": "2026-12-10T23:37:34Z",
+"49134ab4b0d1737c": "2026-12-10T23:28:43Z",
+"a5ba33cf0e46cda0": "2026-12-10T23:31:34Z",
+"9386ea49e3f2979e": "2026-12-10T23:32:45Z",
+"93a2869e15fcc5fa": "2026-12-10T23:24:51Z",
+"61efaef19ee553e2": "2026-12-10T23:20:31Z",
+"bc24e6098c3fccc9": "2026-12-10T23:11:45Z",
+"0e5b8d6d32768d0b": "2026-12-10T23:04:05Z",
+"aaab5a945b5de58a": "2026-12-10T22:41:14Z",
+"7c66504f55e70128": "2026-12-10T22:29:33Z",
+"f687f2086b068aa4": "2026-12-10T21:47:24Z",
+"f5dbe07697316338": "2026-12-10T21:34:09Z",
+"5faef4780cd95951": "2026-12-10T21:28:47Z",
+"1b2b44ce387bef30": "2026-12-10T21:24:00Z",
+"69cbe77cf5259c51": "2026-12-10T17:28:02Z",
+"2a2625664b03d06f": "2026-12-10T16:59:10Z",
+"6e8f0d8132dc5724": "2026-12-10T14:07:35Z",
+"77cfe21e955a025a": "2026-12-10T12:45:53Z",
+"93794c6ac8bf5f66": "2026-12-10T22:33:00Z",
+"298230f5ecd6d8d5": "2026-12-10T22:29:33Z",
+"9723ce2b208c3466": "2026-12-11T01:16:30Z",
+"58fa934420ea9aa1": "2026-12-11T01:21:11Z",
+"319ae06c590d4571": "2026-12-11T00:53:22Z",
+"55d977862e387106": "2026-12-11T00:56:23Z",
+"1245815594a7b51d": "2026-12-11T00:48:04Z",
+"17469fe4398df7d9": "2026-12-11T00:45:28Z",
+"865f9b75c48c9503": "2026-12-11T00:34:07Z",
+"51829f61874d2900": "2026-12-11T00:30:13Z",
+"e215e39ccc7dadad": "2026-12-11T00:23:53Z",
+"8907c5759007224a": "2026-12-11T00:19:48Z",
+"9340d24a5ea71e46": "2026-12-11T00:19:58Z",
+"7e33d02b1da5289e": "2026-12-10T23:50:59Z",
+"05a6c203fe1f36fd": "2026-12-10T23:39:59Z",
+"6b0d31298ff0195a": "2026-12-10T23:37:34Z",
+"4b46506823db468b": "2026-12-10T23:28:43Z",
+"12c664ec0133e70c": "2026-12-10T23:31:34Z",
+"ba29756af9e479b0": "2026-12-10T23:32:45Z",
+"1293ca13bafa1b1c": "2026-12-10T23:24:51Z",
+"8e8514d9f6112fb6": "2026-12-10T23:20:31Z",
+"254212e09217dce8": "2026-12-10T23:04:05Z",
+"21390cf6f00ec247": "2026-12-10T22:41:14Z",
+"6826092f3cb85fde": "2026-12-10T22:32:59Z",
+"7d1bf2bd5219a4d9": "2026-12-10T22:29:33Z",
+"c5eabb383365d786": "2026-12-10T22:00:45Z",
+"6794694b3ec552bb": "2026-12-10T21:45:00Z",
+"beda5b1f42088912": "2026-12-10T21:47:24Z",
+"db9a1739df632ba3": "2026-12-10T21:34:09Z",
+"7c35f1f6c12cee9d": "2026-12-10T21:28:47Z",
+"37450758867dc93b": "2026-12-10T21:24:06Z",
+"a042aa1c340f5c8e": "2026-12-10T21:25:04Z",
+"df47343c6ff61362": "2026-12-10T21:17:07Z",
+"8a8201f4bab905cb": "2026-12-10T21:00:58Z",
+"c1d9d55970edf071": "2026-12-10T20:56:56Z",
+"8f51b5a42698fc47": "2026-12-10T20:48:41Z",
+"fa15161afcc13cde": "2026-12-10T20:45:31Z",
+"0772a324397981e4": "2026-12-10T20:20:00Z",
+"0ce87d7a6ff5df4f": "2026-12-10T20:15:41Z",
+"51d7ff6727bda793": "2026-12-10T19:54:35Z",
+"c5d8bb69ac819575": "2026-12-10T19:52:33Z",
+"36f28cf30a34b802": "2026-12-10T19:43:19Z",
+"e7d7963f32ae386d": "2026-12-10T19:34:07Z",
+"557a38e3c053e1bc": "2026-12-10T19:18:12Z",
+"3e0670fff06dd994": "2026-12-10T18:49:39Z",
+"da89b3ad34e20735": "2026-12-10T18:47:39Z",
+"28f99eb4054a7d66": "2026-12-10T18:30:15Z",
+"58e5df452fc3b32c": "2026-12-10T18:14:38Z",
+"24d205d724bcfe25": "2026-12-10T18:04:36Z",
+"070913abd84588c8": "2026-12-10T17:40:00Z",
+"0b8e6354d122bcbf": "2026-12-10T17:15:27Z",
+"b722b673cc5d0480": "2026-12-10T22:00:00Z",
+"cc5de2219f8697d1": "2026-12-10T23:35:03Z",
+"be7e1294746a251d": "2026-12-10T23:30:54Z",
+"3901f73f73f16df2": "2026-12-10T22:12:49Z",
+"079ea48d7011d094": "2026-12-10T22:11:08Z",
+"5fe9b2b6069d9d4f": "2026-12-10T22:06:05Z",
+"0ef0970f7fd19440": "2026-12-10T23:23:56Z",
+"a87378f825b04b0a": "2026-12-10T21:45:11Z",
+"dde60cbf79b8b1e4": "2026-12-10T12:00:00Z",
+"9f4def9e4001847b": "2026-12-10T14:52:01Z",
+"0f470bfda485f091": "2026-12-11T00:15:32Z",
+"d6e3c2f049ec4685": "2026-12-05T11:00:01Z",
+"09b8e37bc60b9df7": "2026-12-10T21:06:00Z",
+"c343800aa297633f": "2026-12-10T22:18:00Z",
+"e1b2e387cd665750": "2026-12-10T23:26:00Z",
+"cafde2e9827037a2": "2026-12-10T06:53:53Z",
+"7a0dc0142e758734": "2026-12-10T21:12:00Z",
+"e687f8d7fa90a5b0": "2026-12-10T23:51:45Z",
+"09840a0fef0a2e88": "2026-12-10T19:12:44Z",
+"15614bb747d69d01": "2026-12-10T03:04:00Z",
+"9cee4efadabeb981": "2026-12-10T20:34:00Z",
+"3983e035f1020849": "2026-12-10T17:23:00Z",
+"cd61ce807b47ba03": "2026-12-10T21:22:00Z",
+"c1b40fdcd6fd47d6": "2026-12-10T10:30:00Z",
+"4a24a59f0210958d": "2026-12-09T20:31:00Z",
+"346d4d8ad18eae51": "2026-12-08T18:24:00Z",
+"e061564fbc808b6a": "2026-12-10T22:37:00Z",
+"772f563def32375b": "2026-12-10T18:16:00Z",
+"73ea4c23c80d2b60": "2026-12-10T09:03:00Z",
+"83cda471901bd90b": "2026-12-05T00:45:00Z",
+"79a105c49deb2f6d": "2026-12-09T16:00:00Z",
+"7e8186fd3e69ed16": "2026-12-10T22:26:00Z",
+"4b7f7f205f1607d2": "2026-12-10T22:15:05Z",
+"7c126730a239262a": "2026-12-10T22:57:28Z",
+"3675863991fc4df3": "2026-12-01T08:00:00Z",
+"193cd7e9fcfb3f5a": "2026-12-11T01:16:03Z",
+"65b463213eb7283b": "2026-12-10T07:41:15Z",
+"4d6affbce5fa1089": "2026-12-03T15:15:00Z",
+"c98f20928160e79c": "2026-12-04T20:02:26Z",
+"b45771d3d3c1dacb": "2026-12-10T19:18:00Z",
+"499b432d72fb52af": "2026-12-04T16:12:00Z",
+"4593dcf3fd77f416": "2026-12-10T10:09:00Z",
+"ef372fd53b8c64af": "2026-12-10T23:18:17Z",
+"71b660076f933b4e": "2026-12-10T21:32:00Z",
+"82639e94955f191f": "2026-12-10T23:15:04Z",
+"6e991e8cf7e3ed47": "2026-12-08T15:02:37Z",
+"5df3644028152e9a": "2026-12-08T21:18:37Z",
+"996b341a377d7085": "2026-12-10T23:01:44Z",
+"66d6442a5abc7544": "2026-12-08T21:20:48Z",
+"63406645dc49a5d0": "2026-12-08T21:21:35Z",
+"a42bce625b6d44c8": "2026-12-08T21:19:57Z",
+"f7e43044ba2ce9a5": "2026-12-08T21:23:00Z",
+"7c8cf7e3584de7ce": "2026-12-08T21:22:56Z",
+"83c732bf56db9e27": "2026-12-08T21:23:00Z",
+"0e2bb84c6ef95bd8": "2026-12-08T21:23:28Z",
+"9a7fb5517ce98617": "2026-12-08T21:22:08Z",
+"dfefd15a0242a28e": "2026-12-08T21:18:58Z",
+"888baad393db5297": "2026-12-08T21:19:16Z",
+"f6778482bd928c87": "2026-12-08T23:52:01Z",
+"2e744829d8b070f4": "2026-12-05T15:46:51Z",
+"2383a19b0f5b819e": "2026-12-06T11:01:20Z",
+"4930e112bbb9fd87": "2026-12-10T00:52:52Z",
+"18c9c4af32652419": "2026-12-10T17:01:01Z",
+"d519fdb671377516": "2026-12-10T16:36:01Z",
+"5a5ff24d47595bd3": "2026-12-10T05:25:14Z",
+"17ce2dfad7f1788d": "2026-12-10T20:26:01Z",
+"ab7f093e628147d0": "2026-11-28T17:08:00Z",
+"95c3847f168ca6e9": "2026-12-10T23:58:53Z",
+"f675a5d99b188a42": "2026-12-10T21:11:38Z",
+"c9205622730d7f9e": "2026-12-10T17:40:46Z",
+"d340bd689eb799d4": "2026-11-30T22:26:15Z",
+"d66ea7f880f83f71": "2026-11-27T08:00:00Z",
+"76adc65f5a72c33c": "2026-12-10T19:01:50Z",
+"eec32f8992ee6316": "2026-12-09T01:23:02Z",
+"f6d705ea8ca617cb": "2026-12-10T10:01:02Z",
+"52b1481eaa63b2b9": "2026-11-28T22:30:32Z",
+"1213b6251413c843": "2026-12-07T08:00:00Z",
+"dd181bbbb372f7cc": "2026-12-08T16:10:16Z",
+"839b3b55c4be1825": "2026-12-03T12:01:06Z",
+"678edcbeea8c5aa7": "2026-12-05T19:27:13Z",
+"adc43dc8b7bcc59c": "2026-12-07T16:02:53Z",
+"2cf6fea6bb4e28f3": "2026-11-30T10:01:35Z",
+"9f0a898b9fbafa5d": "2026-12-07T10:02:03Z",
+"6a06e292f2dd02a7": "2026-12-08T11:57:52Z",
+"95fd772b8018d91f": "2026-12-08T23:16:09Z",
+"f5bb450c8dacea42": "2026-12-10T17:38:41Z",
+"49126ccb98c9e779": "2026-12-10T05:58:00Z",
+"186c24a3b9c4dde4": "2026-12-10T22:29:47Z",
+"dcd2143d232476ad": "2026-12-10T15:29:00Z",
+"316249cb977923e2": "2026-12-10T13:59:00Z",
+"6bfd56f6df0e8add": "2026-12-10T02:00:00Z",
+"84d5a1cc4b2a4e71": "2026-11-26T08:00:00Z",
+"89b2622c7c949ec7": "2026-12-10T02:08:00Z",
+"80cd161dfd49933f": "2026-12-10T07:54:45Z",
+"dbbf0e46bb324cd9": "2026-12-10T04:29:00Z",
+"9ade1488ae566828": "2026-12-10T09:17:00Z",
+"86b3a74095c98fe6": "2026-12-08T11:42:00Z",
+"e55bb38a91026c96": "2026-12-10T16:00:01Z",
+"c2a2eeb1633bcc49": "2026-11-13T08:00:00Z",
+"f5ef053077cf9373": "2026-12-10T16:47:13Z",
+"82039d08a0e6c872": "2026-12-10T15:29:00Z",
+"6042f9818b8b2791": "2026-12-09T15:57:00Z"
 },
 "reports": [
 {
@@ -8274,6 +8740,150 @@
 }
 ],
 "news": [
+{
+"id": "3bd19c7f3f90b406",
+"title": "Former Coffee County principal takes the stand on day 3 of child abuse trial; state rests its case",
+"url": "https://www.walb.com/2026/12/10/live-state-rests-former-coffee-county-principals-child-abuse-trial-defense-call-more-witnesses/",
+"outlet": "WALB (Albany)",
+"date": "2026-12-10T23:42:24Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "DOUGLAS, Ga. (WALB) - The prosecution has rested its case in the trial of former Indian Creek Elementary School principal Anastagia Patricia Carter , on its third day, Thursday, Dec. 10, in Coffee County. However, jurors heard more testimony as defense attorneys continued presenting evidence and cal",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "77f86481a212726d",
+"title": "Gov. Brian Kemp appoints Savannah attorney David \u2018Bobo\u2019 Mullens to Chatham County State Court",
+"url": "https://www.wtoc.com/2026/12/10/gov-brian-kemp-appoints-savannah-attorney-david-bobo-mullens-chatham-county-state-court/",
+"outlet": "WTOC (Savannah)",
+"date": "2026-12-10T22:46:54Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "CHATHAM COUNTY, Ga. (WTOC) - Gov. Brian Kemp has appointed Savannah attorney David \u201cBobo\u201d Mullens III to the State Court of Chatham County. Mullens will fill a vacancy created by legislation passed during the Georgia General Assembly\u2019s 2026 session, according to the governor\u2019s office. Mullens is a p",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "74e980574175cd63",
+"title": "DEA acts to control kratom, but observers see loophole",
+"url": "https://valdostadailytimes.com/2026/12/10/dea-acts-to-control-kratom-but-observers-see-loophole/",
+"outlet": "Valdosta Daily Times",
+"date": "2026-12-10T22:46:33Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Rick Townsend"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Some intoxicating products commonly found at gas stations have joined the same category of controlled substances as heroin and LSD under new U.S. Drug Enforcement Administration rules for kratom. Effective Wednesday, the DEA placed two kratom-related compounds on its list of Schedule I dru",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "c88b3fe593d292e2",
+"title": "DEA acts to control kratom, but observers see loophole",
+"url": "https://tiftongazette.com/2026/12/10/dea-acts-to-control-kratom-but-observers-see-loophole/",
+"outlet": "Tifton Gazette",
+"date": "2026-12-10T22:46:33Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Rick Townsend"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Some intoxicating products commonly found at gas stations have joined the same category of controlled substances as heroin and LSD under new U.S. Drug Enforcement Administration rules for kratom. Effective Wednesday, the DEA placed two kratom-related compounds on its list of Schedule I dru",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "0b09b780558a8a14",
+"title": "DEA acts to control kratom, but observers see loophole",
+"url": "https://moultrieobserver.com/2026/12/10/dea-acts-to-control-kratom-but-observers-see-loophole/",
+"outlet": "Moultrie Observer",
+"date": "2026-12-10T22:46:33Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Rick Townsend"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Some intoxicating products commonly found at gas stations have joined the same category of controlled substances as heroin and LSD under new U.S. Drug Enforcement Administration rules for kratom. Effective Wednesday, the DEA placed two kratom-related compounds on its list of Schedule I dru",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "fde689ceb14e558c",
+"title": "Governor Kemp appoints Atlanta attorney as Chatham Co. Superior Court Judge",
+"url": "https://www.wtoc.com/2026/12/10/governor-kemp-appoints-atlanta-attorney-chatham-co-superior-court-judge/",
+"outlet": "WTOC (Savannah)",
+"date": "2026-12-10T22:43:08Z",
+"kinds": [
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "SAVANNAH, Ga. (WTOC) - A Judge has now been appointed for Chatham County\u2019s Superior Court seat, formerly filled by the Honorable Timothy R. Walmsley , Governor Brian Kemp announced. Walmsley stepped down from the bench in August, and different Judges have been filling that seat to keep cases ongoing",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "265899bef0739a11",
+"title": "DEA acts to control kratom, but observers see loophole",
+"url": "https://capitol-beat.org/2026/12/dea-acts-to-control-kratom-but-observers-see-loophole/?utm_source=rss&utm_medium=rss&utm_campaign=dea-acts-to-control-kratom-but-observers-see-loophole",
+"outlet": "Capitol Beat",
+"date": "2026-12-10T22:29:33Z",
+"kinds": [
+"assignment"
+],
+"people": [
+"Rick Townsend"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Some intoxicating products commonly found at gas stations have joined the same category of controlled substances as heroin and LSD under new U.S. Drug Enforcement Administration rules for kratom. Effective Wednesday, the DEA placed two kratom-related compounds on its list of Schedule I dru",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "3d3d4cd52b4efa89",
+"title": "JIFLA announces 2026 \u2018She\u2019s a Maccabee\u2019 honorees",
+"url": "https://roughdraftatlanta.com/2026/12/10/2026-jifla-shes-a-maccabee-program-winners/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-10T22:20:25Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [],
+"assignments": 0,
+"snippet": "The Jewish Interest-Free Loan Association of Georgia (JIFLA) honored the winners of its seventh annual \u201cShe\u2019s a Maccabee\u201d program on Dec. 7. Sheila Jutan, Debra Shaffer Seeman, Laurie Besmertnik, Tovah Shraga, and Mindy Tanenbaum were all nominated by colleagues and community members. According to t",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
+{
+"id": "aa4ef35747302eee",
+"title": "US House fumbles bill setting standards for college athletes\u2019 pay",
+"url": "https://georgiarecorder.com/2026/12/10/repub/us-house-fumbles-bill-setting-standards-for-college-athletes-pay/",
+"outlet": "Georgia Recorder",
+"date": "2026-12-10T21:36:43Z",
+"kinds": [
+"assignment"
+],
+"people": [],
+"assignments": 0,
+"snippet": "Georgia Congressman Andrew Clyde visits the state Capitol in Georgia in 2026. Ross Williams/Georgia Recorder WASHINGTON \u2014 A sweeping bill to overhaul the college sports world hit a major hurdle in the U.S. House Thursday after a dozen Republicans joined with Democrats to kill the rule governing floo",
+"social": false,
+"foundAt": "2026-12-11T01:36:46Z"
+},
 {
 "id": "1e876c3503bdf22d",
 "title": "Super Bowl LXII Legacy Project gives $28.5 million to Georgia high schools for state-of-the-art helmets",
@@ -14864,318 +15474,323 @@
 "feeds": {
 "House Press Office": {
 "url": "https://house-press.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Senate Press Office": {
 "url": "https://senatepress.net/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Georgia House Democrats": {
 "url": "https://www.gahousedems.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Georgia Senate Democrats": {
 "searched": "2026-12-08",
 "url": "https://www.gasenatedems.com/blog-feed.xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Georgia House Republicans": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "https://www.gahousegop.com/feed/rss2"
 },
 "Georgia Senate Republicans": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Georgia Recorder": {
 "url": "https://georgiarecorder.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Capitol Beat": {
 "url": "https://capitol-beat.org/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "The Current": {
 "url": "https://thecurrentga.org/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "GPB News": {
 "url": "https://www.gpb.org/news/rss.xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WABE": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Atlanta Journal-Constitution": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Georgia Health News": {
 "url": "https://www.georgiahealthnews.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Georgia Trend": {
 "url": "https://www.georgiatrend.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "InsiderAdvantage Georgia": {
 "url": "https://insideradvantage.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Peach Pundit": {
 "url": "https://peachpundit.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "AllOnGeorgia": {
-"ok": "2026-12-10",
-"searched": "2026-12-10"
+"ok": "2026-12-11",
+"searched": "2026-12-10",
+"url": "https://allongeorgia.com/feed/"
 },
 "The Georgia Virtue": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Atlanta Civic Circle": {
 "url": "https://atlantaciviccircle.org/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Capital B Atlanta": {
 "url": "https://atlanta.capitalbnews.org/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "SaportaReport": {
 "url": "https://saportareport.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Rough Draft Atlanta": {
 "url": "https://roughdraftatlanta.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Decaturish": {
-"searched": "2026-12-10",
-"url": "https://decaturish.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
+"searched": "2026-12-11",
 "ok": "2026-12-10"
 },
 "The Atlanta Voice": {
 "searched": "2026-12-08",
 "url": "https://theatlantavoice.com/rss.xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Atlanta Daily World": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Axios Atlanta": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Georgia Asian Times": {
-"ok": "2026-12-10",
-"searched": "2026-12-10"
+"ok": "2026-12-11",
+"searched": "2026-12-10",
+"url": "https://gasiantimes.com/feed/"
 },
 "Mundo Hispanico": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Atlanta Jewish Times": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Patch Atlanta": {
 "url": "https://patch.com/feeds/georgia/atlanta",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Atlanta News First": {
 "url": "https://www.atlantanewsfirst.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "11Alive": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "WSB-TV": {
 "url": "https://www.wsbtv.com/arc/outboundfeeds/rss/category/news/politics/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "FOX 5 Atlanta": {
 "url": "https://www.fox5atlanta.com/rss/category/news",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "13WMAZ (Macon)": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "WGXA (Macon)": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "WTOC (Savannah)": {
 "url": "https://www.wtoc.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WSAV (Savannah)": {
 "url": "https://www.wsav.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WJCL (Savannah)": {
 "url": "https://www.wjcl.com/topstories-rss",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WRDW (Augusta)": {
 "url": "https://www.wrdw.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WJBF (Augusta)": {
 "url": "https://www.wjbf.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WALB (Albany)": {
 "url": "https://www.walb.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WTVM (Columbus)": {
 "url": "https://www.wtvm.com/arc/outboundfeeds/rss/?outputType=xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WRBL (Columbus)": {
 "url": "https://www.wrbl.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WTXL (Tallahassee/South GA)": {
 "url": "https://www.wtxl.com/news.rss",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "WRCB (Chattanooga/NW GA)": {
 "url": "http://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "searched": "2026-12-10"
 },
 "Savannah Morning News": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Augusta Chronicle": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Athens Banner-Herald": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "The Telegraph (Macon)": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Ledger-Enquirer (Columbus)": {
-"searched": "2026-12-10"
+"searched": "2026-12-11"
 },
 "Marietta Daily Journal": {
 "searched": "2026-12-09",
 "url": "https://www.mdjonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Gainesville Times": {
 "url": "https://www.gainesvilletimes.com/rss/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "AccessWDUN": {
 "searched": "2026-12-08",
 "url": "https://accessnorthga.com/feed",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Rome News-Tribune": {
 "url": "https://www.northwestgeorgianews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Albany Herald": {
-"searched": "2026-12-10",
-"ok": "2026-12-10"
+"searched": "2026-12-11",
+"ok": "2026-12-11",
+"url": "https://www.albanyherald.com/feed/"
 },
 "Valdosta Daily Times": {
 "searched": "2026-12-08",
 "url": "https://www.valdostadailytimes.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Thomasville Times-Enterprise": {
 "searched": "2026-12-08",
 "url": "https://www.timesenterprise.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Tifton Gazette": {
 "searched": "2026-12-08",
 "url": "https://www.tiftongazette.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Moultrie Observer": {
 "searched": "2026-12-08",
 "url": "https://www.moultrieobserver.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Dalton Daily Citizen": {
 "searched": "2026-12-08",
 "url": "https://www.dailycitizen.news/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "The Brunswick News": {
-"ok": "2026-12-10",
-"searched": "2026-12-10"
+"ok": "2026-12-11",
+"searched": "2026-12-10",
+"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "http://www.times-herald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "LaGrange Daily News": {
 "searched": "2026-12-08",
 "url": "https://www.lagrangenews.com/rss.xml",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "The Citizen (Fayette)": {
 "url": "https://thecitizen.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Statesboro Herald": {
 "url": "https://www.statesboroherald.com/rss/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Forsyth County News": {
 "url": "https://www.forsythnews.com/rss/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Coastal Courier": {
 "url": "https://www.coastalcourier.com/rss/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Cherokee Tribune-Ledger": {
 "url": "https://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Henry Herald": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "https://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "The Champion (DeKalb)": {
-"ok": "2026-12-10",
-"searched": "2026-12-10"
+"ok": "2026-12-11",
+"searched": "2026-12-10",
+"url": "https://thechampionnewspaper.com/feed/"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "The Red & Black (UGA)": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Douglas County Sentinel": {
-"searched": "2026-12-10",
+"searched": "2026-12-11",
 "ok": "2026-12-09"
 },
 "Union-Recorder (Milledgeville)": {
 "searched": "2026-12-08",
 "url": "https://www.unionrecorder.com/feed/",
-"ok": "2026-12-10"
+"ok": "2026-12-11"
 },
 "Georgia GOP": {
 "searched": "2026-12-10",
-"ok": "2026-12-10",
+"ok": "2026-12-11",
 "url": "https://www.gagop.org/feed/rss2"
 },
 "Democratic Party of Georgia": {
-"ok": "2026-12-10",
-"searched": "2026-12-10"
+"ok": "2026-12-11",
+"searched": "2026-12-10",
+"url": "https://www.georgiademocrat.org/feed/"
 }
 }
 }
