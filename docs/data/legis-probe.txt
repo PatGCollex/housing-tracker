@@ -1,4 +1,4 @@
-Checked 2026-12-11T21:44:39.587340+00:00
+Checked 2026-12-12T03:58:50.121707+00:00
 
 == home page
 https://www.legis.ga.gov/
@@ -34,7 +34,7 @@ status 200 type text/html
         </div>
     </div>
 </app-root>
-<script src="runtime.c1fda2df42dadafc24c6.js" defer></script><script src="polyfills-es5.6258ece23fdc8c556a18.js" nomodule defer></script><script src="polyfills.c6ed03603d311d3d2fa8.js" defer></script><script src="main.a341d9fd750c1d0d628f.js" defer></script></body>
+<script src="runtime.c1fda2df42dadafc24c6.js" defer></script><script src="polyfills-es5.6258ece23fdc8c556a18.js" nomodule defer></script><script src="polyfills.c6ed03603d311d3d2fa8.js" defer></script><script src="main.e9ef8bb8dae90c9b4aa0.js" defer></script></body>
 </html>
 
 
@@ -72,12 +72,12 @@ status 200 type text/html
         </div>
     </div>
 </app-root>
-<script src="runtime.c1fda2df42dadafc24c6.js" defer></script><script src="polyfills-es5.6258ece23fdc8c556a18.js" nomodule defer></script><script src="polyfills.c6ed03603d311d3d2fa8.js" defer></script><script src="main.a341d9fd750c1d0d628f.js" defer></script></body>
+<script src="runtime.c1fda2df42dadafc24c6.js" defer></script><script src="polyfills-es5.6258ece23fdc8c556a18.js" nomodule defer></script><script src="polyfills.c6ed03603d311d3d2fa8.js" defer></script><script src="main.e9ef8bb8dae90c9b4aa0.js" defer></script></body>
 </html>
 
 
 == api meetings
-https://www.legis.ga.gov/api/meetings?startDate=2026-02-14T00:00:00.000Z&endDate=2027-02-09T00:00:00.000Z
+https://www.legis.ga.gov/api/meetings?startDate=2026-02-15T00:00:00.000Z&endDate=2027-02-10T00:00:00.000Z
 status 401 type None
 
 
@@ -93,11 +93,11 @@ status 401 type None
 
 == old web service: committees
 https://webservices.legis.ga.gov/GGAServices/Committees/Service.svc?wsdl
-ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Committees/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7ec0fca4b9b0>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Committees/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x76a66d587230>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
 
 == old web service: sessions
 https://webservices.legis.ga.gov/GGAServices/Session/Service.svc?wsdl
-ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Session/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7ec0fca49ee0>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Session/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x76a66d586c00>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
 
 == script https://www.legis.ga.gov/runtime.c1fda2df42dadafc24c6.js
 2460 chars
@@ -114,7 +114,7 @@ Token code: []
 API paths: []
 Token code: []
 
-== script https://www.legis.ga.gov/main.a341d9fd750c1d0d628f.js
-2719791 chars
+== script https://www.legis.ga.gov/main.e9ef8bb8dae90c9b4aa0.js
+2755499 chars
 API paths: []
-Token code: ['n(e,t){var n=this;return localStorage.getItem("token")&&(e=this.addToken(e,localStorage.getItem("token"))),t.handle(e).pipe(Object(Ht.a)((function(r){return r instanceof g.e&&401===r.status?n.handleUnauthorized(e,t):Object(xt.a)(r)})))},e.prototype.addToken=function(e,t){return e.clone({setHeaders:{Authorization:"Bearer "+t}})},e.prototype.handleUnauthorized=function(e,t){var n=this;return this.isRefreshing?this.refreshTokenSubject.pipe(Object(F.a)((function(e){return null!==e})),Object(Lt.a)(1),Object(Dt.a)((function(r){return t.handle(n.addToken(e,r))}))):(this.isRefreshing=!0,this.refreshTokenSubject.ne', 'r))}))):(this.isRefreshing=!0,this.refreshTokenSubject.next(null),this.refreshToken().pipe(Object(Dt.a)((function(r){return n.isRefreshing=!1,n.refreshTokenSubject.next(r),t.handle(n.addToken(e,r))}))))},e.prototype.refreshToken=function(){var e=(new Date).getTime();return this.http.get(i.a.apiUrl+"authentication/token",{params:(new g.g).append("key",this.getKey("letvarconst",e)).append("ms",e.toString())}).pipe(Object(Nt.a)((function(e){localStorage.setItem("token",e)})))},e.prototype.getKey=function(e,t){return kt.SHA512("QFpCwKfd7f"+i.a.obscureKey+e+t)},e.\\u0275fac=function(t){return new(t||e)(r.ac(g.b))},e.\\u']
+Token code: ['n(e,t){var n=this;return localStorage.getItem("token")&&(e=this.addToken(e,localStorage.getItem("token"))),t.handle(e).pipe(Object(xt.a)((function(r){return r instanceof v.e&&401===r.status?n.handleUnauthorized(e,t):Object(Ht.a)(r)})))},e.prototype.addToken=function(e,t){return e.clone({setHeaders:{Authorization:"Bearer "+t}})},e.prototype.handleUnauthorized=function(e,t){var n=this;return this.isRefreshing?this.refreshTokenSubject.pipe(Object(F.a)((function(e){return null!==e})),Object(Lt.a)(1),Object(Dt.a)((function(r){return t.handle(n.addToken(e,r))}))):(this.isRefreshing=!0,this.refreshTokenSubject.ne', 'r))}))):(this.isRefreshing=!0,this.refreshTokenSubject.next(null),this.refreshToken().pipe(Object(Dt.a)((function(r){return n.isRefreshing=!1,n.refreshTokenSubject.next(r),t.handle(n.addToken(e,r))}))))},e.prototype.refreshToken=function(){var e=(new Date).getTime();return this.http.get(i.a.apiUrl+"authentication/token",{params:(new v.g).append("key",this.getKey("letvarconst",e)).append("ms",e.toString())}).pipe(Object(Nt.a)((function(e){localStorage.setItem("token",e)})))},e.prototype.getKey=function(e,t){return kt.SHA512("QFpCwKfd7f"+i.a.obscureKey+e+t)},e.\\u0275fac=function(t){return new(t||e)(r.ac(v.b))},e.\\u']
