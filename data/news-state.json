@@ -12431,7 +12431,35 @@
 "2b2b1ca37a09123e": "2026-12-12T16:00:00Z",
 "a189af616e516a7d": "2026-12-13T15:09:33Z",
 "f56392cefb9ebfef": "2026-12-13T11:02:00Z",
-"3d98bc7bfa6870a5": "2026-11-19T08:00:00Z"
+"3d98bc7bfa6870a5": "2026-11-19T08:00:00Z",
+"04a16541fedcd68c": "2026-12-14T04:23:52Z",
+"6dbffe45e8bd7540": "2026-12-14T03:13:27Z",
+"b01ab6f5209be7db": "2026-12-14T04:41:54Z",
+"985e0578cf51eab8": "2026-12-14T02:37:25Z",
+"1fe51d33ab794664": "2026-12-14T04:14:28Z",
+"6df76f41a3a020d3": "2026-12-14T04:25:00Z",
+"68bb4273adb1b9e2": "2026-12-14T04:10:00Z",
+"4dbab52f75c9cf9b": "2026-12-14T03:29:00Z",
+"f8ced3b3d5f89ca7": "2026-12-14T03:29:10Z",
+"08dd185083012c5b": "2026-12-14T02:32:56Z",
+"0e284baf8bcef4f3": "2026-12-10T16:32:00Z",
+"b8185a244726afb2": "2026-12-10T14:47:00Z",
+"ef50b3fa1a58335a": "2026-12-09T20:19:00Z",
+"64a31b8fdaf9cf47": "2026-12-09T11:06:00Z",
+"ef0d4210345674c4": "2026-12-14T05:40:03Z",
+"d7c61f0ee6c901f0": "2026-12-14T02:01:20Z",
+"d4ee462db597c7a7": "2026-12-14T00:47:48Z",
+"23d5ab84aa228791": "2026-12-14T03:19:04Z",
+"d14ae0850ff9a75d": "2026-12-09T12:22:00Z",
+"80e45d21d4879745": "2026-12-10T07:53:00Z",
+"9cf3bf2367099b2f": "2026-12-14T02:29:59Z",
+"783236f753056885": "2026-12-13T11:08:00Z",
+"70f7795d3f7a9452": "2026-12-12T06:10:09Z",
+"97cc34491d2f7504": "2026-12-03T11:42:00Z",
+"62133e66da53f681": "2026-12-14T02:12:44Z",
+"d25ba57c8ba9dc7d": "2026-12-12T03:00:00Z",
+"bb0e5c30401494f9": "2026-12-13T21:09:07Z",
+"01e51886112257b4": "2026-12-13T12:03:00Z"
 },
 "reports": [
 {
@@ -19964,9 +19992,9 @@
 "ok": "2026-12-14"
 },
 "WRCB (Chattanooga/NW GA)": {
-"url": "https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
+"url": "http://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
 "ok": "2026-12-14",
-"searched": "2026-12-10"
+"searched": "2026-12-14"
 },
 "Savannah Morning News": {
 "searched": "2026-12-14"
@@ -19985,7 +20013,7 @@
 },
 "Marietta Daily Journal": {
 "searched": "2026-12-09",
-"url": "https://www.mdjonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
+"url": "https://www.mdjonline.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
 "ok": "2026-12-14"
 },
 "Gainesville Times": {
@@ -20034,8 +20062,8 @@
 },
 "The Brunswick News": {
 "ok": "2026-12-14",
-"searched": "2026-12-13",
-"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-14",
+"url": "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-14",
@@ -20063,17 +20091,16 @@
 "ok": "2026-12-14"
 },
 "Cherokee Tribune-Ledger": {
-"url": "https://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
-"ok": "2026-12-14"
+"ok": "2026-12-14",
+"searched": "2026-12-14"
 },
 "Henry Herald": {
 "searched": "2026-12-14",
 "ok": "2026-12-13"
 },
 "Gwinnett Daily Post": {
-"searched": "2026-12-12",
-"ok": "2026-12-14",
-"url": "http://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+"searched": "2026-12-14",
+"ok": "2026-12-14"
 },
 "The Champion (DeKalb)": {
 "ok": "2026-12-14",
@@ -20090,9 +20117,8 @@
 "url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Douglas County Sentinel": {
-"searched": "2026-12-13",
-"ok": "2026-12-14",
-"url": "https://www.douglascountysentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-14",
+"ok": "2026-12-14"
 },
 "Union-Recorder (Milledgeville)": {
 "searched": "2026-12-08",
