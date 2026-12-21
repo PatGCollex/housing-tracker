@@ -22113,7 +22113,23 @@
 "8497a48bba2920ad": "2026-11-23T08:00:00Z",
 "ccd10adc3bbd1970": "2026-12-19T21:50:00Z",
 "85004ecf5e42bed1": "2026-12-21T00:00:00Z",
-"c5e3f012e00ae309": "2026-12-20T15:35:00Z"
+"c5e3f012e00ae309": "2026-12-20T15:35:00Z",
+"4e4078de0117bcff": "2026-12-21T02:10:00Z",
+"aed88716cf607b91": "2026-12-21T02:13:13Z",
+"68c0c6ee6398c62f": "2026-12-21T02:04:05Z",
+"53e7b40cd000a85d": "2026-12-21T02:30:00Z",
+"54d2b381e515f0fc": "2026-12-21T02:04:05Z",
+"01c4acd6165e7d30": "2026-12-21T02:00:00Z",
+"3c4bed63a8f28436": "2026-12-21T01:13:37Z",
+"fd77e2ac4991161b": "2026-12-21T00:56:35Z",
+"4414c8421c03d1eb": "2026-12-21T00:52:20Z",
+"d0aacfd3544bf23e": "2026-12-20T23:26:27Z",
+"ae9f7b3ad6346239": "2026-12-20T23:00:00Z",
+"162cb1c6f203f336": "2026-12-20T23:00:00Z",
+"4c87db26baf3cad2": "2026-12-20T22:51:03Z",
+"852455756bf1c839": "2026-12-20T22:00:01Z",
+"68b827c8278b455e": "2026-11-24T08:00:00Z",
+"7cfd138cdef9fa7f": "2026-12-18T21:48:43Z"
 },
 "reports": [
 {
@@ -31638,8 +31654,8 @@
 },
 "The Brunswick News": {
 "ok": "2026-12-21",
-"searched": "2026-12-20",
-"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-21",
+"url": "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-21",
@@ -31675,7 +31691,7 @@
 "Henry Herald": {
 "searched": "2026-12-21",
 "ok": "2026-12-21",
-"url": "http://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+"url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-20",
