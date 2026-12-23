@@ -26480,7 +26480,69 @@
 "710a6652106963b6": "2026-12-23T07:39:54Z",
 "c1322621bada0418": "2026-12-23T19:00:00Z",
 "e7e29a3afd779847": "2026-12-23T12:40:00Z",
-"5950426ebdd1d818": "2026-12-23T05:30:00Z"
+"5950426ebdd1d818": "2026-12-23T05:30:00Z",
+"43dab2b071a315cf": "2026-12-23T22:56:08Z",
+"c9bafe3a0cfbff61": "2026-12-23T22:54:44Z",
+"309724e089895dd0": "2026-12-23T22:54:36Z",
+"7d5b72b334758cd5": "2026-12-23T22:49:53Z",
+"4634d0baf26bcb21": "2026-12-23T22:58:31Z",
+"44cb713bf5b0f5a9": "2026-12-23T22:54:36Z",
+"f7361cbf4dcdb9a1": "2026-12-23T22:37:31Z",
+"51d62c6dd072acb2": "2026-12-23T22:23:11Z",
+"003df67751d339dd": "2026-12-23T22:11:48Z",
+"fba6517b8c626599": "2026-12-23T21:24:22Z",
+"0d1ee27eb0cea33b": "2026-12-23T22:53:55Z",
+"e89bf3e777534a63": "2026-12-23T22:47:18Z",
+"ce26a850c251fb58": "2026-12-23T22:43:52Z",
+"f7288903598e0d91": "2026-12-23T22:54:36Z",
+"6e8782fceb8d19ae": "2026-12-23T23:00:00Z",
+"3fd66cb63f07254d": "2026-12-23T22:46:00Z",
+"be22b6627c771bef": "2026-12-23T22:30:00Z",
+"df37ae23264d1371": "2026-12-23T22:30:00Z",
+"2bc9cd0c235daecb": "2026-12-23T22:07:11Z",
+"56ad440cc427d50f": "2026-12-23T22:09:51Z",
+"89debf6e5d5ed097": "2026-12-23T22:54:36Z",
+"1a7a4e34997d16da": "2026-12-23T22:44:43Z",
+"5eb6cb164ab2aee5": "2026-12-23T22:39:06Z",
+"6583770a03b0d896": "2026-12-23T22:47:13Z",
+"6ddfb2673d989259": "2026-12-23T22:46:42Z",
+"3845be82f0acdb59": "2026-12-23T22:47:48Z",
+"d81ba1b92a65f560": "2026-12-23T22:42:36Z",
+"a968b7b95636ae32": "2026-12-23T22:33:31Z",
+"c098cf93bc270ca2": "2026-12-23T22:37:33Z",
+"559f3e375e7f2299": "2026-12-23T22:21:35Z",
+"11f0098684a7b0e7": "2026-12-23T22:00:00Z",
+"8d5b80da4a783e86": "2026-12-23T21:54:07Z",
+"3f9458031293137e": "2026-12-23T21:33:46Z",
+"3f372d84d5fd0bb4": "2026-12-23T21:30:00Z",
+"0c42a7fd82785077": "2026-12-23T21:20:00Z",
+"fdd5320d9a969004": "2026-12-23T21:10:00Z",
+"3539d394abd3a093": "2026-12-23T22:36:49Z",
+"b372f839352f30c5": "2026-12-23T22:57:28Z",
+"0ff0abf74c253d3f": "2026-12-23T20:38:23Z",
+"5a77587bb862451f": "2026-12-23T22:37:15Z",
+"e6683c167ec716bf": "2026-12-23T22:15:35Z",
+"bb3296beddff4583": "2026-12-23T19:08:42Z",
+"d9e5ef623c8abec3": "2026-12-23T19:17:00Z",
+"1d88b3e6b13d838c": "2026-12-23T20:56:00Z",
+"d22f088c322ba237": "2026-12-23T21:29:25Z",
+"fdef49904230dec6": "2026-12-23T14:03:00Z",
+"f1949ed02449f21d": "2026-12-23T18:18:40Z",
+"85766d69777d4c80": "2026-12-23T22:08:27Z",
+"7a5d1df4c96662c0": "2026-12-23T15:41:00Z",
+"1c47248905ed095c": "2026-12-23T15:35:00Z",
+"2554937a0d2e09ff": "2026-12-23T22:03:00Z",
+"64086535312f7464": "2026-12-11T08:00:00Z",
+"4408d23611829439": "2026-12-11T08:00:00Z",
+"e8928fd9f72bc688": "2026-12-16T12:00:00Z",
+"72747bcf40e3c00b": "2026-12-23T22:25:00Z",
+"ac8c99ab8a5a50f3": "2026-12-23T22:09:03Z",
+"e2681a71d1a68d62": "2026-12-23T21:01:38Z",
+"51d4dfc179a0a30b": "2026-11-28T08:00:00Z",
+"8b819f078bb898d9": "2026-12-23T22:01:33Z",
+"94fd23fe7e45d14c": "2026-12-23T13:28:00Z",
+"af9bb8dd29739adf": "2026-12-23T09:26:16Z",
+"b0c9c1c988a0cc8c": "2026-12-23T19:21:36Z"
 },
 "reports": [
 {
@@ -26775,6 +26837,25 @@
 ],
 "news": [
 {
+"id": "5a77587bb862451f",
+"title": "Local legislators preparing for January legislative session",
+"url": "https://valdostadailytimes.com/2026/12/23/local-legislators-preparing-for-january-legislative-session/",
+"outlet": "Valdosta Daily Times",
+"date": "2026-12-23T22:37:15Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"James Burchett",
+"Russ Goodman"
+],
+"assignments": 0,
+"snippet": "VALDOSTA \u2014 As 2026 comes to an end and 2027\u2019s legislative session grows closer, Georgia\u2019s local legislators are preparing for the year ahead. Here is what Valdosta \u2013 and the state \u2013 can expect. This election cycle was defined by a large Democratic Party success. Democrats swept the state\u2019s executive",
+"social": false,
+"foundAt": "2026-12-23T23:01:48Z"
+},
+{
 "id": "ac648eb85f7e7e9c",
 "title": "Longtime Savannah educator and community leader passes",
 "url": "https://www.wtoc.com/2026/12/23/longtime-savannah-educator-community-leader-passes/",
@@ -26811,6 +26892,30 @@
 "snippet": "ATLANTA \u2013 The Joint Election Equipment Specifications and Standards Committee, co-chaired by State Representative Victor Anderson (R-Cornelia) and State Senator Max Burns (R-Sylvania) today released its final committee report. \u201cI am incredibly proud of the work of the Joint Election Equipment Specif",
 "social": false,
 "foundAt": "2026-12-23T22:01:32Z"
+},
+{
+"id": "bb3296beddff4583",
+"title": "Joint Election Equipment Specifications and Standards Committee Adopts Final Committee Report",
+"url": "https://senatepress.net/joint-election-equipment-specifications-and-standards-committee-adopts-final-committee-report.html",
+"outlet": "Senate Press Office",
+"date": "2026-12-23T19:08:42Z",
+"kinds": [
+"assignment",
+"leadership"
+],
+"people": [
+"Bo Hatchett",
+"Jon Burns",
+"Max Burns",
+"Ricky Williams",
+"Scott Holcomb",
+"Tim Fleming",
+"Victor Anderson"
+],
+"assignments": 0,
+"snippet": "ATLANTA (December 23, 2026) \u2014 On Wednesday, December 23, the Joint Election Equipment Specifications and Standards Committee, co-chaired by Sen. Max Burns (R\u2013Sylvania) and Rep. Victor Anderson (R\u2013Cornelia), adopted its final report. Created by Senate Bill 3EX during the 2026 Special Legislative Sess",
+"social": false,
+"foundAt": "2026-12-23T23:01:48Z"
 },
 {
 "id": "772af8aef20b5480",
@@ -37016,7 +37121,8 @@
 },
 "Senate Press Office": {
 "ok": "2026-12-23",
-"searched": "2026-12-23"
+"searched": "2026-12-23",
+"url": "https://senatepress.net/feed/"
 },
 "Georgia House Democrats": {
 "url": "https://www.gahousedems.com/feed/",
@@ -37256,8 +37362,8 @@
 },
 "The Brunswick News": {
 "ok": "2026-12-23",
-"searched": "2026-12-22",
-"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-23",
+"url": "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-23",
