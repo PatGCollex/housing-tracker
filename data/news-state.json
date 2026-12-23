@@ -25127,7 +25127,58 @@
 "9535612f9e568fa0": "2026-12-22T15:07:00Z",
 "4b60c22bfab92b6c": "2026-12-22T16:01:00Z",
 "7ccf32a7883f2b87": "2026-12-22T13:35:00Z",
-"867dc1cb4990ec1a": "2026-12-10T08:00:00Z"
+"867dc1cb4990ec1a": "2026-12-10T08:00:00Z",
+"fd8ef96a99b0cf1f": "2026-12-23T03:15:58Z",
+"41de399b50f98ada": "2026-12-23T03:30:56Z",
+"bafd69a6b26ff4d6": "2026-12-23T03:30:10Z",
+"a01a047f5f87fe9c": "2026-12-23T02:40:08Z",
+"92167ae6a0faa9ae": "2026-12-23T02:48:09Z",
+"ee7104995949b65c": "2026-12-23T02:58:55Z",
+"6a0ee7c6c6954e28": "2026-12-23T02:58:00Z",
+"6bdde03c85c2b963": "2026-12-23T03:27:16Z",
+"0460948bffca6597": "2026-12-23T03:27:16Z",
+"eb7e91364cd0e0d6": "2026-12-23T03:27:16Z",
+"43ed935e731ffe99": "2026-12-22T20:53:21Z",
+"73dc85cc75a014e7": "2026-12-23T03:03:48Z",
+"8034429011f07c8b": "2026-12-23T03:27:16Z",
+"6273b108727de4a0": "2026-12-23T02:47:02Z",
+"9401fea3c2cf2136": "2026-12-23T02:59:04Z",
+"4eb930db0c4f8bb9": "2026-12-23T02:50:38Z",
+"e79d112060625299": "2026-12-23T02:37:04Z",
+"be5ffea750d081b5": "2026-12-23T02:51:19Z",
+"b72d96192f0ba4f5": "2026-12-23T02:42:00Z",
+"3b941887b5092c03": "2026-12-23T02:38:00Z",
+"88496f470a56d42f": "2026-12-23T02:41:00Z",
+"d23e33dd3bce5729": "2026-12-23T02:36:00Z",
+"2d5f3794f72cafe6": "2026-12-23T02:32:00Z",
+"9a9a0cad857216d3": "2026-12-23T02:27:00Z",
+"84afe80833a372d0": "2026-12-23T02:19:00Z",
+"792fd1f840f4383e": "2026-12-23T02:16:00Z",
+"bd33608c36649e82": "2026-12-23T01:59:00Z",
+"84b9a8583511cc41": "2026-12-23T01:54:00Z",
+"ca3b4af194184519": "2026-12-23T03:03:34Z",
+"77d32332f85cc0e9": "2026-12-23T02:59:04Z",
+"a3c66a8868aefadb": "2026-12-23T02:48:32Z",
+"618b726a1430f9aa": "2026-12-23T02:50:38Z",
+"36f0242223287a9c": "2026-12-23T02:37:04Z",
+"a3693a13319fe48f": "2026-12-22T19:38:29Z",
+"4383377da0566410": "2026-12-11T08:00:00Z",
+"4a94c3da156878e0": "2026-12-18T16:30:00Z",
+"0331309f21e20cba": "2026-12-22T11:00:00Z",
+"633dc6bd1a2ca012": "2026-12-18T12:06:00Z",
+"4c13d915d64b5dc0": "2026-12-20T22:00:00Z",
+"9836ccf640d6ac56": "2026-12-17T17:02:00Z",
+"dd28727d971c81aa": "2026-12-22T16:44:00Z",
+"cae1399ac7d80570": "2026-12-10T08:00:00Z",
+"7da21558dd7dc226": "2026-12-23T03:19:00Z",
+"dafac998d0b69580": "2026-12-22T12:16:06Z",
+"5db5cdf38fed33c8": "2026-12-22T14:17:35Z",
+"57f6b62f1aea7508": "2026-12-21T16:13:00Z",
+"a2b52d0fbf973f5d": "2026-12-18T10:00:14Z",
+"595c2b2c333d4c95": "2026-11-26T08:00:00Z",
+"1df1b08d5dcb3219": "2026-12-11T08:00:00Z",
+"a17638be53ab1860": "2026-12-22T10:46:00Z",
+"83d41aea974609a6": "2026-12-02T08:00:00Z"
 },
 "reports": [
 {
@@ -25401,9 +25452,44 @@
 "title": "More Georgians poised to gain Medicaid coverage, but feds deny request for extra funds",
 "date": "2026-12-22T21:36:01Z",
 "foundAt": "2026-12-22T22:01:49Z"
+},
+{
+"chamber": "House",
+"committee": "Health",
+"role": "Chair",
+"name": "Lee Hawkins",
+"district": "27",
+"party": "R",
+"personId": 1984,
+"memberElect": false,
+"level": "Speculation",
+"quote": "House Health Committee Chairman Lee Hawkins, a Gainesville Republican, said he didn\u2019t know what Kemp would do, hadn\u2019t read the federal offer and couldn\u2019t comment on the specifics.",
+"source": "Rough Draft Atlanta",
+"url": "https://roughdraftatlanta.com/2026/12/22/georgia-pathways-medicaid-federal-funding-denied/",
+"title": "More Georgians poised to gain Medicaid coverage, but feds deny request for extra funds",
+"date": "2026-12-23T03:30:10Z",
+"foundAt": "2026-12-23T03:31:33Z"
 }
 ],
 "news": [
+{
+"id": "bafd69a6b26ff4d6",
+"title": "More Georgians poised to gain Medicaid coverage, but feds deny request for extra funds",
+"url": "https://roughdraftatlanta.com/2026/12/22/georgia-pathways-medicaid-federal-funding-denied/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-23T03:30:10Z",
+"kinds": [
+"assignment",
+"staff"
+],
+"people": [
+"Lee Hawkins"
+],
+"assignments": 1,
+"snippet": "The federal government has denied Georgia\u2019s request to increase the federal share of funding for Gov. Brian Kemp\u2019s Pathways to Coverage Medicaid health insurance program for the working poor when it renews on Jan. 1. Instead, Washington said it would keep paying two-thirds of Georgia Pathways expens",
+"social": false,
+"foundAt": "2026-12-23T03:31:33Z"
+},
 {
 "id": "40c26fe4d119ddb9",
 "title": "Courts leave Ga. Democrats\u2019 House control hanging by a thread",
@@ -25554,6 +25640,24 @@
 "snippet": "In this report: Outgoing Agriculture Commissioner Tyler Harper says his team is working with Katherine Juhan-Arnold\u2019s incoming administration to ensure a smooth transition. Harper says his successor has an opportunity to advocate for Georgia\u2019s hemp industry as businesses face uncertainty over federa",
 "social": false,
 "foundAt": "2026-12-22T22:01:49Z"
+},
+{
+"id": "43ed935e731ffe99",
+"title": "Harper urges smooth transition as agriculture commissioner-elect faces scrutiny",
+"url": "https://www.walb.com/2026/12/22/harper-urges-smooth-transition-agriculture-commissioner-elect-faces-scrutiny/",
+"outlet": "WALB (Albany)",
+"date": "2026-12-22T20:53:21Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Beth Fuller",
+"Jason Anavitarte"
+],
+"assignments": 0,
+"snippet": "In this report: Outgoing Agriculture Commissioner Tyler Harper says his team is working with Katherine Juhan-Arnold\u2019s incoming administration to ensure a smooth transition. Harper says his successor has an opportunity to advocate for Georgia\u2019s hemp industry as businesses face uncertainty over federa",
+"social": false,
+"foundAt": "2026-12-23T03:31:33Z"
 },
 {
 "id": "20a44c7ef95edad3",
@@ -35469,9 +35573,8 @@
 "ok": "2026-12-23"
 },
 "Decaturish": {
-"searched": "2026-12-22",
-"ok": "2026-12-23",
-"url": "https://decaturish.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-23",
+"ok": "2026-12-23"
 },
 "The Atlanta Voice": {
 "searched": "2026-12-08",
@@ -35658,8 +35761,7 @@
 },
 "Cherokee Tribune-Ledger": {
 "ok": "2026-12-23",
-"searched": "2026-12-22",
-"url": "https://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-23"
 },
 "Henry Herald": {
 "searched": "2026-12-22",
@@ -35681,7 +35783,8 @@
 },
 "The Red & Black (UGA)": {
 "searched": "2026-12-23",
-"ok": "2026-12-22"
+"ok": "2026-12-23",
+"url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Douglas County Sentinel": {
 "searched": "2026-12-23",
