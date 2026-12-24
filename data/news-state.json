@@ -26771,7 +26771,29 @@
 "302deb2016509818": "2026-12-23T15:46:00Z",
 "f03c2440b0cee391": "2026-11-30T10:00:00Z",
 "82dec5a971a2c5eb": "2026-12-23T14:56:00Z",
-"24e56bc7b7c08f9c": "2026-12-23T10:22:00Z"
+"24e56bc7b7c08f9c": "2026-12-23T10:22:00Z",
+"66bcfa67c4be2a74": "2026-12-24T03:26:00Z",
+"b28290ef908044eb": "2026-12-24T02:46:10Z",
+"42a072bb7e9be0f5": "2026-12-24T02:36:51Z",
+"c2d22b4ea9664d94": "2026-12-24T02:12:00Z",
+"5caee919b482a92b": "2026-12-24T00:54:00Z",
+"6f382b944bd860c3": "2026-12-24T00:36:00Z",
+"2ee9458da34419ab": "2026-12-23T23:50:00Z",
+"c0fc856078df537e": "2026-12-23T23:20:00Z",
+"827b707b185cbe6b": "2026-12-23T22:47:13Z",
+"c945c63d3714a756": "2026-12-23T04:43:00Z",
+"5e0fb64d34f94c9e": "2026-12-22T10:00:00Z",
+"b238aeaa4f4fc758": "2026-11-27T08:00:00Z",
+"56dd1913140bf606": "2026-12-05T08:00:00Z",
+"31423fb3ca0235bb": "2026-12-22T15:10:00Z",
+"82af2ebfeb87a638": "2026-12-16T16:00:00Z",
+"7de2ce8677dd6c9c": "2026-12-21T17:00:00Z",
+"71c71de4c4ca5439": "2026-12-10T08:00:00Z",
+"87f72ef53c76e68d": "2026-12-17T17:28:00Z",
+"8dbd39fa04d25e6f": "2026-12-23T16:51:31Z",
+"7cc01c835e4e9f29": "2026-12-23T21:56:21Z",
+"ae9b876025d97148": "2026-12-14T08:00:00Z",
+"036d14a3dba5335a": "2026-12-17T12:35:00Z"
 },
 "reports": [
 {
@@ -27687,6 +27709,26 @@
 "snippet": "Control of the Georgia House of Representatives remains uncertain after a South Georgia judge ruled Tuesday that a Democratic candidate who defeated a longtime Republican incumbent was ineligible to hold office because he did not meet residency requirements. [DOWNLOAD: Free WSB-TV News app for alert",
 "social": false,
 "foundAt": "2026-12-23T02:26:41Z"
+},
+{
+"id": "31423fb3ca0235bb",
+"title": "Georgia House control in question after judge rules Democrat ineligible",
+"url": "https://www.wsbtv.com/news/local/atlanta/georgia-house-control-question-after-judge-rules-democrat-ineligible/YOYGFFSTANGGNIV4IOMSNQGHGY/",
+"outlet": "Bing News",
+"date": "2026-12-22T15:10:00Z",
+"kinds": [
+"leadership"
+],
+"people": [
+"Bill Hitchens",
+"Carolyn Hugley",
+"David Dillie",
+"Soo Hong"
+],
+"assignments": 0,
+"snippet": "ATLANTA \u2014 Control of the Georgia House of Representatives remains uncertain after a South Georgia judge ruled Tuesday that a Democratic candidate who defeated a longtime Republican incumbent was ineligible to hold office because he did not meet residency requirements. [DOWNLOAD: Free WSB-TV News app",
+"social": false,
+"foundAt": "2026-12-24T03:35:45Z"
 },
 {
 "id": "9710bf7be25bd2ec",
@@ -37541,8 +37583,7 @@
 },
 "WRCB (Chattanooga/NW GA)": {
 "ok": "2026-12-24",
-"searched": "2026-12-23",
-"url": "https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-24"
 },
 "Savannah Morning News": {
 "searched": "2026-12-24"
@@ -37610,8 +37651,7 @@
 },
 "The Brunswick News": {
 "ok": "2026-12-24",
-"searched": "2026-12-23",
-"url": "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+"searched": "2026-12-24"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-24",
@@ -37650,7 +37690,8 @@
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-24",
-"ok": "2026-12-23"
+"ok": "2026-12-24",
+"url": "https://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "The Champion (DeKalb)": {
 "ok": "2026-12-24",
