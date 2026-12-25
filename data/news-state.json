@@ -27795,7 +27795,49 @@
 "8eea941bd7c6ae3b": "2026-12-10T17:38:00Z",
 "e95cca52a9c43e2f": "2026-12-24T09:58:00Z",
 "070ad5e06543cd58": "2026-12-13T08:00:00Z",
-"2b5b0fff5e0e900a": "2026-12-21T18:31:00Z"
+"2b5b0fff5e0e900a": "2026-12-21T18:31:00Z",
+"0556d56dd67c985e": "2026-12-25T05:01:05Z",
+"59217b4107667bbd": "2026-12-24T21:00:00Z",
+"5d4f850197a71610": "2026-12-25T04:51:47Z",
+"b1eac46840ab2c47": "2026-12-25T04:31:59Z",
+"e8636a2b8ca8c5c4": "2026-12-25T06:06:00Z",
+"6ee73730c197f8e2": "2026-12-25T05:57:00Z",
+"4b2230460fd99266": "2026-12-25T05:40:00Z",
+"3d7b545320c228ab": "2026-12-25T05:11:00Z",
+"8ee9217a8a1d6751": "2026-12-25T03:32:00Z",
+"577df0d7ff511f8f": "2026-12-25T04:09:36Z",
+"17f7dbaaaca8191c": "2026-12-25T04:34:56Z",
+"bff918155c9b9b02": "2026-12-25T02:56:09Z",
+"0adad10b50c52e89": "2026-12-25T02:52:33Z",
+"2703d2441876339b": "2026-12-25T00:36:15Z",
+"bd4d51203165e72b": "2026-12-24T23:10:30Z",
+"0bca770b0449362e": "2026-12-24T22:57:36Z",
+"7cd7096ddabfdf0d": "2026-12-25T03:42:26Z",
+"f6a40bf84e33bfb9": "2026-12-25T03:06:55Z",
+"b1affc5c155a2581": "2026-12-25T00:54:34Z",
+"55d378940a5ba63e": "2026-12-24T22:32:28Z",
+"a3e38f74dd3614ac": "2026-12-24T21:11:02Z",
+"e98e7e51d4d8fbdb": "2026-12-25T03:40:15Z",
+"6f03d710054f756d": "2026-12-25T02:59:07Z",
+"c97e36f370b70c71": "2026-12-25T01:08:00Z",
+"78b129ef3bfb66ff": "2026-12-25T00:59:46Z",
+"9b69c167f5e6671d": "2026-12-24T23:58:29Z",
+"0c875f2c16ab1ee5": "2026-12-24T23:32:40Z",
+"91d1972931f1d0aa": "2026-12-24T23:22:21Z",
+"8913d57a0cfa76fa": "2026-12-25T04:05:22Z",
+"2b68f03c6fa041b9": "2026-12-25T05:04:04Z",
+"e241f3e1f1e69d23": "2026-12-25T04:04:05Z",
+"09bc903bdbee9cf8": "2026-12-25T05:04:04Z",
+"f3798f9f6abb2116": "2026-12-25T05:00:00Z",
+"9c52141a8cc4018d": "2026-12-25T04:04:05Z",
+"d5f447a504a5b204": "2026-12-24T13:34:00Z",
+"268a9706d5093da3": "2026-12-23T15:19:00Z",
+"eb765967bc054ef8": "2026-12-20T14:33:51Z",
+"33e5748f28b55da7": "2026-12-17T22:39:31Z",
+"8712c93a22ef5f70": "2026-12-25T03:05:43Z",
+"91973ab4f7b3b250": "2026-12-25T05:30:25Z",
+"f705daea8d60604e": "2026-12-11T08:00:00Z",
+"c50d6ab66cd7295b": "2026-12-24T11:05:00Z"
 },
 "reports": [
 {
@@ -28103,6 +28145,21 @@
 "snippet": "A Jewish Christmas Eve Thursday, Dec. 24 \u2014 Hi folks! If you\u2019re heading out to eat this Christmas, Little Bear in Summerhill is serving a Jewish Chinese dinner tonight and Friday. Nakato, Rumi\u2019s Kitchen in Sandy Springs, and Snap Thai Fish House in Buckhead will also be open on the 25th. See our full",
 "social": false,
 "foundAt": "2026-12-25T03:18:22Z"
+},
+{
+"id": "59217b4107667bbd",
+"title": "\ud83c\udf97\ufe0f Remembering Stephanie Davis",
+"url": "https://roughdraftatlanta.com/2026/12/24/remembering-stephanie-davis-2/",
+"outlet": "Rough Draft Atlanta",
+"date": "2026-12-24T21:00:00Z",
+"kinds": [
+"staff"
+],
+"people": [],
+"assignments": 0,
+"snippet": "A Jewish Christmas Eve Thursday, Dec. 24 \u2014 Hi folks! If you\u2019re heading out to eat this Christmas, Little Bear in Summerhill is serving a Jewish Chinese dinner tonight and Friday. Nakato, Rumi\u2019s Kitchen in Sandy Springs, and Snap Thai Fish House in Buckhead will also be open on the 25th. See our full",
+"social": false,
+"foundAt": "2026-12-25T06:09:38Z"
 },
 {
 "id": "6cca38ad134bb003",
@@ -38633,8 +38690,9 @@
 "ok": "2026-12-25"
 },
 "WRCB (Chattanooga/NW GA)": {
-"ok": "2026-12-24",
-"searched": "2026-12-25"
+"ok": "2026-12-25",
+"searched": "2026-12-25",
+"url": "https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Savannah Morning News": {
 "searched": "2026-12-25"
@@ -38702,8 +38760,8 @@
 },
 "The Brunswick News": {
 "ok": "2026-12-25",
-"searched": "2026-12-24",
-"url": "https://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-25",
+"url": "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Newnan Times-Herald": {
 "searched": "2026-12-25",
