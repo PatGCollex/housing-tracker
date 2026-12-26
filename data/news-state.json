@@ -28427,7 +28427,46 @@
 "b822cda4d4a134e0": "2026-12-02T08:00:00Z",
 "aff93983e460a356": "2026-12-02T08:00:00Z",
 "b288fc6b6da03f70": "2026-12-18T11:35:00Z",
-"b0141b8f8d69ab8f": "2026-12-22T10:46:00Z"
+"b0141b8f8d69ab8f": "2026-12-22T10:46:00Z",
+"af379c6afb9518fc": "2026-12-26T05:08:44Z",
+"11bf2392b189c112": "2026-12-26T04:57:43Z",
+"136602f8a5a893ff": "2026-12-26T04:19:42Z",
+"7815f0e55bc1d4c3": "2026-12-26T05:08:44Z",
+"45a808f6b0581219": "2026-12-26T03:38:49Z",
+"35667c74d9f27d54": "2026-12-26T01:35:52Z",
+"f974e75902f19776": "2026-12-26T05:26:00Z",
+"aa80fcfb6157d430": "2026-12-26T04:34:00Z",
+"5dfdebdde9e6cf1b": "2026-12-26T03:46:00Z",
+"2ce1c817fdb785fe": "2026-12-26T03:27:00Z",
+"055c67fd4bcbf0d0": "2026-12-26T03:39:39Z",
+"d29fbf566087241f": "2026-12-26T03:38:05Z",
+"d58f4d72ecece7ee": "2026-12-26T05:08:44Z",
+"f2fa2035aa91a7ae": "2026-12-26T03:20:36Z",
+"f810d85635eead91": "2026-12-26T05:08:44Z",
+"f88ef94c963529ac": "2026-12-26T05:08:44Z",
+"a7ffea177254a6b9": "2026-12-26T05:35:18Z",
+"1d3e16fe3085c770": "2026-12-26T05:00:00Z",
+"5f17c11e8fdf9f1f": "2026-12-26T04:34:00Z",
+"76318066cb52134b": "2026-12-26T04:24:00Z",
+"a876e4f7418f7c28": "2026-12-26T04:10:00Z",
+"62d6af387ff15e54": "2026-12-26T03:52:00Z",
+"6d108ad5745fe808": "2026-12-26T03:44:00Z",
+"0b48b3479d3b05c9": "2026-12-26T03:41:00Z",
+"3fba53ab637ce5fa": "2026-12-26T03:22:00Z",
+"04b261041cba35b4": "2026-12-26T02:58:00Z",
+"f21e6d56f5c91afc": "2026-12-26T03:02:00Z",
+"482aeb661a4e733a": "2026-12-26T02:55:00Z",
+"0f89f78593ff33f3": "2026-12-26T02:48:00Z",
+"dd24eaa577e46d98": "2026-12-25T21:22:51Z",
+"453a8f8fd0b0d29c": "2026-12-21T11:00:00Z",
+"269b87d9c5c33a45": "2026-12-03T08:00:00Z",
+"d3c108bd4655abc5": "2026-11-27T08:00:00Z",
+"8952af88dd74f981": "2026-12-12T10:00:26Z",
+"809d30beb0b7f00f": "2026-12-17T13:33:36Z",
+"387103e827e3d2e8": "2026-12-22T19:29:00Z",
+"a198f16435af6389": "2026-12-24T14:00:27Z",
+"f280f169e6598244": "2026-12-23T11:43:07Z",
+"1097aaf1a5a72f31": "2026-12-22T04:56:00Z"
 },
 "reports": [
 {
@@ -39224,8 +39263,9 @@
 "url": "https://peachpundit.com/feed/"
 },
 "AllOnGeorgia": {
-"ok": "2026-12-25",
-"searched": "2026-12-26"
+"ok": "2026-12-26",
+"searched": "2026-12-26",
+"url": "https://allongeorgia.com/feed/"
 },
 "The Georgia Virtue": {
 "searched": "2026-12-26"
@@ -39263,8 +39303,9 @@
 "searched": "2026-12-26"
 },
 "Georgia Asian Times": {
-"ok": "2026-12-25",
-"searched": "2026-12-26"
+"ok": "2026-12-26",
+"searched": "2026-12-26",
+"url": "https://gasiantimes.com/feed/"
 },
 "Mundo Hispanico": {
 "searched": "2026-12-26"
@@ -39438,9 +39479,9 @@
 "url": "http://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Henry Herald": {
-"searched": "2026-12-24",
+"searched": "2026-12-26",
 "ok": "2026-12-26",
-"url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"url": "http://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-26",
@@ -39448,8 +39489,9 @@
 "url": "https://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "The Champion (DeKalb)": {
-"ok": "2026-12-25",
-"searched": "2026-12-26"
+"ok": "2026-12-26",
+"searched": "2026-12-26",
+"url": "https://thechampionnewspaper.com/feed/"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
@@ -39457,7 +39499,8 @@
 },
 "The Red & Black (UGA)": {
 "searched": "2026-12-26",
-"ok": "2026-12-25"
+"ok": "2026-12-26",
+"url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "Douglas County Sentinel": {
 "searched": "2026-12-26",
@@ -39474,8 +39517,9 @@
 "url": "https://www.gagop.org/feed/rss2"
 },
 "Democratic Party of Georgia": {
-"ok": "2026-12-25",
-"searched": "2026-12-26"
+"ok": "2026-12-26",
+"searched": "2026-12-26",
+"url": "https://www.georgiademocrat.org/feed/"
 }
 }
 }
