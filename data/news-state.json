@@ -28984,7 +28984,40 @@
 "69f8a3b14d068d3a": "2026-12-26T10:01:29Z",
 "8a71facbdeef8b9e": "2026-12-24T18:05:18Z",
 "9e95bae53e1976eb": "2026-12-18T06:55:23Z",
-"e5f978d5f255f5a5": "2026-12-23T12:51:41Z"
+"e5f978d5f255f5a5": "2026-12-23T12:51:41Z",
+"d6d31f7906510a39": "2026-12-27T01:34:52Z",
+"e6784c53a3e822ce": "2026-12-27T02:33:00Z",
+"6ae2999783080e44": "2026-12-27T02:10:00Z",
+"bdc61895d210b693": "2026-12-27T01:35:00Z",
+"208c39cc4beac80c": "2026-12-27T02:32:04Z",
+"9d0274f1954e4564": "2026-12-27T02:02:20Z",
+"c0b44e46f36e9e1d": "2026-12-27T01:30:23Z",
+"133397ba58db9ee6": "2026-12-26T22:33:55Z",
+"e1cb69bcc76924ea": "2026-12-27T02:04:04Z",
+"7300eb6b6a031cb5": "2026-12-27T00:36:03Z",
+"1c21409aaf60cb43": "2026-12-27T00:21:53Z",
+"6f0ad394f3bf3668": "2026-12-27T00:05:21Z",
+"ff1cf9d977dea403": "2026-12-27T00:01:27Z",
+"54e6e9c6822aa819": "2026-12-27T02:25:00Z",
+"c7e609352b1e95b5": "2026-12-27T02:20:00Z",
+"bb83b65c3d2dd55b": "2026-12-27T02:15:00Z",
+"b0a7f93f203c7779": "2026-12-27T02:11:00Z",
+"44762fe247c01ebc": "2026-12-27T02:06:00Z",
+"ef38e35759fdef34": "2026-12-27T01:59:00Z",
+"ffc6039c384404cd": "2026-12-27T02:02:00Z",
+"60f05f5f6bb6c966": "2026-12-27T01:27:00Z",
+"01045873d5c4c50a": "2026-12-27T02:04:04Z",
+"29c2c40075af92c9": "2026-12-26T23:26:09Z",
+"469e0d35a0950588": "2026-12-26T23:15:00Z",
+"aa42e9c050a20a99": "2026-12-26T23:10:54Z",
+"00751c0203d5a113": "2026-12-26T19:33:00Z",
+"053df48a546f7d20": "2026-12-26T06:39:24Z",
+"04437c67f96ded69": "2026-12-25T11:00:00Z",
+"a52a613c5ffab419": "2026-12-27T02:10:51Z",
+"ab255c27aec8dfb7": "2026-12-25T02:34:21Z",
+"4544700a5d8fa379": "2026-12-09T08:00:00Z",
+"f01e26923666c678": "2026-12-24T22:49:52Z",
+"d007c415ec4c5505": "2026-12-24T21:49:00Z"
 },
 "reports": [
 {
@@ -39797,8 +39830,7 @@
 },
 "AllOnGeorgia": {
 "ok": "2026-12-27",
-"searched": "2026-12-26",
-"url": "https://allongeorgia.com/feed/"
+"searched": "2026-12-27"
 },
 "The Georgia Virtue": {
 "searched": "2026-12-27"
@@ -39908,8 +39940,8 @@
 },
 "WRCB (Chattanooga/NW GA)": {
 "ok": "2026-12-27",
-"searched": "2026-12-26",
-"url": "https://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-27",
+"url": "http://www.local3news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Savannah Morning News": {
 "searched": "2026-12-27"
@@ -40018,26 +40050,23 @@
 "Gwinnett Daily Post": {
 "searched": "2026-12-27",
 "ok": "2026-12-27",
-"url": "http://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+"url": "https://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
 },
 "The Champion (DeKalb)": {
 "ok": "2026-12-27",
-"searched": "2026-12-26",
-"url": "https://thechampionnewspaper.com/feed/"
+"searched": "2026-12-27"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
 "ok": "2026-12-27"
 },
 "The Red & Black (UGA)": {
-"searched": "2026-12-26",
-"ok": "2026-12-27",
-"url": "https://www.redandblack.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-27",
+"ok": "2026-12-27"
 },
 "Douglas County Sentinel": {
-"searched": "2026-12-26",
-"ok": "2026-12-27",
-"url": "https://www.douglascountysentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-27",
+"ok": "2026-12-27"
 },
 "Union-Recorder (Milledgeville)": {
 "searched": "2026-12-08",
