@@ -29599,7 +29599,20 @@
 "f5d3b74953ab394d": "2026-12-06T00:24:38Z",
 "1f028e10c626dfeb": "2026-12-26T21:03:00Z",
 "e76834ddac9820b2": "2026-12-23T13:52:00Z",
-"45ac0f293dff25f7": "2026-12-04T08:00:00Z"
+"45ac0f293dff25f7": "2026-12-04T08:00:00Z",
+"57a7d7ccf3a5b245": "2026-12-28T02:27:19Z",
+"5774d6548c942de4": "2026-12-28T02:57:00Z",
+"e0fcc521384dff11": "2026-12-27T21:31:00Z",
+"bb239aa26036f2c4": "2026-12-28T02:52:00Z",
+"57d17a290b2de2b7": "2026-12-28T02:30:00Z",
+"e5daffed5ebda62c": "2026-12-28T02:23:00Z",
+"c05de20a3603155f": "2026-12-28T02:19:00Z",
+"3b563f44575fe829": "2026-12-28T02:11:00Z",
+"b7ac7e9b6bd69f46": "2026-11-28T12:32:00Z",
+"f68147686ad903f4": "2026-12-12T08:15:00Z",
+"35a87ae1ac5ecbd2": "2026-12-17T08:00:00Z",
+"5ba6dea5e06a5e31": "2026-12-18T08:00:00Z",
+"7372823622e011fe": "2026-12-26T16:00:00Z"
 },
 "reports": [
 {
@@ -40365,8 +40378,7 @@
 },
 "Senate Press Office": {
 "ok": "2026-12-28",
-"searched": "2026-12-23",
-"url": "https://senatepress.net/feed/"
+"searched": "2026-12-28"
 },
 "Georgia House Democrats": {
 "url": "https://www.gahousedems.com/feed/",
@@ -40427,8 +40439,7 @@
 },
 "AllOnGeorgia": {
 "ok": "2026-12-28",
-"searched": "2026-12-27",
-"url": "https://allongeorgia.com/feed/"
+"searched": "2026-12-28"
 },
 "The Georgia Virtue": {
 "searched": "2026-12-28"
@@ -40466,8 +40477,7 @@
 },
 "Georgia Asian Times": {
 "ok": "2026-12-28",
-"searched": "2026-12-27",
-"url": "https://gasiantimes.com/feed/"
+"searched": "2026-12-28"
 },
 "Mundo Hispanico": {
 "searched": "2026-12-28"
@@ -40558,7 +40568,8 @@
 },
 "Marietta Daily Journal": {
 "searched": "2026-12-28",
-"ok": "2026-12-27"
+"ok": "2026-12-28",
+"url": "https://www.mdjonline.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc"
 },
 "Gainesville Times": {
 "url": "https://www.gainesvilletimes.com/rss/",
@@ -40571,8 +40582,7 @@
 },
 "Rome News-Tribune": {
 "ok": "2026-12-28",
-"searched": "2026-12-26",
-"url": "http://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome&l=50&s=start_time&sd=desc"
+"searched": "2026-12-28"
 },
 "Albany Herald": {
 "searched": "2026-12-11",
@@ -40639,9 +40649,8 @@
 "searched": "2026-12-28"
 },
 "Henry Herald": {
-"searched": "2026-12-27",
-"ok": "2026-12-28",
-"url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2026-12-28",
+"ok": "2026-12-28"
 },
 "Gwinnett Daily Post": {
 "searched": "2026-12-28",
@@ -40649,8 +40658,7 @@
 },
 "The Champion (DeKalb)": {
 "ok": "2026-12-28",
-"searched": "2026-12-27",
-"url": "https://thechampionnewspaper.com/feed/"
+"searched": "2026-12-28"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
@@ -40676,8 +40684,7 @@
 },
 "Democratic Party of Georgia": {
 "ok": "2026-12-28",
-"searched": "2026-12-27",
-"url": "https://www.georgiademocrat.org/feed/"
+"searched": "2026-12-28"
 }
 }
 }
