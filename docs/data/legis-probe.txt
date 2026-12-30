@@ -1,29 +1,29 @@
-Checked 2026-12-30T03:18:29.561010+00:00
+Checked 2026-12-30T12:35:21.330760+00:00
 
 == home page
 https://www.legis.ga.gov/
-ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f8c3a20aa20>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f3e2740b950>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
 
 == schedule page
 https://www.legis.ga.gov/schedule/all
-ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /schedule/all (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f8c3a2541a0>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /schedule/all (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f3e27454170>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
 
 == api meetings
 https://www.legis.ga.gov/api/meetings?startDate=2026-03-05T00:00:00.000Z&endDate=2027-02-28T00:00:00.000Z
-ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/meetings?startDate=2026-03-05T00:00:00.000Z&endDate=2027-02-28T00:00:00.000Z (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f8c3a254530>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/meetings?startDate=2026-03-05T00:00:00.000Z&endDate=2027-02-28T00:00:00.000Z (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f3e27454500>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
 
 == api sessions
 https://www.legis.ga.gov/api/sessions
-ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/sessions (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f8c3a2547a0>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/sessions (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f3e274547a0>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
 
 == api committees
 https://www.legis.ga.gov/api/committees/List/1
-ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/committees/List/1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f8c3a254aa0>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='www.legis.ga.gov', port=443): Max retries exceeded with url: /api/committees/List/1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legis.ga.gov', port=443) at 0x7f3e27454a70>, 'Connection to www.legis.ga.gov timed out. (connect timeout=30)'))
 
 == old web service: committees
 https://webservices.legis.ga.gov/GGAServices/Committees/Service.svc?wsdl
-ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Committees/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7f8c3a255040>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Committees/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7f3e27455010>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
 
 == old web service: sessions
 https://webservices.legis.ga.gov/GGAServices/Session/Service.svc?wsdl
-ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Session/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7f8c3a255430>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
+ERROR HTTPSConnectionPool(host='webservices.legis.ga.gov', port=443): Max retries exceeded with url: /GGAServices/Session/Service.svc?wsdl (Caused by ConnectTimeoutError(<HTTPSConnection(host='webservices.legis.ga.gov', port=443) at 0x7f3e27455400>, 'Connection to webservices.legis.ga.gov timed out. (connect timeout=30)'))
