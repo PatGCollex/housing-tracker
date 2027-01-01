@@ -35260,7 +35260,44 @@
 "cd185f8e402c2983": "2026-12-31T23:16:48Z",
 "7a499db58cb5744d": "2026-12-31T14:30:00Z",
 "00c0341e9692dd44": "2026-12-31T23:00:35Z",
-"e1b3138a264a0a76": "2026-12-31T01:49:04Z"
+"e1b3138a264a0a76": "2026-12-31T01:49:04Z",
+"0a655dfd7f373273": "2027-01-01T03:06:54Z",
+"1623aa25e1505824": "2027-01-01T02:46:59Z",
+"af747cb14cc6f976": "2027-01-01T03:03:45Z",
+"1288f18dc808f324": "2027-01-01T02:56:21Z",
+"fb7ee1ff64668493": "2027-01-01T03:09:00Z",
+"cfb546ab2407dfe8": "2026-12-31T23:29:59Z",
+"7dd854f5089d894e": "2027-01-01T03:03:45Z",
+"34f8106cdec3712e": "2027-01-01T03:15:26Z",
+"0d8752ecef435e54": "2027-01-01T03:03:45Z",
+"ab7d311be0d3c947": "2027-01-01T03:00:11Z",
+"c8c535c3aa563cf7": "2027-01-01T03:00:17Z",
+"c77b6a31a43b771c": "2027-01-01T02:52:29Z",
+"bd92a3c7cc8bdaa1": "2027-01-01T03:03:45Z",
+"219984964a79201e": "2027-01-01T02:47:00Z",
+"dba3b4ab5e296e09": "2027-01-01T02:47:45Z",
+"4aee421f52b0a14d": "2027-01-01T02:31:47Z",
+"684cfb22ed035be9": "2027-01-01T01:40:58Z",
+"901715dd68e339ae": "2027-01-01T03:06:00Z",
+"82949ff24e61ef94": "2027-01-01T02:46:00Z",
+"da2af15947350f88": "2027-01-01T02:44:00Z",
+"48c73beafa002c1e": "2027-01-01T02:42:00Z",
+"e5ca21cc88702c65": "2027-01-01T02:41:00Z",
+"0f8fbdc7c79bdf19": "2027-01-01T02:35:00Z",
+"ca6a7c31a4fe0ec4": "2027-01-01T02:37:00Z",
+"d5bef3e968918135": "2027-01-01T02:31:00Z",
+"838c3cee323a04f3": "2027-01-01T02:12:00Z",
+"146509ec768f91ea": "2027-01-01T02:11:00Z",
+"0589c9ab39f8458d": "2026-12-31T23:07:38Z",
+"67e7a0fd2deba1e6": "2026-12-28T10:00:09Z",
+"7efcf5d7b10b98df": "2026-12-27T16:29:10Z",
+"f462ef00709102c1": "2027-01-01T00:40:06Z",
+"46afe8c46eb5140d": "2026-12-31T01:07:00Z",
+"8fa1a2dcf5b96d9f": "2026-12-26T08:00:00Z",
+"e24476c4cfc98599": "2026-12-31T08:45:00Z",
+"822bfcacba3855b9": "2026-12-29T16:00:00Z",
+"69e4f56a0af2967f": "2026-12-31T18:13:44Z",
+"ce2eb87f443c6e06": "2026-12-11T08:00:00Z"
 },
 "reports": [
 {
@@ -47717,8 +47754,7 @@
 },
 "AllOnGeorgia": {
 "ok": "2027-01-01",
-"searched": "2026-12-29",
-"url": "https://allongeorgia.com/feed/"
+"searched": "2027-01-01"
 },
 "The Georgia Virtue": {
 "searched": "2027-01-01"
@@ -47757,8 +47793,7 @@
 },
 "Georgia Asian Times": {
 "ok": "2027-01-01",
-"searched": "2026-12-29",
-"url": "https://gasiantimes.com/feed/"
+"searched": "2027-01-01"
 },
 "Mundo Hispanico": {
 "searched": "2027-01-01"
@@ -47933,19 +47968,16 @@
 "url": "http://www.tribuneledgernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
 },
 "Henry Herald": {
-"searched": "2026-12-31",
-"ok": "2027-01-01",
-"url": "https://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
+"searched": "2027-01-01",
+"ok": "2027-01-01"
 },
 "Gwinnett Daily Post": {
-"searched": "2026-12-31",
-"ok": "2027-01-01",
-"url": "http://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+"searched": "2027-01-01",
+"ok": "2027-01-01"
 },
 "The Champion (DeKalb)": {
 "ok": "2027-01-01",
-"searched": "2026-12-29",
-"url": "https://thechampionnewspaper.com/feed/"
+"searched": "2027-01-01"
 },
 "Flagpole (Athens)": {
 "url": "https://flagpole.com/rss",
@@ -47971,8 +48003,7 @@
 },
 "Democratic Party of Georgia": {
 "ok": "2027-01-01",
-"searched": "2026-12-29",
-"url": "https://www.georgiademocrat.org/feed/"
+"searched": "2027-01-01"
 }
 }
 }
